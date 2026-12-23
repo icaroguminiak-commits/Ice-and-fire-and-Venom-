@@ -17,7 +17,7 @@ import java.util.Map;
  * shaders o reconhecem), com uma textura mais apagada e da cor do elemento. Um tipo por textura, em itens e em armaduras.
  */
 public final class GearRenderTypes extends RenderStateShard {
-    private static final Map<String, RenderType> ITEMS = new LinkedHashMap<>(), ARMOR = new LinkedHashMap<>();
+    private static final Map<String, RenderType> ITEMS = new LinkedHashMap<>(), ARMOR = new LinkedHashMap<>(), AURAS = new LinkedHashMap<>(), SHADED_AURAS = new LinkedHashMap<>();
 
     static {
         for (GearLook.Element e : GearLook.Element.values()) {
@@ -35,6 +35,8 @@ public final class GearRenderTypes extends RenderStateShard {
     }
 
     private static void add(String id) {
+        AURAS.put(id, aura("poisondragons_aura_" + id, id, RENDERTYPE_ENTITY_TRANSLUCENT_EMISSIVE_SHADER, COLOR_WRITE));
+        SHADED_AURAS.put(id, aura("poisondragons_aura_shaded_" + id, id, RENDERTYPE_ENTITY_TRANSLUCENT_SHADER, COLOR_DEPTH_WRITE));
         TextureStateShard texture = new TextureStateShard(PoisonDragons.id("textures/misc/sheen_" + id + ".png"), true, false);
         ITEMS.put(id, RenderType.create("poisondragons_sheen_" + id, DefaultVertexFormat.POSITION_TEX, VertexFormat.Mode.QUADS, 256, false, false,
                 RenderType.CompositeState.builder().setShaderState(RENDERTYPE_GLINT_SHADER).setTextureState(texture).setWriteMaskState(COLOR_WRITE)
@@ -48,6 +50,28 @@ public final class GearRenderTypes extends RenderStateShard {
 
     public static RenderType item(GearLook look) {
         return ITEMS.get(look.sheen());
+    }
+
+    private static RenderType aura(String name, String id, ShaderStateShard shader, WriteMaskStateShard write) {
+        return RenderType.create(name, DefaultVertexFormat.NEW_ENTITY, VertexFormat.Mode.QUADS, 256, false, false,
+                RenderType.CompositeState.builder().setShaderState(shader)
+                        .setTextureState(new TextureStateShard(PoisonDragons.id("textures/misc/aura_" + id + ".png"), false, false))
+                        .setTransparencyState(TRANSLUCENT_TRANSPARENCY).setCullState(NO_CULL).setWriteMaskState(write).setOverlayState(OVERLAY)
+                        .setLightmapState(LIGHTMAP).createCompositeState(false));
+    }
+
+    /**
+     * A aura animada das espadas ({@link SwordAura}). Com um pacote de shaders ela não vai como emissiva: ele estoura a luz e as
+     * auras escuras (Vazio, sculk) sairiam brancas. E ela grava a profundidade, senão as nuvens do pacote passam por cima.
+     */
+    public static RenderType aura(GearLook look, boolean shaders) {
+        return (shaders ? SHADED_AURAS : AURAS).get(look.sheen());
+    }
+
+    public static Collection<RenderType> auras() {
+        java.util.List<RenderType> all = new java.util.ArrayList<>(AURAS.values());
+        all.addAll(SHADED_AURAS.values());
+        return all;
     }
 
     public static RenderType armor(GearLook look) {

@@ -5,7 +5,6 @@ import com.github.alexthe666.citadel.client.model.basic.BasicModelPart;
 import com.glitchcat.poisondragons.client.texture.DragonEyePainter;
 import it.unimi.dsi.fastutil.objects.ObjectList;
 import org.joml.Matrix4f;
-import org.joml.Quaternionf;
 
 import java.util.Arrays;
 import java.util.List;
@@ -48,7 +47,6 @@ final class DragonSkeleton {
     private DragonEyePainter.EyeSpot[] spots = new DragonEyePainter.EyeSpot[8];
     private int spotCount;
 
-    private final Quaternionf rotation = new Quaternionf();
     private MutationRig rig;
     private long stamp = -1;
     private long shape;
@@ -108,14 +106,8 @@ final class DragonSkeleton {
         int at = newNode();
         Matrix4f m = nodes[at].set(nodes[parent]);
         m.translate(box.rotationPointX / 16.0F, box.rotationPointY / 16.0F, box.rotationPointZ / 16.0F);
-        if (box.rotateAngleZ != 0.0F) {
-            m.rotate(rotation.rotationZ(box.rotateAngleZ));
-        }
-        if (box.rotateAngleY != 0.0F) {
-            m.rotate(rotation.rotationY(box.rotateAngleY));
-        }
-        if (box.rotateAngleX != 0.0F) {
-            m.rotate(rotation.rotationX(box.rotateAngleX));
+        if (box.rotateAngleZ != 0.0F || box.rotateAngleY != 0.0F || box.rotateAngleX != 0.0F) {
+            m.rotateAffineZYX(box.rotateAngleZ, box.rotateAngleY, box.rotateAngleX);
         }
         boolean scaled = box.scaleX != 1.0F || box.scaleY != 1.0F || box.scaleZ != 1.0F;
         if (scaled) {
@@ -167,8 +159,7 @@ final class DragonSkeleton {
     private void group(MorphParts.Group g, int at) {
         if (g.sways()) {
             int swing = newNode();
-            rotation.rotationYXZ(g.yawAt(time), g.pitchAt(time), g.rollAt(time));
-            nodes[swing].set(nodes[at]).translate(g.px(), g.py(), g.pz()).rotate(rotation);
+            nodes[swing].set(nodes[at]).translate(g.px(), g.py(), g.pz()).rotateAffineYXZ(g.yawAt(time), g.pitchAt(time), g.rollAt(time));
             at = swing;
         }
         float[][] layers = g.layers();

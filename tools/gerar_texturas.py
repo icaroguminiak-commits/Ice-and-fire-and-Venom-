@@ -534,6 +534,8 @@ def main():
     transcendidos.gerar_todos(gravar)
     import laminas  # noqa: E402  (por último: anima as espadas já prontas)
     laminas.gerar_todos()
+    import auras  # noqa: E402
+    auras.gerar_todos()
 
     contagem = {}
     for rel in arte.GERADOS:

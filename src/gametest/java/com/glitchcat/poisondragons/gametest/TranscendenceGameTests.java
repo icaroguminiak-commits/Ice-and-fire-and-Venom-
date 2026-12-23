@@ -432,6 +432,27 @@ public class TranscendenceGameTests {
         });
     }
 
+    /** A sombra de um jogador leva o perfil dele e toma o lugar de outra quando o dragão já tem todas; a de bicho não. */
+    @GameTest(template = "arena", timeoutTicks = 100)
+    public static void playerShadeIsACopy(GameTestHelper h) {
+        EntityDragonBase d = ascended(h, Ascension.VOID, 8.5, 8.5, 30);
+        h.runAfterDelay(3, () -> {
+            EntityVoidShade beast = EntityVoidShade.riseFrom(d, cow(h, 8, 12));
+            h.assertTrue(beast != null && beast.likeness() == null, "a sombra de uma vaca não copia ninguém");
+            for (int i = 0; i < 30; i++) {
+                EntityVoidShade.rise(d, d.position().add(0, 3, 0), 1F);
+            }
+            net.minecraft.world.entity.player.Player dead = h.makeMockPlayer();
+            dead.setPos(d.position().add(3, 0, 0));
+            EntityVoidShade copy = EntityVoidShade.riseFrom(d, dead);
+            h.assertTrue(copy != null && copy.likeness() != null, "faltou a sombra do jogador");
+            h.assertTrue(copy.likeness().getId().equals(dead.getGameProfile().getId()), "a sombra é de outra pessoa");
+            h.assertTrue(Math.abs(copy.getBbHeight() - 1.8F) < 0.05F, "altura errada: " + copy.getBbHeight());
+            h.assertTrue(EntityVoidShade.count(d) == PDConfig.VOID_SHADES.get(), "passou do limite: " + EntityVoidShade.count(d));
+            h.succeed();
+        });
+    }
+
     /** Atacado, o Dragão do Vazio vira sombra: o primeiro golpe passa, e logo depois do descanso curto ele volta a apanhar. */
     @GameTest(template = "arena", timeoutTicks = 80, batch = BREATHS)
     public static void voidDragonDodgesAsShade(GameTestHelper h) {

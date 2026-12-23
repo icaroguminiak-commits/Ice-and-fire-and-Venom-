@@ -55,7 +55,7 @@ O [GUIA.md](GUIA.md) explica tudo em detalhe: receitas, chances, comandos e opç
 - **Categorias genéticas** Alfa, Tau, Gama e Ômega em qualquer dragão: maiores, mais fortes, mais perto de transcender, com aura
   nos olhos, espinhos, asas e cauda próprios; e a mutação **Asas de Titã**, que voa 80% mais rápido.
 - **Manias** herdadas dos pais, e o **Termo de Adoção**, para dar um dragão a outro jogador.
-- **Efeitos nas armas e armaduras**: lâminas animadas, rastro do elemento em cada golpe, brilho no aço dracônico e pulso na Liga da
+- **Efeitos nas armas e armaduras**: espadas elementais animadas na mão e no inventário, rastro do elemento em cada golpe, brilho no aço dracônico e pulso na Liga da
   Transcendência.
 - **Amizade** de 0 a 100% com qualquer dragão domesticado, com um bônus pequeno por espécie no máximo; **personalidades**
   procedurais e hereditárias (carente, ciumento, rabugento, calmo, animado...) e **demonstrações de carinho** animadas: esfregar

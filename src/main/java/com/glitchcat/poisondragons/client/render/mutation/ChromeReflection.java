@@ -39,7 +39,7 @@ final class ChromeReflection {
      * Com shaders: ângulo (radianos) que cada pedaço ocupa na tela, no mínimo. Face pequena ou distante (cristais, dragão
      * longe) sai inteira, só com o reflexo nos cantos, como no caminho sem shaders.
      */
-    private static final float SCREEN_STEP = 0.05F;
+    static final float SCREEN_STEP = 0.05F;
     private static final float TEXELS_U = 256F;
     private static final float TEXELS_V = 128F;
 
@@ -238,7 +238,11 @@ final class ChromeReflection {
 
     /** Em quantos pedaços dividir a aresta entre dois cantos, pelo comprimento dela na textura. */
     private static int patches(float[] p, int from, int to, float patch) {
-        float texels = Math.abs(p[to + 3] - p[from + 3]) * TEXELS_U + Math.abs(p[to + 4] - p[from + 4]) * TEXELS_V;
+        return patches(p[from + 3], p[from + 4], p[to + 3], p[to + 4], patch);
+    }
+
+    static int patches(float u0, float v0, float u1, float v1, float patch) {
+        float texels = Math.abs(u1 - u0) * TEXELS_U + Math.abs(v1 - v0) * TEXELS_V;
         return Math.max(1, Math.min(MAX_PATCHES, (int) Math.ceil(texels / patch)));
     }
 

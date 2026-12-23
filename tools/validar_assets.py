@@ -171,6 +171,8 @@ def main():
     contrato += ligas.contrato()
     import laminas
     contrato += laminas.contrato()
+    import auras
+    contrato += auras.contrato()
     tamanhos = {'gui/dragonforge_poison': (256, 256), 'gui/lineage_lens': (256, 256), 'mob_effect/dragon_venom': (18, 18)}
     for rel in contrato:
         if not os.path.isfile(os.path.join(A, 'textures', *(rel + '.png').split('/'))):

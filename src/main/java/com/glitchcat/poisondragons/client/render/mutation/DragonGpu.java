@@ -41,14 +41,14 @@ import java.util.Iterator;
  * malha de cada forma de corpo é enviada uma vez e fica guardada; por quadro, só vão as matrizes das partes. Um dragão com
  * três cabeças, oito patas e nove caudas custa quase o mesmo que um comum.
  * <p>
- * Com um pacote de shaders ligado quem desenha é a {@link DragonMesh}, porque os programas são os do pacote. O mesmo vale
- * se a placa não aceitar o programa {@code poisondragons:dragon}.
+ * Com um pacote de shaders ligado os programas são os do pacote: a pose vem da {@link DragonSkinner}. Se a placa não aceitar
+ * o programa {@code poisondragons:dragon}, quem desenha é a {@link DragonMesh}.
  */
 @Mod.EventBusSubscriber(modid = PoisonDragons.MOD_ID, bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 public final class DragonGpu {
     /** Partes que cabem em {@code Bones} (dragon.vsh). */
     private static final int MAX_BONES = 1000;
-    private static final int BONE_BYTES = 48;
+    static final int BONE_BYTES = 48;
     private static final int BINDING = 11;
     private static final int MAX_MESHES = 48;
     private static final long IDLE_NANOS = 10_000_000_000L;
@@ -246,7 +246,17 @@ public final class DragonGpu {
             boneBuffer = GlStateManager._glGenBuffers();
             boneData = MemoryUtil.memAlloc(MAX_BONES * BONE_BYTES);
         }
-        long at = MemoryUtil.memAddress(boneData);
+        int n = skeleton.bones();
+        write(skeleton, MemoryUtil.memAddress(boneData));
+        GL15.glBindBuffer(GL31.GL_UNIFORM_BUFFER, boneBuffer);
+        // memória nova a cada dragão: a placa pode ainda estar lendo a do anterior
+        GL15.glBufferData(GL31.GL_UNIFORM_BUFFER, (long) MAX_BONES * BONE_BYTES, GL15.GL_STREAM_DRAW);
+        GL15.nglBufferSubData(GL31.GL_UNIFORM_BUFFER, 0L, (long) n * BONE_BYTES, MemoryUtil.memAddress(boneData));
+        GL15.glBindBuffer(GL31.GL_UNIFORM_BUFFER, 0);
+        GL31.glBindBufferBase(GL31.GL_UNIFORM_BUFFER, BINDING, boneBuffer);
+    }
+
+    static void write(DragonSkeleton skeleton, long at) {
         int n = skeleton.bones();
         for (int i = 0; i < n; i++, at += BONE_BYTES) {
             Matrix4f m = skeleton.bonePose(i);
@@ -254,12 +264,6 @@ public final class DragonGpu {
             put(at + 16, m.m01(), m.m11(), m.m21(), m.m31());
             put(at + 32, m.m02(), m.m12(), m.m22(), m.m32());
         }
-        GL15.glBindBuffer(GL31.GL_UNIFORM_BUFFER, boneBuffer);
-        // memória nova a cada dragão: a placa pode ainda estar lendo a do anterior
-        GL15.glBufferData(GL31.GL_UNIFORM_BUFFER, (long) MAX_BONES * BONE_BYTES, GL15.GL_STREAM_DRAW);
-        GL15.nglBufferSubData(GL31.GL_UNIFORM_BUFFER, 0L, (long) n * BONE_BYTES, MemoryUtil.memAddress(boneData));
-        GL15.glBindBuffer(GL31.GL_UNIFORM_BUFFER, 0);
-        GL31.glBindBufferBase(GL31.GL_UNIFORM_BUFFER, BINDING, boneBuffer);
     }
 
     private static void put(long at, float x, float y, float z, float w) {

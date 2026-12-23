@@ -234,4 +234,12 @@ Chaves do Ice and Fire reaproveitadas (ex.: `dragon.armor_head`) não precisam s
 - `bond/DragonAdoption` + `ItemAdoptionPapers`: a assinatura fica no NBT `Adoption` do papel; as regras (`refusal`) rodam nas duas pontas.
 - `client/gear/`: `GearLook` (visual por nome de registro), `SwordEffects`/`SwordSlash` (rastro), `GearSheen`/`GearRenderTypes` (brilhos),
   `TrimmedIcons`/`TrimUv` (acabamentos). No rastro, **cada face tem uma cor só**: o Complementary pinta o triângulo com a cor de um vértice.
+- `client/gear/SwordAura` + `tools/auras.py`: folhas de 16 quadros de 40x40 (a espada de 32x32 com 4 px de sobra), desenhadas no
+  `ItemRenderer.render` logo depois do item. Os tipos têm lugar próprio no fim de `RenderBuffers`, senão o item apaga a aura.
+- **Shaders:** `DragonSkinner` faz a pose na placa (transform feedback) e guarda posição, normal, tangente e reflexo; cada camada é um
+  `Layer`, um `RenderType` na mesma vez do original no lote do Iris, e o desenho acontece dentro de `VertexBuffer.draw`
+  (`VertexBufferMixin`), com o programa do pacote ligado. As contas são as da `DragonMesh`: mudou numa, mude na outra e confira com
+  `POISONDRAGONS_VITRINE=igual` (a mesma cena congelada pelos dois caminhos).
+  `DragonSkinner.Bones` guarda as matrizes do dragão no quadro: a passada do sol e a da câmera usam as mesmas.
+- `EntityVoidShade.riseFrom`: a sombra de um jogador leva o perfil dele (`LIKENESS`); `ShadeSkin` acha a skin e escurece uma cópia.
 - Pack de verdade: `build -Pvitrine` e a vitrine numa cópia da instância (80 mods, 22/12/2026: nenhum erro do mod).

@@ -415,6 +415,9 @@ genes do dragão. O elemento também, então vantagens, forjas e armaduras de es
 **Sombras do Vazio** (inspiradas no Vazio de Hollow Knight): quem morre Esvaziado deixa uma sombra de olhos brancos. Ela atravessa
 paredes, luta pelo dragão por meio minuto e depois volta para dentro dele, devolvendo 2% da vida. São até 5 por dragão
 (`voidShades`; 0 desliga).
+Quando quem morre é um **jogador**, a sombra é uma **cópia dele**: o mesmo corpo e a mesma skin (braços finos ou largos, chapéu, jaqueta
+e o que mais ele mostra), só que apagada em escuridão, flutuando e se desfazendo em fiapos nos pés e nos ombros. Ela não tem os itens
+nem o nome dele. Se o dragão já tiver todas as sombras, a mais velha das outras dá lugar a ela.
 
 - A **mordida** leva o mesmo efeito, e quem bate de perto num dragão transcendido também recebe um pouco dele.
 - O conjunto completo de **escamas do elemento** segura esses efeitos no primeiro nível.
@@ -883,6 +886,11 @@ mesmos ícones, só a cor muda. **Aceita os acabamentos de armadura** (moldes de
 - **Espadas:** as de osso de dragão, de aço dracônico e da liga têm a lâmina animada e, a cada golpe, deixam um rastro do elemento:
   fogo que ondula, raio quebrado em ângulos, linhas finas de vento, água, veneno, sculk e assim por diante. Vale também para as
   de fogo, gelo e raio do Ice and Fire. Desligue em `swordEffects`.
+- **Espadas vivas:** na mão e no inventário, essas mesmas espadas ficam animadas o tempo todo. Em volta da lâmina corre a aura do
+  elemento, e a espada balança do jeito dele: chamas que sobem; cristais de gelo que piscam; raios que saltam e um tremor de vez em
+  quando; veneno que incha, pinga e solta bolhas; o pulso do sculk; um fio de água enrolado; células que se dividem; almas que sobem;
+  anéis de vento; partículas do End puxadas para dentro. As da liga têm uma versão mais forte da forma delas (a do Vazio tem
+  tentáculos). Na mão o balanço é pequeno, para não atrapalhar a mira. Desligue em `swordAura`.
 - **Aço dracônico:** ferramentas e armaduras têm um brilho leve que corre pela peça, parecido com o de encantamento, na cor do elemento.
 - **Liga da Transcendência:** brilho mais forte, e as marcas da armadura acendem e **pulsam** no ritmo da forma. Os dois
   brilhos se desligam em `gearSheen`.
@@ -928,39 +936,41 @@ Perto de quais estruturas o dragão do End faz ninho: `data/poisondragons/tags/w
 ## Desempenho
 
 Os dragões com mutações (asas, caudas e cabeças extras, chifres e cristais) são desenhados pela placa de vídeo, com a
-malha montada uma vez e só a pose atualizada a cada quadro. Com um pacote de shaders, o desenho passa pelo processador:
-só as faces de costas ou menores que um pixel ficam de fora, a luz de cada osso é calculada uma vez por quadro e
-reaproveitada em todas as camadas, os brilhos usam uma malha só com os pixels acesos, e no mapa de sombras as faces vão
-inteiras. O sopro sai completo até 32 blocos da
+malha montada uma vez e só a pose atualizada a cada quadro. Com um pacote de shaders é igual: a placa põe o dragão na pose
+uma vez para a câmera e uma para o sol, e todas as camadas (corpo, brilhos, olhos, cristais) reaproveitam o resultado. Só as
+faces de costas ou menores que um pixel ficam de fora. Se a placa não aceitar esse caminho, o mod volta sozinho para o antigo, pelo
+processador (há um aviso no `latest.log`). O sopro sai completo até 32 blocos da
 câmera e vai rareando daí em diante.
 
 Medido na vitrine (`POISONDRAGONS_VITRINE=medida`) em 1920x1080 com o Complementary Reimagined, em quadros por segundo:
 
 | Cena | RTX 4060 |
 |---|---|
-| mundo vazio, sem nenhum dragão | 214 |
-| 1 dragão de bactéria | 213 |
-| 4 dragões de bactéria soprando ao mesmo tempo | 160 |
-| 4 dragões transcendidos soprando ao mesmo tempo | 133 |
-| 16 dragões fantasma | 99 |
-| 16 dragões de bactéria | 91 |
-| 16 dragões transcendidos, formas misturadas | 79 a 84 |
-| 16 dragões dos ventos | 77 |
-| 16 dragões do End | 98 |
-| 4 dragões do End soprando ao mesmo tempo | 120 |
-| 16 dragões Ômega com Asas de Titã | 133 |
-| 4 dragões de vento e Tornado soprando ao mesmo tempo | 139 |
-| 16 Tornados | 53 a 65 |
-| 16 dragões com ossos cristalizados, asas a mais e cinco caudas | 36 a 40 |
-| 16 dragões com quase todas as mutações ao mesmo tempo | 25 |
+| mundo vazio, sem nenhum dragão | 143 a 183 |
+| 1 dragão de bactéria | 169 |
+| 4 dragões de bactéria soprando ao mesmo tempo | 101 |
+| 4 dragões transcendidos soprando ao mesmo tempo | 92 |
+| 4 dragões do End soprando ao mesmo tempo | 82 |
+| 4 dragões de vento e Tornado soprando ao mesmo tempo | 91 |
+| 16 dragões comuns do Ice and Fire | 70 |
+| 16 dragões fantasma | 109 |
+| 16 dragões de bactéria | 95 |
+| 16 dragões transcendidos, formas misturadas | 97 |
+| 16 dragões dos ventos | 97 |
+| 16 dragões do End | 97 |
+| 16 dragões Ômega com Asas de Titã | 144 |
+| 16 Tornados | 102 |
+| 16 dragões com ossos cristalizados, asas a mais e cinco caudas | 115 |
+| 16 dragões com quase todas as mutações ao mesmo tempo | 77 (antes, 25) |
 
-As duas últimas são provas de esforço: cada dragão desses pesa como dois ou três comuns. Pelas contas, até uns 6
-juntos na tela o jogo fica acima de 60. No modpack inteiro (80 mods) os números são parecidos: 16 dragões do End, 82; quatro soprando, 70.
+Medido em 22/12 com outros programas abertos no computador (com ele livre, o mundo vazio chega a 214). A última cena é a prova de
+esforço: três cabeças, pelos, chifres, asas, patas e caudas a mais, e quatro deles cromados.
+No modpack inteiro (80 mods): 72 na prova de esforço e 132 com 16 Tornados.
 
 Na placa integrada (Intel UHD) o shader sozinho já limita: uns 48 com o mundo vazio e 44 com 16 dragões.
 
 **A imagem perde alguma coisa com isso?** Foi conferido: com o jogo pausado, a mesma cena foi fotografada com e sem o corte
-das faces miúdas (`POISONDRAGONS_VITRINE=qualidade`). A diferença entre as duas é do tamanho do ruído que o próprio shader faz
+das faces miúdas (`POISONDRAGONS_VITRINE=qualidade`), e com a pose feita na placa e no processador (`POISONDRAGONS_VITRINE=igual`). A diferença entre as duas é do tamanho do ruído que o próprio shader faz
 entre duas fotos iguais.
 
 **Confira em que placa o jogo está rodando.** Em notebooks com duas, o Windows costuma abrir o Minecraft na integrada, e aí
@@ -991,4 +1001,4 @@ categoria (`wildRankChance`), a amizade e os carinhos (`friendshipRate`, `friend
 corpo), a transcendência (seção `transcendence`: `transcendChance`, `transcendDays`, `stageSevenDays`,
 `transcendCooldownTicks`, `stageSevenBonus`, `stageSevenFear`, `ascendedBreathDamage`, `ascendedBreathChangesBlocks`, `alloyNeedsTranscendedBreath`, `voidShades`), os pesos das raridades das mutações (`mutationRarityWeights`, de comum a lendário), se a genética vale para os dragões nativos, a chance de
 portadores e de desenhos na natureza, se as mutações mudam os atributos e se o dragão luminoso ilumina com o Dynamic
-Lights. No cliente, `config/poisondragons-client.toml` tem `fastDragons` (ver **Desempenho**), `swordEffects` e `gearSheen` (ver **Efeitos das armas e armaduras**).
+Lights. No cliente, `config/poisondragons-client.toml` tem `fastDragons` (ver **Desempenho**), `swordEffects`, `swordAura` e `gearSheen` (ver **Efeitos das armas e armaduras**).

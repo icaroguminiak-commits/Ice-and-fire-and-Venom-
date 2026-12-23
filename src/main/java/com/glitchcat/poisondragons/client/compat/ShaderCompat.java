@@ -1,5 +1,6 @@
 package com.glitchcat.poisondragons.client.compat;
 
+import net.minecraft.client.renderer.RenderType;
 import com.glitchcat.poisondragons.PoisonDragons;
 import com.glitchcat.poisondragons.client.texture.DragonTexture;
 import com.mojang.blaze3d.platform.NativeImage;
@@ -32,6 +33,12 @@ public final class ShaderCompat {
     private static MethodHandle inUse;
     private static MethodHandle shadow;
     private static boolean on;
+    /** O que o Iris sabe da entidade que está sendo desenhada; os pacotes leem isso em cada vértice. */
+    private static MethodHandle entity, blockEntity, item;
+    /** De que jeito um tipo de desenho se mistura à cena: decide a vez dele no lote do Iris. */
+    private static MethodHandle getBlending, setBlending;
+    private static final String[] STATES = {"net.irisshaders.iris.uniforms.CapturedRenderingState", "net.coderbot.iris.uniforms.CapturedRenderingState"};
+    private static final String[] BLENDINGS = {"net.irisshaders.batchedentityrendering.impl.", "net.coderbot.batchedentityrendering.impl."};
 
     private ShaderCompat() {
     }
@@ -51,6 +58,33 @@ public final class ShaderCompat {
                 shadow = lookup.findVirtual(api, "isRenderingShadowPass", query).bindTo(instance);
             } catch (ReflectiveOperationException | LinkageError e) {
                 PoisonDragons.LOGGER.warn("API de shaders não encontrada ({}): {}", name, e.toString());
+            }
+        }
+        MethodHandles.Lookup lookup = MethodHandles.publicLookup();
+        for (String name : STATES) {
+            try {
+                Class<?> type = Class.forName(name);
+                Object instance = type.getField("INSTANCE").get(null);
+                MethodType number = MethodType.methodType(int.class);
+                MethodHandle e = lookup.findVirtual(type, "getCurrentRenderedEntity", number).bindTo(instance);
+                MethodHandle b = lookup.findVirtual(type, "getCurrentRenderedBlockEntity", number).bindTo(instance);
+                item = lookup.findVirtual(type, "getCurrentRenderedItem", number).bindTo(instance);
+                blockEntity = b;
+                entity = e;
+                break;
+            } catch (ReflectiveOperationException | LinkageError e) {
+                // outra versão: tenta o próximo nome
+            }
+        }
+        for (String pkg : BLENDINGS) {
+            try {
+                Class<?> holder = Class.forName(pkg + "BlendingStateHolder"), kind = Class.forName(pkg + "TransparencyType");
+                MethodHandle get = lookup.findVirtual(holder, "getTransparencyType", MethodType.methodType(kind));
+                setBlending = lookup.findVirtual(holder, "setTransparencyType", MethodType.methodType(void.class, kind));
+                getBlending = get;
+                break;
+            } catch (ReflectiveOperationException | LinkageError e) {
+                // idem
             }
         }
         for (String pkg : PBR_PACKAGES) {
@@ -114,6 +148,40 @@ public final class ShaderCompat {
     /** Se o que está sendo desenhado agora é o mapa de sombras. */
     public static boolean shadowPass() {
         return on && query(shadow);
+    }
+
+    /** Se dá para entregar vértices prontos a esta versão dos shaders com tudo o que ela põe neles. */
+    public static boolean canSkin() {
+        return entity != null && getBlending != null;
+    }
+
+    public static int entity() {
+        return number(entity);
+    }
+
+    public static int blockEntity() {
+        return number(blockEntity);
+    }
+
+    public static int item() {
+        return number(item);
+    }
+
+    private static int number(MethodHandle handle) {
+        try {
+            return handle == null ? 0 : (int) handle.invokeExact();
+        } catch (Throwable t) {
+            return 0;
+        }
+    }
+
+    /** Põe {@code copy} na mesma vez de {@code base} no lote do Iris. */
+    public static void sameBlending(RenderType base, RenderType copy) {
+        try {
+            setBlending.invoke(copy, getBlending.invoke(base));
+        } catch (Throwable t) {
+            PoisonDragons.LOGGER.warn("Ordem de desenho dos shaders não encontrada: {}", t.toString());
+        }
     }
 
     private static boolean query(MethodHandle handle) {

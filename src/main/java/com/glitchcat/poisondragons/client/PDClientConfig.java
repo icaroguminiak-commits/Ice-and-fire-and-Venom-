@@ -9,6 +9,7 @@ public final class PDClientConfig {
 
     public static final ForgeConfigSpec.BooleanValue SWORD_EFFECTS;
     public static final ForgeConfigSpec.BooleanValue GEAR_SHEEN;
+    public static final ForgeConfigSpec.BooleanValue SWORD_AURA;
 
     static {
         ForgeConfigSpec.Builder b = new ForgeConfigSpec.Builder();
@@ -19,6 +20,8 @@ public final class PDClientConfig {
                 .define("swordEffects", true);
         GEAR_SHEEN = b.comment("Reflexo no aço dracônico e pulsar da armadura da Liga da Transcendência.")
                 .define("gearSheen", true);
+        SWORD_AURA = b.comment("Espadas elementais animadas na mão e no inventário (aura do elemento e balanço).")
+                .define("swordAura", true);
         SPEC = b.build();
     }
 

@@ -1,5 +1,11 @@
 package com.glitchcat.poisondragons.transcend;
 
+import java.util.List;
+import net.minecraft.world.entity.player.PlayerModelPart;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.nbt.NbtUtils;
+import net.minecraft.nbt.CompoundTag;
+import com.mojang.authlib.GameProfile;
 import com.github.alexthe666.iceandfire.entity.EntityDragonBase;
 import com.glitchcat.poisondragons.PDConfig;
 import com.glitchcat.poisondragons.registry.PDEffects;
@@ -40,6 +46,16 @@ public class EntityVoidShade extends Mob {
     public static final float RETURN_HEAL = 0.02F;
     private static final EntityDataAccessor<Float> SIZE = SynchedEntityData.defineId(EntityVoidShade.class, EntityDataSerializers.FLOAT);
 
+    /** De quem é a sombra: o perfil do jogador que morreu (com a skin) e as camadas dela que ele mostra. Vazio nas outras. */
+    private static final EntityDataAccessor<CompoundTag> LIKENESS = SynchedEntityData.defineId(EntityVoidShade.class, EntityDataSerializers.COMPOUND_TAG);
+
+    @Nullable
+    private GameProfile likeness;
+    private int shownParts;
+    /** Só no cliente: a textura e o modelo, resolvidos uma vez ({@code client.render.ShadeSkin}). */
+    @Nullable
+    public Object skin;
+
     @Nullable
     private EntityDragonBase dragon;
     @Nullable
@@ -74,8 +90,48 @@ public class EntityVoidShade extends Mob {
         return shade;
     }
 
+    /**
+     * A sombra de quem morreu esvaziado. A de um jogador é uma cópia dele, do tamanho dele; se o dragão já tem todas as
+     * sombras que pode ter, uma das outras dá lugar a ela.
+     */
+    @Nullable
+    public static EntityVoidShade riseFrom(EntityDragonBase dragon, LivingEntity dead) {
+        if (!(dead instanceof Player player)) {
+            return rise(dragon, dead.position(), dead.getBbHeight() / 1.6F);
+        }
+        if (PDConfig.VOID_SHADES.get() > 0 && count(dragon) >= PDConfig.VOID_SHADES.get()) {
+            of(dragon).stream().filter(s -> s.likeness == null).max(Comparator.comparingInt(s -> s.tickCount)).ifPresent(EntityVoidShade::vanish);
+        }
+        EntityVoidShade shade = rise(dragon, dead.position(), 1.8F / 1.6F * player.getScale());
+        if (shade != null) {
+            CompoundTag tag = NbtUtils.writeGameProfile(new CompoundTag(), player.getGameProfile());
+            int parts = 0;
+            for (PlayerModelPart part : PlayerModelPart.values()) {
+                parts |= player.isModelPartShown(part) ? part.getMask() : 0;
+            }
+            tag.putInt("Parts", parts);
+            shade.entityData.set(LIKENESS, tag);
+            shade.moveTo(dead.getX(), dead.getY(), dead.getZ(), dead.getYRot(), 0.0F);
+        }
+        return shade;
+    }
+
+    private static List<EntityVoidShade> of(EntityDragonBase dragon) {
+        return dragon.level().getEntitiesOfClass(EntityVoidShade.class, dragon.getBoundingBox().inflate(64.0D), s -> s.dragon == dragon && s.isAlive());
+    }
+
+    /** O jogador de quem esta sombra é a cópia, ou null. */
+    @Nullable
+    public GameProfile likeness() {
+        return this.likeness;
+    }
+
+    public boolean shows(PlayerModelPart part) {
+        return (this.shownParts & part.getMask()) != 0;
+    }
+
     public static int count(EntityDragonBase dragon) {
-        return dragon.level().getEntitiesOfClass(EntityVoidShade.class, dragon.getBoundingBox().inflate(64.0D), s -> s.dragon == dragon && s.isAlive()).size();
+        return of(dragon).size();
     }
 
     @Nullable
@@ -91,6 +147,7 @@ public class EntityVoidShade extends Mob {
     protected void defineSynchedData() {
         super.defineSynchedData();
         this.entityData.define(SIZE, 1.0F);
+        this.entityData.define(LIKENESS, new CompoundTag());
     }
 
     @Override
@@ -98,6 +155,11 @@ public class EntityVoidShade extends Mob {
         super.onSyncedDataUpdated(key);
         if (SIZE.equals(key)) {
             this.refreshDimensions();
+        } else if (LIKENESS.equals(key)) {
+            CompoundTag tag = this.entityData.get(LIKENESS);
+            this.likeness = tag.isEmpty() ? null : NbtUtils.readGameProfile(tag);
+            this.shownParts = tag.getInt("Parts");
+            this.skin = null;
         }
     }
 
@@ -174,7 +236,7 @@ public class EntityVoidShade extends Mob {
         }
         AABB area = d.getBoundingBox().inflate(24.0D);
         return this.level().getEntitiesOfClass(LivingEntity.class, area, e -> e.isAlive() && e != this && !(e instanceof EntityVoidShade)
-                        && (e instanceof Enemy || e.hasEffect(PDEffects.HOLLOWED.get()) && !(e instanceof net.minecraft.world.entity.player.Player)) && AscendedBreath.canHit(d, e))
+                        && (e instanceof Enemy || e.hasEffect(PDEffects.HOLLOWED.get()) && !(e instanceof Player)) && AscendedBreath.canHit(d, e))
                 .stream().min(Comparator.comparingDouble(this::distanceToSqr)).orElse(null);
     }
 

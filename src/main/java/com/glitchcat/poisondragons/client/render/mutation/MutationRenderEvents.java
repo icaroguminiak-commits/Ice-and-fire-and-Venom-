@@ -61,6 +61,13 @@ public final class MutationRenderEvents {
             }
         }
 
+        @SubscribeEvent
+        public static void onFrame(TickEvent.RenderTickEvent event) {
+            if (event.phase == TickEvent.Phase.START) {
+                DragonSkinner.frame();
+            }
+        }
+
         @SubscribeEvent(priority = EventPriority.LOWEST)
         public static void onPre(RenderLivingEvent.Pre<?, ?> event) {
             if (event.getEntity() instanceof EntityDragonBase dragon && DragonRenderState.waiting(dragon)) {

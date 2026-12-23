@@ -23,6 +23,7 @@ public abstract class RenderBuffersMixin {
     @Inject(method = "<init>", at = @At("RETURN"), require = 0)
     private void poisondragons$sheens(CallbackInfo ci) {
         GearRenderTypes.items().forEach(t -> this.fixedBuffers.put(t, new BufferBuilder(t.bufferSize())));
+        GearRenderTypes.auras().forEach(t -> this.fixedBuffers.put(t, new BufferBuilder(t.bufferSize())));
         GearRenderTypes.armors().forEach(t -> this.fixedBuffers.put(t, new BufferBuilder(t.bufferSize())));
     }
 }

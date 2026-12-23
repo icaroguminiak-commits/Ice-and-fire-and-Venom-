@@ -85,7 +85,7 @@ public final class DragonMesh {
     private int facing;
     private static final int KEEP_ALL = 0, EYE = 1, SUN = 2;
     /** Diagonal mínima de uma face no mapa de sombras, em blocos: menos que um ponto do mapa. */
-    private static final float SHADOW_TEXEL = 0.06F;
+    static final float SHADOW_TEXEL = 0.06F;
     /** Quanto a face de trás de uma folha (a membrana da asa) fica atrás da da frente, em blocos. */
     private static final float BEHIND = 0.003F;
     /** Só para conferir a qualidade: {@code -Dpoisondragons.semCortes=true} desenha até as faces que ninguém veria. */
@@ -146,13 +146,13 @@ public final class DragonMesh {
     static DragonMesh of(MutationRig rig, PoseStack pose) {
         DragonMesh mesh = INSTANCE;
         Matrix4f at = pose.last().pose();
-        if (mesh.rig == rig && mesh.stamp == MutationRig.stamp() && mesh.nudged == rig.drawnByGpu() && mesh.root.equals(at)) {
+        if (mesh.rig == rig && mesh.stamp == MutationRig.stamp() && mesh.nudged == rig.onGpu() && mesh.root.equals(at)) {
             return mesh;
         }
         mesh.rig = rig;
         mesh.generation++;
         mesh.stamp = MutationRig.stamp();
-        mesh.nudged = rig.drawnByGpu();
+        mesh.nudged = rig.onGpu();
         mesh.root.set(at);
         mesh.rootNormal.set(pose.last().normal());
         mesh.metal = rig.metal();

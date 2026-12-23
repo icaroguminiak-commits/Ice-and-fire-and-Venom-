@@ -1,5 +1,7 @@
 package com.glitchcat.poisondragons.client.render.mutation;
 
+import net.minecraft.client.renderer.RenderType;
+import net.minecraft.client.renderer.MultiBufferSource;
 import com.github.alexthe666.citadel.client.model.AdvancedModelBox;
 import com.github.alexthe666.citadel.client.model.TabulaModel;
 import com.github.alexthe666.citadel.client.model.basic.BasicModelPart;
@@ -71,6 +73,8 @@ public final class MutationRig {
     private boolean ghostPending;
     /** O dragão da vez saiu inteiro pela {@link DragonGpu}: as camadas comuns não se repetem. */
     private boolean drawnByGpu;
+    /** Com shaders: os vértices do dragão da vez já estão na placa de vídeo ({@link DragonSkinner}) e as camadas saem de lá. */
+    private boolean skinned;
 
     private final Limb[] wings = new Limb[4];
     private final Limb[] legs = new Limb[7];
@@ -225,6 +229,7 @@ public final class MutationRig {
         active = null;
         DragonMesh.clear();
         DragonGpu.clear();
+        DragonSkinner.clear();
     }
 
     static MutationRig of(TabulaModel model) {
@@ -259,6 +264,14 @@ public final class MutationRig {
             rig.drawnByGpu = true;
             return true;
         }
+        if (rig.bodyPending && rig.state != null && r == 1F && g == 1F && b == 1F && a == 1F && DragonSkinner.ready()
+                && rig.state.textures(rig.dragon) != null && !Minecraft.getInstance().shouldEntityAppearGlowing(rig.dragon)
+                && DragonSkinner.of(rig, pose) != null) {
+            rig.bodyPending = false; // o corpo sai com as outras camadas, no MutationLayer
+            rig.skinned = true;
+            rig.ghostPending = rig.state.phenotype.ghostly();
+            return true;
+        }
         if (rig.bodyPending && rig.state != null && rig.state.phenotype.ghostly() && rig.state.textures(rig.dragon) != null) {
             rig.bodyPending = false;
             rig.ghostPending = true;
@@ -275,14 +288,36 @@ public final class MutationRig {
     }
 
     /** Uma armadura por cima do dragão desenhado pela placa de vídeo; false se o modelo tem de ser desenhado do jeito comum. */
-    public static boolean cover(TabulaModel model, PoseStack pose, ResourceLocation texture, int light) {
+    public static boolean cover(TabulaModel model, PoseStack pose, MultiBufferSource buffers, ResourceLocation texture, int light) {
         MutationRig rig = active;
+        if (rig != null && rig.skinned && rig == RIGS.get(model)) {
+            DragonSkinner.Posed posed = DragonSkinner.of(rig, pose);
+            if (posed != null) {
+                DragonSkinner.part(posed, buffers, DragonSkeleton.BODY, RenderType.entityCutoutNoCull(texture), light, OverlayTexture.NO_OVERLAY,
+                        1F, 1F, 1F, false);
+                return true;
+            }
+        }
         return rig != null && rig.drawnByGpu && rig == RIGS.get(model)
                 && DragonGpu.cover(rig, pose, Minecraft.getInstance().getTextureManager().getTexture(texture), light, OverlayTexture.NO_OVERLAY);
     }
 
     boolean drawnByGpu() {
         return drawnByGpu;
+    }
+
+    boolean skinned() {
+        return skinned;
+    }
+
+    /** O corpo já saiu (ou vai sair) pela placa de vídeo: o que a CPU puser por cima chega um nada mais perto. */
+    boolean onGpu() {
+        return drawnByGpu || skinned;
+    }
+
+    @Nullable
+    DragonRenderState state() {
+        return state;
     }
 
     boolean ghostPending() {
@@ -299,6 +334,15 @@ public final class MutationRig {
 
     List<DragonEyePainter.EyeSpot> eyeSpots() {
         return eyeSpots;
+    }
+
+    @Nullable
+    EntityDragonBase dragon() {
+        return dragon;
+    }
+
+    float age() {
+        return age;
     }
 
     float time() {
@@ -330,6 +374,7 @@ public final class MutationRig {
         rig.age = ageInTicks;
         rig.dragon = dragon;
         rig.drawnByGpu = false;
+        rig.skinned = false;
         rig.ghostPending = false;
         rig.state = DragonRenderState.of(dragon);
         rig.bodyPending = !dragon.isInvisible();

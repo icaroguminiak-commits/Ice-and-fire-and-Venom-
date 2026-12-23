@@ -14,6 +14,7 @@ import com.glitchcat.poisondragons.genetics.DragonRank;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 import net.minecraft.client.renderer.LightTexture;
+import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.entity.LivingEntityRenderer;
 import net.minecraft.client.renderer.entity.RenderLayerParent;
@@ -66,7 +67,9 @@ public class MutationLayer extends RenderLayer<EntityDragonBase, AdvancedEntityM
     private void layers(PoseStack pose, MultiBufferSource buffers, int light, EntityDragonBase dragon, DragonRenderState state, Textures tex,
                         MutationRig rig, boolean eyesOpen, float ageInTicks) {
         DragonMorphology m = state.morphology;
-        DragonMesh mesh = DragonMesh.of(rig, pose);
+        DragonSkinner.Posed posed = rig.skinned() ? DragonSkinner.of(rig, pose) : null;
+        DragonMesh mesh = posed == null ? DragonMesh.of(rig, pose) : null;
+        DragonBrush brush = new DragonBrush(mesh, posed, buffers, state.metalByShaders());
         int overlay = LivingEntityRenderer.getOverlayCoords(dragon, 0.0F);
         int sculk = state.sculkLight();
         boolean metal = state.metalByShaders();
@@ -78,51 +81,41 @@ public class MutationLayer extends RenderLayer<EntityDragonBase, AdvancedEntityM
             }
             // primeiro o que se vê através do corpo, depois a profundidade do corpo, depois o corpo
             int lit = spectralLight(light);
-            atlas(mesh, buffers, state, lit, overlay, sculk);
-            VertexConsumer depth = buffers.getBuffer(tex.ghostDepth);
-            mesh.emitBody(depth, lit, overlay, 1F, 1F, 1F, 1F);
-            mesh.emit(mesh.pieces, depth, lit, overlay, 1F, 1F, 1F);
-            mesh.emit(mesh.tips, depth, lit, overlay, 1F, 1F, 1F);
-            VertexConsumer vc = buffers.getBuffer(tex.ghostBody);
-            mesh.emitBody(vc, lit, overlay, 1F, 1F, 1F, 1F);
-            mesh.emit(mesh.pieces, vc, lit, overlay, 1F, 1F, 1F);
-            mesh.emit(mesh.tips, vc, lit, overlay, 1F, 1F, 1F);
-        } else if (mesh.pieces.size > 0 || mesh.tips.size > 0) {
-            VertexConsumer vc = buffers.getBuffer(tex.bodyType);
-            if (metal) {
-                mesh.emitMetal(mesh.pieces, vc, light, overlay);
-                mesh.emitMetal(mesh.tips, vc, light, overlay);
-            } else {
-                mesh.emit(mesh.pieces, vc, light, overlay, 1F, 1F, 1F);
-                mesh.emit(mesh.tips, vc, light, overlay, 1F, 1F, 1F);
+            atlas(brush, state, lit, overlay, sculk);
+            for (RenderType type : new RenderType[]{tex.ghostDepth, tex.ghostBody}) {
+                brush.part(DragonSkeleton.BODY, type, lit, overlay, 1F, 1F, 1F);
+                brush.part(DragonSkeleton.PIECE, type, lit, overlay, 1F, 1F, 1F);
+                brush.part(DragonSkeleton.TIP, type, lit, overlay, 1F, 1F, 1F);
             }
-        }
-        if (!ghost) {
-            atlas(mesh, buffers, state, light, overlay, sculk);
+        } else {
+            if (posed != null) {
+                brush.skin(DragonSkeleton.BODY, tex.bodyType, light, overlay); // pela CPU, o corpo já saiu antes das camadas
+            }
+            if (brush.has(DragonSkeleton.PIECE) || brush.has(DragonSkeleton.TIP)) {
+                brush.skin(DragonSkeleton.PIECE, tex.bodyType, light, overlay);
+                brush.skin(DragonSkeleton.TIP, tex.bodyType, light, overlay);
+            }
+            atlas(brush, state, light, overlay, sculk);
         }
         if (m.crystalBones()) {
-            gems(mesh, mesh.gems, 0xFFFFFF, buffers, light, overlay, dragon, state, ageInTicks);
-            gems(mesh, mesh.gemsTinted, state.phenotype.boneTint(), buffers, light, overlay, dragon, state, ageInTicks);
+            gems(brush, DragonSkeleton.GEM, 0xFFFFFF, light, overlay, dragon, state, ageInTicks);
+            gems(brush, DragonSkeleton.GEM_TINTED, state.phenotype.boneTint(), light, overlay, dragon, state, ageInTicks);
         }
         if (ShaderCompat.shadowPass()) {
             return;
         }
         if (tex.matte != null) {
-            if (!metal) {
+            if (!metal && mesh != null) {
                 ChromeReflection.overlay(mesh, buffers, state.phenotype.primary(), light, overlay);
             }
-            mesh.emitBody(buffers.getBuffer(tex.matte), light, overlay, 1F, 1F, 1F, 1F);
+            brush.part(DragonSkeleton.BODY, tex.matte, light, overlay, 1F, 1F, 1F);
         }
-        if (eyesOpen && mesh.hasAsleepHead()) {
+        if (eyesOpen && brush.asleepHead()) {
             Textures closed = state.textures(dragon, true);
             if (closed != null && closed != tex) {
-                if (metal) {
-                    mesh.emitMetalAsleepHeads(buffers.getBuffer(closed.bodyType), light, overlay);
-                } else {
-                    mesh.emitHeads(buffers.getBuffer(closed.bodyType), true, light, overlay);
-                }
+                brush.asleepHeads(closed.bodyType, light, overlay, metal);
                 if (closed.matte != null) {
-                    mesh.emitHeads(buffers.getBuffer(closed.matte), true, light, overlay);
+                    brush.asleepHeads(closed.matte, light, overlay, false);
                 }
             }
         }
@@ -130,33 +123,32 @@ public class MutationLayer extends RenderLayer<EntityDragonBase, AdvancedEntityM
         float pulse = pulse(state, ageInTicks + dragon.getId() * 13.7F) * alive;
         if (tex.glow != null) {
             float k = pulses(state) ? pulse : alive;
-            mesh.emitLit(buffers.getBuffer(tex.glow), tex.litGlow, light, k);
+            brush.lit(tex.glow, tex.litGlow, light, k);
         }
-        if (mesh.tendrilsLit.size > 0 && !ghost) {
-            mesh.emit(mesh.tendrilsLit, buffers.getBuffer(DragonRenderTypes.atlasLight(state.phenotype.atlas())), light, NO_OVERLAY,
+        if (brush.has(DragonSkeleton.TENDRIL_LIT) && !ghost) {
+            brush.part(DragonSkeleton.TENDRIL_LIT, DragonRenderTypes.atlasLight(state.phenotype.atlas()), light, NO_OVERLAY,
                     red(sculk) * pulse, green(sculk) * pulse, blue(sculk) * pulse);
         }
         float lum = (m.luminous() <= 0 ? 0F : m.luminous() == 1 ? 0.26F : 0.5F) * alive;
         float tips = lum + (m.glowingTips() ? alive : 0F);
-        if (lum > 0F || tips > 0F && mesh.tips.size > 0) {
-            VertexConsumer vc = buffers.getBuffer(tex.bodyLight);
+        if (lum > 0F || tips > 0F && brush.has(DragonSkeleton.TIP)) {
             if (lum > 0F) {
-                mesh.emitBody(vc, light, NO_OVERLAY, lum, lum, lum, 1F);
-                mesh.emit(mesh.pieces, vc, light, NO_OVERLAY, lum, lum, lum);
+                brush.part(DragonSkeleton.BODY, tex.bodyLight, light, NO_OVERLAY, lum, lum, lum);
+                brush.part(DragonSkeleton.PIECE, tex.bodyLight, light, NO_OVERLAY, lum, lum, lum);
             }
-            mesh.emit(mesh.tips, vc, light, NO_OVERLAY, Math.min(1F, tips), Math.min(1F, tips), Math.min(1F, tips));
+            brush.part(DragonSkeleton.TIP, tex.bodyLight, light, NO_OVERLAY, Math.min(1F, tips), Math.min(1F, tips), Math.min(1F, tips));
         }
         if (eyesOpen) {
-            mesh.emitEyes(buffers.getBuffer(tex.eyes), tex.litEyes, light);
+            brush.eyes(tex.eyes, tex.litEyes, light);
         }
     }
 
     /** As peças próprias da espécie, com a textura delas. */
-    private static void atlas(DragonMesh mesh, MultiBufferSource buffers, DragonRenderState state, int light, int overlay, int tint) {
-        if (mesh.tendrils.size > 0 || mesh.tendrilsLit.size > 0) {
-            VertexConsumer vc = buffers.getBuffer(DragonRenderTypes.atlasType(state.phenotype.atlas()));
-            mesh.emit(mesh.tendrils, vc, light, overlay, red(tint), green(tint), blue(tint));
-            mesh.emit(mesh.tendrilsLit, vc, state.phenotype.ghostly() ? LightTexture.FULL_BRIGHT : light, overlay, red(tint), green(tint), blue(tint));
+    private static void atlas(DragonBrush brush, DragonRenderState state, int light, int overlay, int tint) {
+        if (brush.has(DragonSkeleton.TENDRIL) || brush.has(DragonSkeleton.TENDRIL_LIT)) {
+            RenderType type = DragonRenderTypes.atlasType(state.phenotype.atlas());
+            brush.part(DragonSkeleton.TENDRIL, type, light, overlay, red(tint), green(tint), blue(tint));
+            brush.part(DragonSkeleton.TENDRIL_LIT, type, state.phenotype.ghostly() ? LightTexture.FULL_BRIGHT : light, overlay, red(tint), green(tint), blue(tint));
         }
     }
 
@@ -166,30 +158,28 @@ public class MutationLayer extends RenderLayer<EntityDragonBase, AdvancedEntityM
     }
 
     /** Chifres e espinhos cristalizados, com a textura dos materiais. */
-    private static void gems(DragonMesh mesh, DragonMesh.Section section, int tint, MultiBufferSource buffers, int light, int overlay,
+    private static void gems(DragonBrush brush, int kind, int tint, int light, int overlay,
                              EntityDragonBase dragon, DragonRenderState state, float ageInTicks) {
-        if (section.size == 0) {
+        if (!brush.has(kind)) {
             return;
         }
         float r = red(tint), g = green(tint), b = blue(tint);
         boolean shadow = ShaderCompat.shadowPass();
         boolean metal = state.morphology.metalBones() && !shadow;
-        VertexConsumer vc = buffers.getBuffer(DragonRenderTypes.gems());
         if (metal && ShaderCompat.shadersOn()) {
-            mesh.emitMetalGems(section, vc, light, overlay, r, g, b, true);
+            brush.metalGems(kind, DragonRenderTypes.gems(), light, overlay, r, g, b, true);
         } else {
-            mesh.emit(section, vc, light, overlay, r, g, b);
+            brush.part(kind, DragonRenderTypes.gems(), light, overlay, r, g, b);
             if (metal) {
-                ChromeReflection.overlay(section, buffers, state.phenotype.horn(), light, overlay);
+                ChromeReflection.overlay(brush.section(kind), brush.buffers(), state.phenotype.horn(), light, overlay);
             }
         }
         float glow = boneGlow(state.morphology, dragon, ageInTicks);
         if (glow > 0F && !shadow) {
-            VertexConsumer lit = buffers.getBuffer(DragonRenderTypes.gemsLight());
             if (metal && ShaderCompat.shadersOn()) {
-                mesh.emitMetalGems(section, lit, light, NO_OVERLAY, r * glow, g * glow, b * glow, false);
+                brush.metalGems(kind, DragonRenderTypes.gemsLight(), light, NO_OVERLAY, r * glow, g * glow, b * glow, false);
             } else {
-                mesh.emit(section, lit, light, NO_OVERLAY, r * glow, g * glow, b * glow);
+                brush.part(kind, DragonRenderTypes.gemsLight(), light, NO_OVERLAY, r * glow, g * glow, b * glow);
             }
         }
     }

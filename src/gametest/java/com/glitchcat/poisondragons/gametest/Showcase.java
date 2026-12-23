@@ -997,6 +997,21 @@ public final class Showcase {
                 }
             }
         });
+        shot("vazio_copia", 40, 50, p -> {
+            aim(p, 2, 0.5, 1.2, 4);
+            EntityDragonBase d = ascended(p, Ascension.VOID, 0.5, 18, 40);
+            pose(d, 150F);
+            for (int i = 0; i < 4; i++) {
+                // quatro jogadores inventados: cada identidade tem uma skin padrão diferente (braços finos e largos)
+                net.minecraftforge.common.util.FakePlayer dead = net.minecraftforge.common.util.FakePlayerFactory.get(p.serverLevel(),
+                        new com.mojang.authlib.GameProfile(new java.util.UUID(11L * i + 3, 7L * i), "Dev" + i));
+                dead.moveTo(p.getX() + 2.6 - i * 1.5, Y, p.getZ() + 4 + (i % 2) * 0.5, 180F, 0F);
+                com.glitchcat.poisondragons.transcend.EntityVoidShade v = com.glitchcat.poisondragons.transcend.EntityVoidShade.riseFrom(d, dead);
+                if (v != null) {
+                    v.setNoAi(true);
+                }
+            }
+        });
         shot("tornado_cauda", 70, 55, p -> {
             aim(p, 6, 0.5, 2.5, 20);
             pose(ascended(p, Ascension.TORNADO, 2, 22, 70), 40F);
@@ -1234,6 +1249,42 @@ public final class Showcase {
             }, NONE, NONE_C);
         }
         step("montado_fim", null, false, 2, p -> p.stopRiding(), NONE, NONE_C);
+        // as espadas vivas: todas no inventário, em quatro momentos, e na mão
+        step("espadas", null, false, 10, p -> {
+            clear(p);
+            p.getInventory().clearContent();
+            int i = 9;
+            for (String s : new String[]{"dragonbone_sword_%", "dragonsteel_%_sword"}) {
+                for (String e : new String[]{"fire", "ice", "lightning", "poison", "sculk", "water", "bacteria", "ghost", "wind", "end"}) {
+                    boolean theirs = e.equals("fire") || e.equals("ice") || e.equals("lightning");
+                    p.getInventory().setItem(i++, new ItemStack(theirs
+                            ? net.minecraftforge.registries.ForgeRegistries.ITEMS.getValue(new net.minecraft.resources.ResourceLocation("iceandfire", s.replace("%", e))) : gear(s.replace("%", e))));
+                }
+            }
+            i = 0;
+            for (Ascension f : Ascension.values()) {
+                p.getInventory().setItem(i == 9 ? 29 : i, new ItemStack(gear("transcendence_alloy_" + f.id + "_sword")));
+                i++;
+            }
+        }, NONE, NONE_C);
+        for (int k = 0; k < 3; k++) {
+            step("espadas_tela" + k, null, true, 17, NONE, NONE, () -> {
+                if (!(Minecraft.getInstance().screen instanceof net.minecraft.client.gui.screens.inventory.InventoryScreen)) {
+                    Minecraft.getInstance().setScreen(new net.minecraft.client.gui.screens.inventory.InventoryScreen(Minecraft.getInstance().player));
+                }
+            });
+        }
+        step("espadas_fecha", null, false, 2, p -> p.getInventory().clearContent(), NONE, Showcase::closeScreen);
+        for (String s : new String[]{"iceandfire:dragonbone_sword_fire", "iceandfire:dragonsteel_lightning_sword", "poisondragons:dragonbone_sword_water",
+                "poisondragons:dragonsteel_ghost_sword", "poisondragons:transcendence_alloy_void_sword", "poisondragons:transcendence_alloy_tornado_sword"}) {
+            for (CameraType view : new CameraType[]{CameraType.FIRST_PERSON, CameraType.THIRD_PERSON_FRONT}) {
+                step("espadas_mao_" + s.substring(s.lastIndexOf(':') + 1) + (view == CameraType.FIRST_PERSON ? "_1" : "_3"), view, true, 25, p -> {
+                    clear(p);
+                    look(p, 0F, 5F);
+                    p.setItemSlot(EquipmentSlot.MAINHAND, new ItemStack(net.minecraftforge.registries.ForgeRegistries.ITEMS.getValue(new net.minecraft.resources.ResourceLocation(s))));
+                }, NONE, NONE_C);
+            }
+        }
         step("gear_itens", null, false, 10, p -> {
             clear(p);
             p.getInventory().clearContent();
@@ -1273,6 +1324,42 @@ public final class Showcase {
                 });
             }
             step("qualidade" + far + "_fim", null, false, 5, NONE, NONE, Showcase::closeScreen);
+        }
+        // ---- com shaders, a pose feita na placa de vídeo tem de dar a mesma imagem que a da CPU
+        for (int part = 0; part < 2; part++) {
+            int scene = part;
+            step("igual" + part + "_monta", null, false, 60, p -> {
+                clear(p);
+                aim(p, 4, 0.5, 2.5, 15);
+                if (scene == 0) {
+                    pose(mutant(p, PoisonVariant.byIndex(1), -6, 13, 60, 41, g -> {
+                        both(g.chrome);
+                        g.heads[0] = g.heads[1] = 3;
+                    }), 150F);
+                    pose(mutant(p, PoisonVariant.byIndex(2), 1, 15, 60, 42, g -> {
+                        g.bones[0] = g.bones[1] = BoneMaterial.DIAMOND;
+                        both(g.metallicBones);
+                        both(g.luminous);
+                        g.wings[0] = g.wings[1] = 2;
+                        g.covering[0] = g.covering[1] = Covering.FUR;
+                    }), 140F);
+                    pose(ascended(p, Ascension.VOID, 8, 14, 60), 120F);
+                } else {
+                    pose(dragon(p, PDEntities.GHOST_DRAGON.get(), 1, -7, 14, 60, bred("ghost", 1, 2, 5)), 150F);
+                    pose(dragon(p, PDEntities.WIND_DRAGON.get(), 0, 0.5, 15, 60, bred("wind", 0, 1, 7)), 130F);
+                    EntityDragonBase d = dragon(p, PDEntities.POISON_DRAGON.get(), 0, 8, 14, 60, bred("poison", 0, 1, 3));
+                    pose(d, 120F);
+                }
+            }, NONE, NONE_C);
+            for (String way : new String[]{"gpu", "cpu", "gpu2"}) {
+                step("igual" + part + "_" + way, null, false, 40, NONE, NONE, () -> {
+                    com.glitchcat.poisondragons.client.render.mutation.DragonSkinner.off = way.equals("cpu");
+                    if (!(Minecraft.getInstance().screen instanceof Frozen)) {
+                        Minecraft.getInstance().setScreen(new Frozen());
+                    }
+                });
+            }
+            step("igual" + part + "_fim", null, false, 5, NONE, NONE, Showcase::closeScreen);
         }
         step("wind_variantes", CameraType.FIRST_PERSON, false, 80, p -> {
             clear(p);

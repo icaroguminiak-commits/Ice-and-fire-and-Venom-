@@ -126,7 +126,7 @@ public class RenderGeneticDragon extends MobRenderer<EntityDragonBase, AdvancedE
                         case LIGHTNING -> armor.LIGHTNINGTEXTURE;
                     };
                 }
-                if (this.getParentModel() instanceof TabulaModel tabula && MutationRig.cover(tabula, pose, tex, light)) {
+                if (this.getParentModel() instanceof TabulaModel tabula && MutationRig.cover(tabula, pose, buffers, tex, light)) {
                     continue;
                 }
                 VertexConsumer vc = buffers.getBuffer(RenderType.entityCutoutNoCull(tex));

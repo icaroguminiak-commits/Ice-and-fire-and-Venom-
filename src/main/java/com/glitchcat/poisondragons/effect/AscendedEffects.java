@@ -234,7 +234,7 @@ public final class AscendedEffects {
         com.github.alexthe666.iceandfire.entity.EntityDragonBase dragon = by.getDirectEntity() instanceof com.github.alexthe666.iceandfire.entity.EntityDragonBase d ? d
                 : by.getEntity() instanceof com.github.alexthe666.iceandfire.entity.EntityDragonBase d ? d : null;
         if (dragon != null && com.glitchcat.poisondragons.transcend.Transcendence.form(dragon) == com.glitchcat.poisondragons.transcend.Ascension.VOID) {
-            com.glitchcat.poisondragons.transcend.EntityVoidShade.rise(dragon, dead.position(), dead.getBbHeight() / 1.6F);
+            com.glitchcat.poisondragons.transcend.EntityVoidShade.riseFrom(dragon, dead);
         }
     }
 

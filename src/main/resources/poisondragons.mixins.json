@@ -24,7 +24,8 @@
     "client.ItemRendererMixin",
     "client.LayerDragonEyesMixin",
     "client.RenderBuffersMixin",
-    "client.RenderDragonBaseMixin"
+    "client.RenderDragonBaseMixin",
+    "client.VertexBufferMixin"
   ],
   "injectors": {
     "defaultRequire": 1
