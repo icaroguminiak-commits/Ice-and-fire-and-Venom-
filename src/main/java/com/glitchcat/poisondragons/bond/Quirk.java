@@ -28,7 +28,9 @@ public enum Quirk {
     /** Sai para explorar e volta com um achado. */
     EXPLORER("explorer"),
     /** Defende o dono ferido, qualquer que seja a ordem (menos sentado). */
-    PROTECTIVE("protective");
+    PROTECTIVE("protective"),
+    /** Só dorme bem enrolado no dono; crescido, pega-o pela gola e o leva para dormir no ninho. */
+    CUDDLER("cuddler");
 
     private static final Quirk[] VALUES = values();
 
@@ -47,15 +49,21 @@ public enum Quirk {
         float[] score = new float[VALUES.length];
         Quirk first = null, second = null;
         for (Quirk q : VALUES) {
+            if (q == CUDDLER) {
+                continue; // veio depois: só ocupa a vaga da segunda mania, para ninguém perder as que já tinha
+            }
             score[q.ordinal()] = 0.6F * q.leaning(mood) + 0.3F * q.leaning(shade) + (q == ofSpecies(species) ? 0.22F : 0F) + 0.55F * r.nextFloat();
             if (first == null || score[q.ordinal()] > score[first.ordinal()]) {
                 first = q;
             }
         }
         for (Quirk q : VALUES) {
-            if (q != first && !q.clashes(first) && score[q.ordinal()] > 0.6F && (second == null || score[q.ordinal()] > score[second.ordinal()])) {
+            if (q != first && q != CUDDLER && !q.clashes(first) && score[q.ordinal()] > 0.6F && (second == null || score[q.ordinal()] > score[second.ordinal()])) {
                 second = q;
             }
+        }
+        if (second == null && 0.6F * CUDDLER.leaning(mood) + 0.3F * CUDDLER.leaning(shade) + 0.75F * r.nextFloat() > 0.6F) {
+            second = CUDDLER;
         }
         return second == null ? List.of(first) : List.of(first, second);
     }
@@ -69,6 +77,16 @@ public enum Quirk {
     }
 
     private float leaning(Temperament t) {
+        if (this == CUDDLER) {
+            return switch (t) {
+                case NEEDY -> 1F;
+                case SLEEPY -> 0.6F;
+                case TIMID, JEALOUS -> 0.5F;
+                case CALM -> 0.4F;
+                case PLAYFUL -> 0.3F;
+                default -> 0F;
+            };
+        }
         return switch (t) {
             case AGGRESSIVE -> this == TERRITORIAL ? 1F : this == PROTECTIVE ? 0.6F : 0F;
             case CALM -> this == NESTER ? 0.8F : this == LAZY || this == COMPANION ? 0.4F : 0F;

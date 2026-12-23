@@ -1,6 +1,7 @@
 package com.glitchcat.poisondragons.client.screen;
 
 import com.glitchcat.poisondragons.PDConfig;
+import com.glitchcat.poisondragons.transcend.AscendedLook;
 import com.glitchcat.poisondragons.transcend.Ascension;
 import com.glitchcat.poisondragons.transcend.Transcendence;
 import com.glitchcat.poisondragons.bond.BondPerk;
@@ -283,6 +284,7 @@ public class DnaScreen extends Screen {
             wrapped(out, ready ? Component.translatable("poisondragons.dna.form.ready")
                     : Component.translatable("poisondragons.dna.form.young", PDConfig.TRANSCEND_DAYS.get(), days), ready ? GREEN : FADED, W - 148);
         } else {
+            text(out, AscendedLook.of(dragon).fullName(), INK);
             wrapped(out, form.description(), INK, W - 148);
             boolean top = Transcendence.isStageSeven(dragon);
             wrapped(out, top ? Component.translatable("poisondragons.dna.form.stage_seven", Math.round(PDConfig.STAGE_SEVEN_BONUS.get() * 100D))

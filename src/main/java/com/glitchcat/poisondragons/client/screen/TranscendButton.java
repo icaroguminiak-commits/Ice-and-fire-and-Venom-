@@ -7,6 +7,7 @@ import com.glitchcat.poisondragons.PDConfig;
 import com.glitchcat.poisondragons.PoisonDragons;
 import com.glitchcat.poisondragons.network.PDNetwork;
 import com.glitchcat.poisondragons.network.TranscendPacket;
+import com.glitchcat.poisondragons.transcend.AscendedLook;
 import com.glitchcat.poisondragons.transcend.Ascension;
 import com.glitchcat.poisondragons.transcend.Transcendence;
 import net.minecraft.client.Minecraft;
@@ -88,8 +89,8 @@ public final class TranscendButton {
             if (button != null) {
                 button.visible = false;
             }
-            g.drawCenteredString(Minecraft.getInstance().font, form.displayName(), screen.width / 2,
-                    Math.max(2, (screen.height - PANEL_HEIGHT) / 2 - 11), 0xFF000000 | form.color);
+            g.drawCenteredString(Minecraft.getInstance().font, AscendedLook.of(dragon).fullName(), screen.width / 2,
+                    Math.max(2, (screen.height - PANEL_HEIGHT) / 2 - 11), 0xFF000000 | AscendedLook.of(dragon).color);
         } else if (button != null && answer != null) {
             g.drawCenteredString(Minecraft.getInstance().font, answer, screen.width / 2,
                     Math.min(screen.height - 10, (screen.height + PANEL_HEIGHT) / 2 + 5), 0xFFE0E0E0); // embaixo: em cima não sobra lugar

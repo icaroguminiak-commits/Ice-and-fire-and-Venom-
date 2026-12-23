@@ -975,6 +975,23 @@ public final class Showcase {
                 pose(ascended(p, form, 0.5, 36, 125), 128F);
             });
         }
+        // as quatro colorações de cada forma, da variante 0 à 3
+        for (Ascension form : Ascension.values()) {
+            shot("cores_" + form.id, 75, 50, p -> {
+                aim(p, 9, 0.5, 3.5, 25);
+                for (int v = 0; v < 4; v++) {
+                    DragonGenome g = com.glitchcat.poisondragons.genetics.WildGenomes.create(form.type, v, net.minecraft.util.RandomSource.create(77 + v));
+                    g.ascendedVariant = g.shownVariant(v);
+                    if (g.ascendedVariant != v) {
+                        System.out.println("VITRINE cor trocada: " + form + " " + v + " virou " + g.ascendedVariant);
+                    }
+                    g.ascendedAt = 1L;
+                    g.expressed = true;
+                    g.invalidate();
+                    pose(dragon(p, ascendedType(form), v, 14 - v * 9, 25, 52, g), 150F);
+                }
+            });
+        }
         shot("vazio_costas", 70, 50, p -> {
             aim(p, 7, 0.5, 2.5, 18);
             pose(ascended(p, Ascension.VOID, 0.5, 20, 60), 40F);
@@ -1858,6 +1875,83 @@ public final class Showcase {
         carinho("carinho_volta", PDEntities.GHOST_DRAGON, Gesture.GREET, 20, false, 4);
         carinho("carinho_bufa", PDEntities.POISON_DRAGON, Gesture.HUFF, 20, false, 4);
         carinho("carinho_mao", PDEntities.BACTERIA_DRAGON, Gesture.PURR, 24, false, 3);
+        carinho("aninhar_gola", PDEntities.WATER_DRAGON, Gesture.SCRUFF, 24, false, 4);
+        for (int look = 0; look < 8; look++) {
+            int body = look / 2; // cada corpo de dragão do Ice and Fire, e um deste mod
+            // no ninho, com alguém na cama: de lado e de cima
+            boolean above = look % 2 == 1;
+            step("aninhar_ninho" + (above ? "_cima" : "") + "_" + body, null, false, 130, p -> {
+                clear(p);
+                aim(p, above ? 11 : 4, 0.5, 1.0, above ? 11 : 12);
+                for (int x = -4; x <= 4; x++) {
+                    for (int z = -4; z <= 4; z++) {
+                        if (x * x + z * z <= 17) {
+                            p.serverLevel().setBlockAndUpdate(new BlockPos(x, Y - 1, 12 + z), com.github.alexthe666.iceandfire.block.IafBlockRegistry.NEST.get().defaultBlockState());
+                        }
+                    }
+                }
+                run(p, "setblock 0 " + Y + " 12 minecraft:red_bed[part=foot,facing=east]");
+                run(p, "setblock 1 " + Y + " 12 minecraft:red_bed[part=head,facing=east]");
+                net.minecraft.world.entity.npc.Villager sleeper = EntityType.VILLAGER.create(p.serverLevel());
+                sleeper.setNoAi(true);
+                sleeper.moveTo(1.5, Y + 0.6, 12.5, 0F, 0F);
+                p.serverLevel().addFreshEntity(sleeper);
+                sleeper.startSleeping(new BlockPos(1, Y, 12));
+                EntityDragonBase d = dragon(p, body == 0 ? IafEntityRegistry.FIRE_DRAGON.get() : body == 1 ? IafEntityRegistry.ICE_DRAGON.get()
+                        : body == 2 ? IafEntityRegistry.LIGHTNING_DRAGON.get() : PDEntities.BACTERIA_DRAGON.get(), 0, 1, 12, 62, null);
+                d.moveTo(1.0, Y, 12.5 + AffectionBrain.reach(d, Gesture.SNUGGLE), 90F, 0F);
+                pose(d, 90F);
+            }, p -> {
+                holdPose(p);
+                holdCamera(p);
+                for (EntityDragonBase d : p.serverLevel().getEntitiesOfClass(EntityDragonBase.class, p.getBoundingBox().inflate(40))) {
+                    if (d.tickCount == 40) {
+                        DragonBond.of(d).show(Gesture.SNUGGLE, p.serverLevel().getEntitiesOfClass(net.minecraft.world.entity.npc.Villager.class, d.getBoundingBox().inflate(20)).get(0), ItemStack.EMPTY);
+                    }
+                }
+            }, () -> zoom(60));
+        }
+        for (int air = 0; air < 2; air++) {
+            // um jogador na boca, no chão e no ar, de lado
+            boolean flying = air == 1;
+            step("aninhar_leva_" + (flying ? "voo" : "chao"), null, false, 130, p -> {
+                clear(p);
+                List.copyOf(p.serverLevel().players()).stream().filter(o -> o != p).forEach(o -> o.serverLevel().removePlayerImmediately(o, net.minecraft.world.entity.Entity.RemovalReason.DISCARDED));
+                aim(p, 3, 0.5, flying ? 4.5 : 2.5, 11);
+                EntityDragonBase d = dragon(p, PDEntities.WATER_DRAGON.get(), 2, -3, 13, 62, null);
+                net.minecraftforge.common.util.FakePlayer owner = new net.minecraftforge.common.util.FakePlayer(p.serverLevel(),
+                        new com.mojang.authlib.GameProfile(java.util.UUID.randomUUID(), "GlitchCat"));
+                if (owner.connection.connection.channel() == null) {
+                    // outros mods do pack mandam pacotes a todo jogador que entra: este ganha um canal que não leva a nada
+                    new io.netty.channel.embedded.EmbeddedChannel(owner.connection.connection);
+                }
+                owner.moveTo(3, Y, 13, -90F, 0F);
+                owner.setYHeadRot(-90F);
+                p.connection.send(net.minecraft.network.protocol.game.ClientboundPlayerInfoUpdatePacket.createPlayerInitializing(List.of(owner)));
+                p.serverLevel().addNewPlayer(owner);
+                d.tame(owner);
+                owner.startRiding(d, true);
+                if (flying) {
+                    hover(d, -125F);
+                } else {
+                    pose(d, -125F);
+                }
+            }, p -> {
+                p.serverLevel().players().stream().filter(o -> o != p).forEach(o -> {
+                    o.setYRot(-125F); // sem ninguém no comando dela, a pose do dragão segue a de quem está nele
+                    o.yRotO = -125F;
+                    o.setYHeadRot(-125F);
+                    o.yBodyRot = -125F;
+                });
+                holdPose(p);
+                holdCamera(p);
+                for (EntityDragonBase d : p.serverLevel().getEntitiesOfClass(EntityDragonBase.class, p.getBoundingBox().inflate(40))) {
+                    if (d.tickCount == 40 && d.getFirstPassenger() instanceof net.minecraft.world.entity.LivingEntity owner) {
+                        DragonBond.of(d).show(Gesture.HAUL, owner, ItemStack.EMPTY);
+                    }
+                }
+            }, () -> zoom(65));
+        }
         carinho("carinho_chuva", PDEntities.WATER_DRAGON, Gesture.SHELTER, 50, true, 5);
 
         // Kit de esmeralda: armadura no estilo do jogo, espada e arco
@@ -2079,7 +2173,12 @@ public final class Showcase {
         shot("medida_transcendidos", 260, 70, p -> {
             aim(p, 10, 0.5, 0, 16);
             for (int i = 0; i < 16; i++) {
-                pose(ascended(p, Ascension.byIndex(i), 12.5 - (i % 4) * 8, 8 + (i / 4) * 7, 25), 150F + i * 5);
+                EntityDragonBase d = ascended(p, Ascension.byIndex(i), 12.5 - (i % 4) * 8, 8 + (i / 4) * 7, 25);
+                DragonGenome g = DragonGenetics.get(d).orElseThrow().copy();
+                g.ascendedVariant = i % 4; // dezesseis colorações de uma vez: o pior caso das folhas
+                g.invalidate();
+                DragonGenetics.set(d, g);
+                pose(d, 150F + i * 5);
             }
         });
 

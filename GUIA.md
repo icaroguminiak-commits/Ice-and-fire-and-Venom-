@@ -314,10 +314,24 @@ Verificador de DNA mostra qual é.
 | **Guloso** | come o que achar no chão, e comida vale o dobro para a amizade |
 | **Explorador** | de dia, sai para farejar em volta e volta com um presente |
 | **Protetor** | se você apanha e fica com metade da vida ou menos, ruge, dá Resistência por 8 segundos e ataca quem bateu |
+| **Aninhado** | gosta de dormir com você: à noite, deita **enrolado em volta de você**; crescido, pega você pela gola e leva para o ninho dele (veja abaixo) |
+
+O **aninhado** precisa de 25% de amizade e é mais comum nos carentes, sonolentos, tímidos, ciumentos e calmos. Só vem como segunda
+mania, então os dragões que você já tinha não perderam nenhuma: os que só tinham uma podem ter ganhado esta.
+
+- **Dormir junto:** à noite, chegue perto da sua cama (até 8 blocos) ou do ninho dele. Ele vem, deita e fecha o corpo em volta de
+  você, com o focinho de um lado, a cauda do outro e uma asa por cima, e fica até amanhecer. Se você dormir assim, acorda com
+  Regeneração por 10 segundos, ele se cura um pouco e a amizade sobe. Se ele não cabe no quarto, dorme do lado de fora.
+- **Levar para o ninho:** a partir do **estágio 3**, solto e com um ninho, ele vem buscar você à noite, voando se for preciso (de
+  até 125 blocos), quando você fica uns 5 segundos parado a céu aberto. Aparece o aviso, ele pousa, abaixa a cabeça, pega você pela gola como uma gata faz com o
+  filhote, voa até o ninho, põe você no meio e se deita em volta. Não machuca. **Agache** para recusar ou para se soltar no
+  caminho (no ar, você cai devagar). Ele só tenta uma vez por noite.
+- **O ninho:** ele mesmo faz um, a até 48 blocos da sua cama (ou de onde você está, se não tem cama). O meio fica livre: **ponha uma
+  cama ali** e ele dorme em volta dela. Se você marcou um lar com o cajado, é para lá que ele leva você.
 
 As manias que o fazem andar só valem com o dragão **solto**: sentado ou seguindo você, ele obedece. O caseiro só troca terra,
 areia, pedra, cascalho e neve por palha de ninho, nunca blocos construídos, e respeita `mobGriefing`. Se você marcou um lar com o
-cajado, ele fica com o seu. Opções: `dragonQuirks` e `dragonNests`.
+cajado, ele fica com o seu. Opções: `dragonQuirks`, `dragonNests` e `dragonCarriesOwner`.
 
 ### Dar um dragão a outro jogador
 
@@ -411,6 +425,24 @@ genes do dragão. O elemento também, então vantagens, forjas e armaduras de es
 | Fantasma | **Hollow** | máscara de osso com marcas vermelhas, buraco no peito, juba de reiatsu | jato que atravessa todos os alvos | **Cero**, um feixe instantâneo | regenera sempre e some e reaparece (Sonído) |
 | Vento | **Tornado** | pérola com correntes de ar em espiral, coroa de plumas, halo atrás da nuca, fitas pelo dorso e a cauda dentro de um funil que gira; silhueta esguia, cílios longos | vórtice mais largo, que puxa e carrega, e acumula **Vendaval** até o nível 5 | um **tornado** de 9 blocos que anda atrás da presa, ergue e arremessa | cura-se voando ou acima da altura 160 |
 | End | **Vazio** | preto de nanquim, máscara e garras cor de osso, olhos brancos, tentáculos no dorso e na cauda; os chifres seguram um cristal pálido | **Esvaziado**: cada nível tira 7% do ataque e 6% da velocidade; no quinto, a criatura esquece quem atacava e fica parada (chefes não) | uma **poça de vazio** de onde sobem tentáculos e duas sombras | esquiva virando sombra e fere quem estava em volta; cura-se no escuro (luz até 4) e no End |
+
+**Colorações:** cada forma tem **quatro**, uma para cada variante de cor da espécie. Vale a cor que o dragão tinha antes de
+transcender; se os cruzamentos o deixaram com a cor de outra variante, vale a dela. A coloração muda a pele, os chifres, as peças, o
+brilho, o sopro e os ataques carregados, mas não os poderes. O nome dela aparece na tela do dragão e no Verificador de DNA. Quem já
+tinha transcendido recebe a mais próxima das cores que tem.
+
+| Forma | 1ª | 2ª | 3ª | 4ª |
+|---|---|---|---|---|
+| Magma | Carmesim: lava vermelha e laranja | Esmeralda: lava verde | Bronze: lava dourada | Cinza: brasa branca e azulada |
+| Permafrost | Geleira: azul-claro | Neve: branco | Safira: azul-escuro | Prata: cinza metálico |
+| Tempestade | Elétrico: raios azuis | Ametista: nuvens roxas | Cobre: nuvens cor de poeira, raios laranja | Breu: nuvens negras, raios amarelos |
+| Decadência | Jade: marrom-esverdeado | Peridoto: verde-musgo | Chartreuse: verde-limão | Enxofre: amarelo-queimado |
+| Ether | Sculk: verde e ciano | Warden: verde-oliva e âmbar | Eco: azul | Ardósia: cinza, lilás e rosa |
+| Abissal | Névoa: luzes ciano | Cardume: luzes alaranjadas | Laguna: verde-água | Maré: roxo e rosa |
+| Phyrexian | Carmesim | Pálido: rosa-claro | Necrótico: roxo | Séptico: cobre e laranja |
+| Hollow | Espectro: marcas vermelhas | Miragem: verdes | Fantasma: roxas | Aurora: azuis |
+| Tornado | Zéfiro: pérola | Inox: aço | Cirro: azul-céu | Vendaval: cinza de tempestade |
+| Vazio | Vazio: preto e osso | Pedra do End: amarelo-pálido | Púrpura | Pérola: verde-escuro |
 
 **Sombras do Vazio** (inspiradas no Vazio de Hollow Knight): quem morre Esvaziado deixa uma sombra de olhos brancos. Ela atravessa
 paredes, luta pelo dragão por meio minuto e depois volta para dentro dele, devolvendo 2% da vida. São até 5 por dragão
@@ -997,7 +1029,7 @@ chance dos ninhos e das cavernas (de veneno, sculk, água, bactéria, fantasma, 
 (`ghostChargeBreaksBlocks`), dano e força do vento (`windBreathDamage`, `windBreathPush`), dano
 e nuvens do sopro do End (`endBreathDamage`, `endBreathClouds`), alcance do amuleto (`amuletRange`, `amuletGlowRange`), chance de um dragão selvagem ter
 categoria (`wildRankChance`), a amizade e os carinhos (`friendshipRate`, `friendshipPerks`, `affectionGestures`,
-`affectionGifts`), as manias e os ninhos perto da cama (`dragonQuirks`, `dragonNests`), a adoção (`adoptionMaxFriendship`), o ciclo de vantagens (`elementAdvantage`, `elementWeapons`), chance de mutação (cores e forma do
+`affectionGifts`), as manias e os ninhos perto da cama (`dragonQuirks`, `dragonNests`), se o aninhado pode levar você ao ninho (`dragonCarriesOwner`), a adoção (`adoptionMaxFriendship`), o ciclo de vantagens (`elementAdvantage`, `elementWeapons`), chance de mutação (cores e forma do
 corpo), a transcendência (seção `transcendence`: `transcendChance`, `transcendDays`, `stageSevenDays`,
 `transcendCooldownTicks`, `stageSevenBonus`, `stageSevenFear`, `ascendedBreathDamage`, `ascendedBreathChangesBlocks`, `alloyNeedsTranscendedBreath`, `voidShades`), os pesos das raridades das mutações (`mutationRarityWeights`, de comum a lendário), se a genética vale para os dragões nativos, a chance de
 portadores e de desenhos na natureza, se as mutações mudam os atributos e se o dragão luminoso ilumina com o Dynamic

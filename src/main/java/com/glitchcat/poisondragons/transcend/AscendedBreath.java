@@ -90,7 +90,7 @@ public final class AscendedBreath {
         BlockHitResult hit = dragon.level().clip(new ClipContext(head, front, ClipContext.Block.COLLIDER, ClipContext.Fluid.NONE, dragon));
         boolean blocked = hit.getType() == HitResult.Type.BLOCK;
         if (dragon.level().isClientSide) {
-            AscendedParticles.jet(form, dragon, head, blocked ? hit.getLocation() : front, blocked || progress >= 1.0D);
+            AscendedParticles.jet(AscendedLook.of(dragon), dragon, head, blocked ? hit.getLocation() : front, blocked || progress >= 1.0D);
         } else if (blocked && feedNativeForge(dragon, hit.getBlockPos())) {
             return;
         } else {
@@ -244,6 +244,12 @@ public final class AscendedBreath {
         }
     }
 
+    /** A coloração do dragão; 0 se ele voltou à forma comum com o tiro ainda no ar. */
+    static int look(EntityDragonBase dragon) {
+        AscendedLook look = AscendedLook.of(dragon);
+        return look == null ? 0 : look.variant;
+    }
+
     /** Raio que pula de alvo em alvo, até {@code jumps} vezes, cada pulo mais fraco. */
     static void chain(Ascension form, EntityDragonBase dragon, Vec3 from, List<LivingEntity> already, int jumps, float times) {
         List<LivingEntity> seen = new ArrayList<>(already);
@@ -258,7 +264,7 @@ public final class AscendedBreath {
             }
             seen.add(next);
             Vec3 to = next.getBoundingBox().getCenter();
-            AscendedParticles.arc(dragon.level(), at, to);
+            AscendedParticles.arc(AscendedLook.of(form, look(dragon)), dragon.level(), at, to);
             next.invulnerableTime = 0;
             if (next.hurt(source(form, dragon), damage(dragon, times))) {
                 afflict(form, next, dragon, 1, 60);

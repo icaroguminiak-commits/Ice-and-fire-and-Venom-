@@ -112,7 +112,7 @@ public class EntityAscendedShot extends Projectile {
     private static EntityAscendedShot create(Ascension form, EntityDragonBase dragon, Vec3 from) {
         EntityAscendedShot shot = new EntityAscendedShot(PDEntities.ASCENDED_SHOT.get(), dragon.level());
         shot.setOwner(dragon);
-        shot.entityData.set(FORM, form.ordinal());
+        shot.entityData.set(FORM, AscendedLook.of(form, AscendedBreath.look(dragon)).index());
         shot.setPos(from.x, from.y - shot.getBbHeight() / 2.0F, from.z);
         return shot;
     }
@@ -125,7 +125,12 @@ public class EntityAscendedShot extends Projectile {
     }
 
     public Ascension form() {
-        return Ascension.byIndex(this.entityData.get(FORM));
+        return this.look().form;
+    }
+
+    /** A forma com a coloração de quem atirou. */
+    public AscendedLook look() {
+        return AscendedLook.byIndex(this.entityData.get(FORM));
     }
 
     public boolean holding() {
@@ -191,7 +196,7 @@ public class EntityAscendedShot extends Projectile {
             this.setDeltaMovement(Vec3.ZERO);
             this.held++;
             if (this.level().isClientSide) {
-                AscendedParticles.hold(form, this);
+                AscendedParticles.hold(this.look(), this);
             } else if (this.held >= holdTicks(form)) {
                 this.burst(form, dragon);
             } else {
@@ -201,7 +206,7 @@ public class EntityAscendedShot extends Projectile {
         }
         Vec3 motion = this.getDeltaMovement();
         if (this.level().isClientSide) {
-            AscendedParticles.trail(form, this, motion);
+            AscendedParticles.trail(this.look(), this, motion);
         } else if (form == Ascension.PERMAFROST) {
             if (!this.crawl(dragon, motion)) {
                 this.discard();
@@ -268,7 +273,7 @@ public class EntityAscendedShot extends Projectile {
                 near.sort(Comparator.comparingDouble(e -> e.distanceToSqr(at)));
                 for (LivingEntity target : near.subList(0, Math.min(3, near.size()))) {
                     Vec3 to = target.getBoundingBox().getCenter();
-                    AscendedParticles.arc(this.level(), at, to);
+                    AscendedParticles.arc(this.look(), this.level(), at, to);
                     if (target.hurt(AscendedBreath.source(form, dragon), AscendedBreath.damage(dragon, 0.7F))) {
                         AscendedBreath.afflict(form, target, dragon, 1, 60);
                     }
@@ -512,7 +517,7 @@ public class EntityAscendedShot extends Projectile {
     @Override
     public void handleEntityEvent(byte id) {
         if (id == EVENT_BURST) {
-            AscendedParticles.burst(this.form(), this);
+            AscendedParticles.burst(this.look(), this);
         } else {
             super.handleEntityEvent(id);
         }

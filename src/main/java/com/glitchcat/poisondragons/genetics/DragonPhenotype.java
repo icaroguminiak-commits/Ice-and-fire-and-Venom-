@@ -1,5 +1,6 @@
 package com.glitchcat.poisondragons.genetics;
 
+import com.glitchcat.poisondragons.transcend.AscendedLook;
 import com.glitchcat.poisondragons.transcend.Ascension;
 import org.jetbrains.annotations.Nullable;
 
@@ -41,6 +42,7 @@ import org.jetbrains.annotations.Nullable;
  * @param ender        dragão do End: o céu do End nas asas, placas do Ender Dragon, um cristal entre os chifres e coro na cauda
  * @param rank         categoria genética: aura nos olhos, espinhos, asas e cauda
  * @param form         forma transcendida, por cima dos traços da espécie; null = não transcendeu
+ * @param formVariant  coloração da forma (0..3), da variante que o dragão era antes; 0 em quem não transcendeu
  */
 public record DragonPhenotype(int primary, int secondary, int patternColor, int eye, int eyeRight, boolean neonEyes,
                               int horn, PatternType pattern,
@@ -48,7 +50,8 @@ public record DragonPhenotype(int primary, int secondary, int patternColor, int 
                               boolean albino, boolean melanistic, boolean glow, long seed,
                               int gradient, float gradientStrength, Covering covering, boolean chrome, int eyes,
                               boolean deepDark, int luminous, int bones, boolean glowingBones, int boneTint, boolean aquatic,
-                              boolean fungal, boolean bacterial, boolean ghostly, boolean windy, boolean ender, DragonRank rank, @Nullable Ascension form) {
+                              boolean fungal, boolean bacterial, boolean ghostly, boolean windy, boolean ender, DragonRank rank, @Nullable Ascension form,
+                              int formVariant) {
     public static final int BONE = 0, CRYSTAL_BONE = 1, METAL_BONE = 2;
     /** Texturas das peças próprias de cada espécie (ver {@link #atlas()}). */
     public static final int ATLAS_SCULK = 0, ATLAS_REEF = 1, ATLAS_FUNGUS = 2, ATLAS_SHACKLES = 3, ATLAS_BONES = 4,
@@ -57,7 +60,7 @@ public record DragonPhenotype(int primary, int secondary, int patternColor, int 
     /** Qual textura as peças próprias da espécie usam; a partir de {@link #ATLAS_FORMS}, a da forma transcendida. */
     public int atlas() {
         if (form != null) {
-            return ATLAS_FORMS + form.ordinal();
+            return ATLAS_FORMS + AscendedLook.of(form, formVariant).index();
         }
         return aquatic ? ATLAS_REEF : fungal ? ATLAS_FUNGUS : bacterial ? ATLAS_SHACKLES : ghostly ? ATLAS_BONES : windy ? ATLAS_WIND : ender ? ATLAS_END : ATLAS_SCULK;
     }
@@ -103,7 +106,7 @@ public record DragonPhenotype(int primary, int secondary, int patternColor, int 
         h = mixIn(h, eyes + (deepDark ? 64L : 0L) + luminous * 128L);
         h = mixIn(h, bones + (glowingBones ? 4L : 0L) + (aquatic ? 8L : 0L) + (fungal ? 16L : 0L) + (bacterial ? 32L : 0L) + (ghostly ? 64L : 0L)
                 + (windy ? 1L << 20 : 0L) + (ender ? 1L << 22 : 0L) + (rank == DragonRank.NONE ? 0L : 1L << 21) // da categoria, a textura só tem os pontos da aura
-                + (form == null ? 0L : 128L * (1 + form.ordinal())));
+                + (form == null ? 0L : 128L * (1 + form.ordinal()) + ((long) formVariant << 24)));
         return h;
     }
 

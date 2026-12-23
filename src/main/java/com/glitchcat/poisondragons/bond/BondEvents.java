@@ -11,6 +11,7 @@ import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.Mth;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
+import net.minecraft.world.damagesource.DamageTypes;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.monster.Enemy;
 import net.minecraft.world.entity.player.Player;
@@ -18,7 +19,9 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.event.entity.EntityJoinLevelEvent;
+import net.minecraftforge.event.entity.living.LivingAttackEvent;
 import net.minecraftforge.event.entity.living.LivingDeathEvent;
+
 import net.minecraftforge.event.entity.living.LivingEvent;
 import net.minecraftforge.event.entity.living.LivingHurtEvent;
 import net.minecraftforge.event.entity.player.PlayerEvent;
@@ -83,6 +86,15 @@ public final class BondEvents {
         }
         if (dragon.tickCount % 200 == 0 && dragon.getControllingPassenger() instanceof Player rider && dragon.isOwnedBy(rider)) {
             bond.ridden();
+        }
+    }
+
+    /** Pendurado na boca, o dono passa rente a galhos e paredes: nem sufoca nem se machuca neles. */
+    @SubscribeEvent
+    public static void onCarriedHurt(LivingAttackEvent event) {
+        if (event.getEntity().getVehicle() instanceof EntityDragonBase dragon && !dragon.level().isClientSide && DragonBond.of(dragon).hauling()
+                && (event.getSource().is(DamageTypes.IN_WALL) || event.getSource().is(DamageTypes.FALL) || event.getSource().is(DamageTypes.FLY_INTO_WALL))) {
+            event.setCanceled(true);
         }
     }
 

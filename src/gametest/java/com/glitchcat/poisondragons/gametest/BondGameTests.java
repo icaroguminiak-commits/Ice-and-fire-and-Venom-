@@ -8,6 +8,7 @@ import com.mojang.authlib.GameProfile;
 import com.github.alexthe666.iceandfire.entity.EntityDragonBase;
 import com.github.alexthe666.iceandfire.entity.IafEntityRegistry;
 import com.glitchcat.poisondragons.PoisonDragons;
+import com.glitchcat.poisondragons.bond.AffectionBrain;
 import com.glitchcat.poisondragons.bond.BondEvents;
 import com.glitchcat.poisondragons.bond.BondPerk;
 import com.glitchcat.poisondragons.bond.DragonAdoption;
@@ -73,6 +74,21 @@ public class BondGameTests {
         clearMobs(level);
     }
 
+    @BeforeBatch(batch = "aninhado1")
+    public static void clearBeforeCuddle(ServerLevel level) {
+        clearMobs(level);
+    }
+
+    @BeforeBatch(batch = "aninhado2")
+    public static void clearBeforeCarry(ServerLevel level) {
+        clearMobs(level);
+    }
+
+    @BeforeBatch(batch = "aninhado3")
+    public static void clearBeforeRefusal(ServerLevel level) {
+        clearMobs(level);
+    }
+
     static void clearMobs(ServerLevel level) {
         List<Mob> left = new ArrayList<>();
         level.getAllEntities().forEach(e -> {
@@ -119,6 +135,11 @@ public class BondGameTests {
     private static void put(ServerPlayer p, Vec3 at, float yaw, float pitch) {
         p.moveTo(at.x, at.y, at.z, yaw, pitch);
         p.setYHeadRot(yaw);
+    }
+
+    private static void put(EntityDragonBase d, Vec3 at) {
+        d.setDeltaMovement(Vec3.ZERO);
+        d.setPos(at.x, at.y, at.z);
     }
 
     private static void leave(ServerPlayer p) {
@@ -330,7 +351,8 @@ public class BondGameTests {
         for (long s = 1; s < 5000; s++) {
             g.seed = s;
             g.invalidate();
-            if (g.personality().quirks().size() == 1 && g.personality().has(quirk)) {
+            List<Quirk> quirks = g.personality().quirks();
+            if (quirk == Quirk.CUDDLER ? quirks.contains(quirk) && (quirks.contains(Quirk.HOMESICK) || quirks.contains(Quirk.COMPANION)) : quirks.equals(List.of(quirk))) {
                 return;
             }
         }
@@ -348,6 +370,7 @@ public class BondGameTests {
                 List<Quirk> quirks = g.personality().quirks();
                 seen.addAll(quirks);
                 h.assertTrue(quirks.size() == 1 || quirks.size() == 2 && quirks.get(0) != quirks.get(1), "manias demais: " + quirks);
+                h.assertTrue(quirks.get(0) != Quirk.CUDDLER, "o aninhado só vem como segunda mania");
                 h.assertFalse(quirks.contains(Quirk.SHY) && quirks.contains(Quirk.TERRITORIAL), "tímido e territorialista ao mesmo tempo");
                 h.assertTrue(quirks.equals(DragonGenome.fromTag(g.save()).personality().quirks()), "a mania mudou ao salvar");
             }
@@ -374,6 +397,9 @@ public class BondGameTests {
         for (int x = -5; x <= 5; x++) {
             for (int z = -5; z <= 5; z++) {
                 level.setBlockAndUpdate(top.offset(x, -1, z), net.minecraft.world.level.block.Blocks.GRASS_BLOCK.defaultBlockState());
+                for (int y = 0; y < 8; y++) {
+                    level.setBlockAndUpdate(top.offset(x, y, z), net.minecraft.world.level.block.Blocks.AIR.defaultBlockState()); // o terreno em volta pode ter morro ou árvore
+                }
             }
         }
         QuirkBrain q = DragonBond.of(d).quirks();
@@ -431,7 +457,7 @@ public class BondGameTests {
     }
 
     /** O protetor ataca quem deixou o dono com metade da vida. */
-    @GameTest(template = "arena", timeoutTicks = 120, batch = "carinho")
+    @GameTest(template = "arena", timeoutTicks = 300, batch = "carinho")
     public static void protectiveDragonDefendsWoundedOwner(GameTestHelper h) {
         ServerPlayer owner = owner(h, 8.5, 12.5);
         EntityDragonBase d = friend(h, PDEntities.WATER_DRAGON.get(), 8.5, 4.5, 40, true, owner, 30F);
@@ -440,12 +466,12 @@ public class BondGameTests {
         cow.setNoAi(true);
         owner.setHealth(6F);
         owner.setLastHurtByMob(cow);
-        h.runAfterDelay(50, () -> {
-            boolean covered = owner.hasEffect(MobEffects.DAMAGE_RESISTANCE);
+        h.runAfterDelay(50, () -> h.assertTrue(owner.hasEffect(MobEffects.DAMAGE_RESISTANCE), "o dono deveria estar protegido"));
+        h.succeedWhen(() -> {
+            h.assertTrue(!cow.isAlive() || cow.getLastHurtByMob() == d || cow.getHealth() < cow.getMaxHealth(), "deveria ter atacado quem o feriu: alvo " + d.getTarget() + ", gesto "
+                    + DragonBond.of(d).brain().intent() + ", tarefa " + DragonBond.of(d).quirks().task() + ", dormindo " + d.isSleeping() + ", vaca " + h.relativeVec(cow.position())
+                    + ", dragão " + h.relativeVec(d.position()) + ", vê " + d.getSensing().hasLineOfSight(cow));
             leave(owner);
-            h.assertTrue(covered, "o dono deveria estar protegido");
-            h.assertTrue(d.getTarget() == cow || !cow.isAlive() || cow.getLastHurtByMob() == d, "deveria ter ido atrás de quem o feriu");
-            h.succeed();
         });
     }
 
@@ -565,6 +591,162 @@ public class BondGameTests {
                     + ", sentado " + d.isOrderedToSit() + ", dormindo " + d.isSleeping() + ", posição " + h.relativeVec(d.position()));
             h.getLevel().setDayTime(6000);
             leave(owner);
+        });
+    }
+
+    /** Um dragão com a mania de dormir aninhado, à noite. */
+    private static EntityDragonBase cuddler(GameTestHelper h, double x, double z, int age, ServerPlayer owner) {
+        EntityDragonBase d = friend(h, PDEntities.WATER_DRAGON.get(), x, z, age, true, owner, 60F);
+        force(d, Quirk.CUDDLER, Temperament.NEEDY);
+        return d;
+    }
+
+    /** As arenas ficam debaixo da terra, e ele só busca o dono a céu aberto: duas plataformas no alto, uma delas com o ninho. */
+    private static BlockPos openSky(GameTestHelper h, ServerPlayer owner, EntityDragonBase d) {
+        platforms(h, net.minecraft.world.level.block.Blocks.STONE.defaultBlockState(), true);
+        BlockPos at = h.absolutePos(new BlockPos(8, 0, 8)).atY(180);
+        put(owner, Vec3.atBottomCenterOf(at.south(5)), 0F, 0F);
+        d.moveTo(at.getX() + 0.5, at.getY(), at.getZ() - 2.5, 0F, 0F);
+        return at.south(64);
+    }
+
+    private static void closeSky(GameTestHelper h) {
+        platforms(h, net.minecraft.world.level.block.Blocks.AIR.defaultBlockState(), false);
+    }
+
+    private static void platforms(GameTestHelper h, net.minecraft.world.level.block.state.BlockState state, boolean load) {
+        ServerLevel level = h.getLevel();
+        BlockPos at = h.absolutePos(new BlockPos(8, 0, 8)).atY(179);
+        for (int z = -16; z <= 96; z += 16) {
+            for (int x = -16; x <= 16; x += 16) {
+                BlockPos c = at.offset(x, 0, z);
+                level.setChunkForced(c.getX() >> 4, c.getZ() >> 4, load);
+                level.getChunk(c);
+            }
+        }
+        for (BlockPos p : BlockPos.betweenClosed(at.offset(-9, 0, -9), at.offset(9, 0, 9))) {
+            level.setBlockAndUpdate(p, state);
+            level.setBlockAndUpdate(p.south(64), state);
+        }
+    }
+
+    /** O dono chega perto da cama à noite: o aninhado vem, deita em volta e fica até amanhecer; os dois acordam melhor. */
+    @GameTest(template = "arena", timeoutTicks = 700, batch = "aninhado1")
+    public static void cuddlerSleepsAroundTheOwner(GameTestHelper h) {
+        h.getLevel().setDayTime(18000);
+        ServerPlayer owner = owner(h, 8.5, 12.5);
+        BlockPos bed = h.absolutePos(new BlockPos(8, 2, 13));
+        h.setBlock(new BlockPos(8, 2, 13), net.minecraft.world.level.block.Blocks.RED_BED);
+        owner.setRespawnPosition(h.getLevel().dimension(), bed, 0F, true, false);
+        EntityDragonBase d = cuddler(h, 8.5, 4.5, 30, owner);
+        DragonBond bond = DragonBond.of(d);
+        int[] phase = new int[1];
+        float[] before = new float[1];
+        h.onEachTick(() -> {
+            if (phase[0] == 0 && !bond.brain().busy()) {
+                // solto, ele poderia sair voando para dentro da terra em volta da arena antes de decidir
+                d.setFlying(false);
+                d.setHovering(false);
+                put(d, h.absoluteVec(new Vec3(8.5, 2, 4.5)));
+            }
+            if (phase[0] == 0 && bond.brain().gesture() == Gesture.SNUGGLE) {
+                h.assertTrue(bond.keepsAwake() && !d.isSleeping(), "enrolado no dono, o sono do Ice and Fire fica de fora");
+                h.assertTrue(d.position().distanceTo(Vec3.atBottomCenterOf(bed)) < AffectionBrain.reach(d, Gesture.SNUGGLE) + 1.5, "deitou longe da cama: " + d.position().distanceTo(Vec3.atBottomCenterOf(bed)));
+                owner.startSleeping(bed);
+                before[0] = bond.friendship();
+                phase[0] = 1;
+            } else if (phase[0] >= 1 && phase[0]++ == 40) {
+                h.assertTrue(bond.brain().gesture() == Gesture.SNUGGLE, "parou antes de amanhecer: " + bond.brain().intent());
+                h.getLevel().setDayTime(24000 * 3 + 1000);
+            }
+        });
+        h.succeedWhen(() -> {
+            h.assertTrue(phase[0] > 41, "não se aninhou: " + bond.brain().intent() + ", noite " + h.getLevel().isNight() + ", manias " + bond.personality().quirks());
+            h.assertFalse(bond.brain().busy(), "amanheceu e ele continua deitado");
+            h.assertTrue(bond.friendship() > before[0] + 2F && owner.hasEffect(MobEffects.REGENERATION), "dormir junto deveria valer: " + before[0] + " e " + bond.friendship());
+            leave(owner);
+        });
+    }
+
+    /** Crescido, pega o dono pela gola, voa até o ninho sem machucá-lo e se deita em volta dele. */
+    @GameTest(template = "arena", timeoutTicks = 1500, batch = "aninhado2")
+    public static void grownCuddlerCarriesTheOwnerHome(GameTestHelper h) {
+        ServerLevel level = h.getLevel();
+        level.setDayTime(18000);
+        ServerPlayer owner = owner(h, 8.5, 12.5);
+        EntityDragonBase d = cuddler(h, 8.5, 6.5, 60, owner);
+        DragonBond bond = DragonBond.of(d);
+        BlockPos home = openSky(h, owner, d);
+        d.homePos = new com.github.alexthe666.iceandfire.entity.util.HomePosition(home, level);
+        d.hasHomePosition = true;
+        boolean[] seen = new boolean[3];
+        h.onEachTick(() -> {
+            seen[0] |= bond.brain().gesture() == Gesture.SCRUFF;
+            if (bond.quirks().carrying() && owner.getVehicle() == d) {
+                seen[1] = true;
+                seen[2] |= d.isFlying() && owner.getY() > home.getY() + 5;
+                h.assertTrue(d.getControllingPassenger() == null, "o dono na boca não pilota");
+                h.assertTrue(d.getAnimation() != EntityDragonBase.ANIMATION_SHAKEPREY, "sacudiu o dono como uma presa");
+                h.assertTrue(owner.position().distanceTo(d.getHeadPosition()) < 3.5, "o dono não está na boca: " + owner.position().distanceTo(d.getHeadPosition()));
+            }
+        });
+        h.succeedWhen(() -> {
+            String how = " (pegou " + seen[0] + ", levou " + seen[1] + ", voou " + seen[2] + ", intenção " + bond.brain().intent() + ", dragão " + h.relativeVec(d.position())
+                    + ", dono " + h.relativeVec(owner.position()) + ", voando " + d.isFlying() + ", à toa " + QuirkBrain.idle(owner) + ", noite " + level.isNight() + ", estágio " + d.getDragonStage()
+                    + ", ordem " + d.getCommand() + ", alvo " + d.getTarget() + ", manias " + bond.personality().quirks() + ", dono dele " + (d.getOwner() == owner) + ", amizade " + bond.friendship() + ")";
+            h.assertTrue(seen[0] && seen[1] && seen[2], "ainda não levou" + how);
+            h.assertTrue(!owner.isPassenger() && owner.position().distanceTo(Vec3.atBottomCenterOf(home)) < 3.5, "não deixou o dono no ninho" + how);
+            h.assertTrue(bond.brain().gesture() == Gesture.SNUGGLE, "não se deitou em volta dele" + how);
+            h.assertTrue(owner.getHealth() >= owner.getMaxHealth(), "machucou o dono: " + owner.getHealth());
+            level.setDayTime(6000);
+            closeSky(h);
+            leave(owner);
+            d.discard();
+        });
+    }
+
+    /** Agachar recusa o convite, e soltar-se no ar não machuca; ele não insiste na mesma noite. */
+    @GameTest(template = "arena", timeoutTicks = 700, batch = "aninhado3")
+    public static void sneakingRefusesTheCarry(GameTestHelper h) {
+        ServerLevel level = h.getLevel();
+        level.setDayTime(18000);
+        ServerPlayer owner = owner(h, 8.5, 12.5);
+        EntityDragonBase d = cuddler(h, 8.5, 6.5, 60, owner);
+        DragonBond bond = DragonBond.of(d);
+        BlockPos home = openSky(h, owner, d);
+        d.homePos = new com.github.alexthe666.iceandfire.entity.util.HomePosition(home, level);
+        d.hasHomePosition = true;
+        int[] phase = new int[2];
+        h.onEachTick(() -> {
+            boolean asking = bond.brain().intent() == Gesture.SCRUFF || bond.quirks().steering();
+            if (phase[0] == 0 && asking) {
+                owner.setShiftKeyDown(true);
+                phase[0] = 1;
+            } else if (phase[0] == 1 && !asking) {
+                owner.setShiftKeyDown(false);
+                h.assertFalse(bond.quirks().carrying(), "pegou mesmo com o dono agachado");
+                phase[0] = 2;
+            } else if (phase[0] == 2 && phase[1]++ == 160) {
+                h.assertTrue(!asking && !bond.quirks().carrying(), "insistiu na mesma noite");
+                bond.brain().stop();
+                d.setFlying(false);
+                d.setHovering(false);
+                d.moveTo(owner.getX(), home.getY(), owner.getZ() - 6.0, 0F, 0F); // ele foi dormir no ninho
+                h.assertTrue(bond.quirks().carry(owner), "não pegou o dono");
+                phase[0] = 3;
+            } else if (phase[0] == 3 && d.isFlying() && owner.getY() > home.getY() + 4) {
+                owner.stopRiding();
+                phase[0] = 4;
+            }
+        });
+        h.succeedWhen(() -> {
+            h.assertTrue(phase[0] == 4, "fase " + phase[0] + ", intenção " + bond.brain().intent() + ", dono " + h.relativeVec(owner.position()));
+            h.assertFalse(bond.quirks().carrying(), "continua carregando ninguém");
+            h.assertTrue(owner.hasEffect(MobEffects.SLOW_FALLING), "solto no ar, deveria cair devagar");
+            level.setDayTime(6000);
+            closeSky(h);
+            leave(owner);
+            d.discard();
         });
     }
 

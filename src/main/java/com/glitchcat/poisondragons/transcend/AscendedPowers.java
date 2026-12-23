@@ -32,7 +32,7 @@ final class AscendedPowers {
                 dragon.heal(dragon.getMaxHealth() * heal);
             }
         }
-        if ((form == Ascension.ETHER || form == Ascension.HOLLOW) && dragon.getControllingPassenger() == null && !dragon.isOrderedToSit()) {
+        if ((form == Ascension.ETHER || form == Ascension.HOLLOW) && dragon.getPassengers().isEmpty() && !dragon.isOrderedToSit()) {
             LivingEntity target = dragon.getTarget();
             if (target != null && target.isAlive() && dragon.tickCount >= AscensionState.of(dragon).nextBlink) {
                 double d = dragon.distanceToSqr(target);
@@ -119,10 +119,10 @@ final class AscendedPowers {
         state.shadeUntil = dragon.tickCount + SHADE_TICKS;
         state.nextShade = dragon.tickCount + SHADE_REST;
         Vec3 mid = dragon.getBoundingBox().getCenter();
-        AscendedParticles.shades(level, mid, 60, dragon.getBbWidth());
+        AscendedParticles.shades(AscendedLook.of(Ascension.VOID, AscendedBreath.look(dragon)), level, mid, 60, dragon.getBbWidth());
         level.playSound(null, mid.x, mid.y, mid.z, SoundEvents.SOUL_ESCAPE, SoundSource.HOSTILE, 2.5F, 0.6F);
         AscendedBreath.hitArea(Ascension.VOID, dragon, mid, dragon.getBbWidth() * 0.5D + 2.5D, 0.6F, 1, 120, false);
-        if (dragon.getControllingPassenger() == null && !dragon.isOrderedToSit() && !dragon.isSleeping()) {
+        if (dragon.getPassengers().isEmpty() && !dragon.isOrderedToSit() && !dragon.isSleeping()) {
             Vec3 way = by.position().subtract(dragon.position()).multiply(1.0D, 0.0D, 1.0D);
             if (way.lengthSqr() > 0.01D) {
                 way = way.normalize();
@@ -136,8 +136,9 @@ final class AscendedPowers {
 
     private static void smear(Ascension form, ServerLevel level, EntityDragonBase dragon, Vec3 at) {
         RandomSource r = dragon.getRandom();
+        AscendedLook look = AscendedLook.of(form, AscendedBreath.look(dragon));
         for (int i = 0; i < 40; i++) {
-            level.sendParticles(CorruptionParticleOptions.core(form.tint(r.nextFloat() * 2.0F), 0.3F),
+            level.sendParticles(CorruptionParticleOptions.core(look.tint(r.nextFloat() * 2.0F), 0.3F),
                     at.x + r.nextGaussian() * dragon.getBbWidth() * 0.4D, at.y + r.nextGaussian() * dragon.getBbHeight() * 0.3D,
                     at.z + r.nextGaussian() * dragon.getBbWidth() * 0.4D, 0, 0.0D, form == Ascension.ETHER ? -1.0D : 1.0D, 0.0D, 0.3D);
         }

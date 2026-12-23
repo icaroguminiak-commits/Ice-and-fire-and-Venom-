@@ -21,8 +21,10 @@
     "client.DragonAnimatorMixin",
     "client.GuiDragonMixin",
     "client.HumanoidArmorLayerMixin",
+    "client.HumanoidModelMixin",
     "client.ItemRendererMixin",
     "client.LayerDragonEyesMixin",
+    "client.LayerDragonRiderMixin",
     "client.RenderBuffersMixin",
     "client.RenderDragonBaseMixin",
     "client.VertexBufferMixin"

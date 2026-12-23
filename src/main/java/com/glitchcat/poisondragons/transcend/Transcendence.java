@@ -146,16 +146,18 @@ public final class Transcendence {
         }
         DragonGenome g = DragonGenetics.getOrCreate(dragon).copy();
         g.ascendedAt = Math.max(1L, level.getGameTime());
+        g.ascendedVariant = g.shownVariant(dragon.getVariant());
         g.expressed = true;
         g.invalidate();
         DragonGenetics.set(dragon, g);
         TranscendenceEvents.updateStats(dragon);
         dragon.setHealth(dragon.getMaxHealth());
-        celebrate(level, dragon, form);
+        AscendedLook look = AscendedLook.of(form, g.ascendedVariant);
+        celebrate(level, dragon, look);
         if (dragon.getOwner() instanceof Player owner) {
             Component name = dragon.hasCustomName() ? dragon.getDisplayName() : Component.translatable("poisondragons.transcend.your_dragon");
             owner.displayClientMessage(Component.translatable("poisondragons.transcend.success", name,
-                    form.displayName().withStyle(ChatFormatting.BOLD)).withStyle(s -> s.withColor(form.color)), false);
+                    look.fullName().withStyle(ChatFormatting.BOLD)).withStyle(s -> s.withColor(look.color)), false);
         }
     }
 
@@ -166,6 +168,7 @@ public final class Transcendence {
         }
         DragonGenome g = DragonGenetics.getOrCreate(dragon).copy();
         g.ascendedAt = 0L;
+        g.ascendedVariant = -1;
         g.invalidate();
         DragonGenetics.set(dragon, g);
         TranscendenceEvents.updateStats(dragon);
@@ -177,21 +180,22 @@ public final class Transcendence {
         if (form == null) {
             return;
         }
+        AscendedLook look = AscendedLook.of(form, DragonGenetics.getOrCreate(dragon).shownVariant(dragon.getVariant()));
         double r = dragon.getBbWidth() * 0.6D;
         for (int i = 0; i < 10; i++) {
             double a = i * Math.PI / 5.0D;
-            level.sendParticles(new CorruptionParticleOptions((float) a, 0.4F, 0.25F, form.tint(i * 0.2F), 0.2F),
+            level.sendParticles(new CorruptionParticleOptions((float) a, 0.4F, 0.25F, look.tint(i * 0.2F), 0.2F),
                     dragon.getX() + Math.cos(a) * r, dragon.getY() + 0.4D, dragon.getZ() + Math.sin(a) * r, 0, 0.0D, 1.0D, 0.0D, 0.28D);
         }
         level.playSound(null, dragon.blockPosition(), SoundEvents.RESPAWN_ANCHOR_DEPLETE.value(), SoundSource.NEUTRAL, 1.0F, 0.7F);
     }
 
-    private static void celebrate(ServerLevel level, EntityDragonBase dragon, Ascension form) {
+    private static void celebrate(ServerLevel level, EntityDragonBase dragon, AscendedLook look) {
         Vec3 mid = dragon.getBoundingBox().getCenter();
         double r = dragon.getBbWidth() * 0.75D;
         for (int i = 0; i < 90; i++) {
             // três fios subindo em espiral em volta do corpo
-            level.sendParticles(new CorruptionParticleOptions(i * 0.42F, (float) (r * (0.5D + (i % 3) * 0.25D)), 0.35F, form.tint((i % 3) * 0.9F), 0.4F),
+            level.sendParticles(new CorruptionParticleOptions(i * 0.42F, (float) (r * (0.5D + (i % 3) * 0.25D)), 0.35F, look.tint((i % 3) * 0.9F), 0.4F),
                     mid.x, dragon.getY() + (i / 90.0D) * dragon.getBbHeight(), mid.z, 0, 0.0D, 1.0D, 0.0D, 0.45D);
         }
         level.sendParticles(ParticleTypes.FLASH, mid.x, mid.y, mid.z, 3, 0.5D, 0.5D, 0.5D, 0.0D);

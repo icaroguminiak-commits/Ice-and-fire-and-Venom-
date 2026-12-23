@@ -5,15 +5,19 @@ import com.glitchcat.poisondragons.PDConfig;
 import com.glitchcat.poisondragons.entity.EntityWaterDragon;
 import com.glitchcat.poisondragons.genetics.Temperament;
 import com.glitchcat.poisondragons.network.GesturePacket;
+import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.particles.ParticleOptions;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.nbt.CompoundTag;
+import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.util.Mth;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.ai.goal.Goal;
 import net.minecraft.world.entity.item.ItemEntity;
@@ -66,6 +70,9 @@ public final class AffectionBrain {
     private long next;
     private long nextGuard;
     private long nextGift;
+    private long nextCuddle;
+    /** Dormiram juntos nesta noite. */
+    private boolean slept;
     private long lastSeen;
     private long lastPet;
     private long lastBrush;
@@ -116,7 +123,7 @@ public final class AffectionBrain {
     }
 
     boolean keepsAwake() {
-        return phase != Phase.IDLE && gesture == Gesture.GUARD;
+        return phase != Phase.IDLE && (gesture == Gesture.GUARD || gesture == Gesture.SNUGGLE || gesture == Gesture.SCRUFF);
     }
 
     /** O pacote que conta a quem acabou de chegar o que o dragão está fazendo, se for um gesto demorado. */
@@ -124,6 +131,9 @@ public final class AffectionBrain {
     GesturePacket current() {
         if (phase == Phase.APPROACH && gesture == Gesture.GIFT) {
             return new GesturePacket(dragon.getId(), Gesture.CARRY, id(target), item);
+        }
+        if (bond.quirks.carrying()) {
+            return new GesturePacket(dragon.getId(), Gesture.HAUL, id(bond.quirks.haul().owner), ItemStack.EMPTY);
         }
         return gesture().ticks < 0 && gesture() != Gesture.NONE ? new GesturePacket(dragon.getId(), gesture, id(target), ItemStack.EMPTY) : null;
     }
@@ -152,7 +162,11 @@ public final class AffectionBrain {
             return;
         }
         double distance = Math.sqrt(dragon.distanceToSqr(owner));
-        if (distance > NEAR + 16) {
+        boolean cuddler = bond.personality().has(Quirk.CUDDLER) && PDConfig.DRAGON_QUIRKS.get();
+        if (bond.quirks.haul() != null) {
+            return; // indo buscar o dono, ou já com ele na boca
+        }
+        if (distance > (cuddler && dragon.getDragonStage() >= 3 ? QuirkBrain.NEST_RANGE : NEAR + 16)) {
             still = 0;
             return;
         }
@@ -170,10 +184,19 @@ public final class AffectionBrain {
             lastSeen = now;
             together(now);
         }
+        if (cuddler && PDConfig.AFFECTION_GESTURES.get() && bond.friendship() >= 25F && !sulking() && night() && bond.quirks.wantsToCarry(owner, still) && calm(owner)) {
+            owner.displayClientMessage(Component.translatable("poisondragons.quirk.carry.ask", dragon.getDisplayName()).withStyle(ChatFormatting.LIGHT_PURPLE), true);
+            if (able(owner) && !dragon.isSleeping() && distance < 14) {
+                begin(Gesture.SCRUFF, owner, null);
+            } else {
+                bond.quirks.fetch(owner);
+            }
+            return;
+        }
         if (!PDConfig.AFFECTION_GESTURES.get() || bond.friendship() < SHY || sulking() || !able(owner)) {
             return;
         }
-        if (nightWatch(owner, now)) {
+        if (cuddler && cuddle(owner, now) || nightWatch(owner, now)) {
             return;
         }
         if (dragon.isSleeping() || owner.isSleeping()) {
@@ -208,6 +231,41 @@ public final class AffectionBrain {
             bond.add(dragon.getHunger() <= 0 ? -0.5F : 0.25F);
         }
         lastTogether = now;
+    }
+
+    /** Noite de verdade: no Nether e no End, onde ela não passa, ninguém dorme. */
+    private boolean night() {
+        return !dragon.level().dimensionType().hasFixedTime() && dragon.level().isNight();
+    }
+
+    /**
+     * À noite, o aninhado se deita em volta da cama do dono, assim que ele chega perto dela, ou do lugar dele no ninho. Longe daí,
+     * o crescido vai buscá-lo ({@link QuirkBrain#wantsToCarry}).
+     */
+    private boolean cuddle(ServerPlayer owner, long now) {
+        if (!night() || now < nextCuddle || bond.friendship() < 25F) {
+            return false;
+        }
+        BlockPos at = cuddleSpot(owner);
+        if (at == null || dragon.isOrderedToSit() && Math.sqrt(dragon.distanceToSqr(Vec3.atBottomCenterOf(at))) > reach(dragon, Gesture.SNUGGLE) + 1.5) {
+            return false;
+        }
+        begin(Gesture.SNUGGLE, owner, at);
+        return true;
+    }
+
+    /** Onde o dono vai dormir: onde já dorme, a cama dele a poucos passos, ou o ninho, se está nele. */
+    @Nullable
+    private BlockPos cuddleSpot(ServerPlayer owner) {
+        if (owner.isSleeping()) {
+            return owner.getSleepingPos().orElse(null);
+        }
+        BlockPos bed = owner.getRespawnDimension() == dragon.level().dimension() ? owner.getRespawnPosition() : null;
+        if (bed != null && bed.closerThan(owner.blockPosition(), 8)) {
+            return bed;
+        }
+        BlockPos home = bond.quirks.home();
+        return home != null && home.closerThan(owner.blockPosition(), 7) ? home : null;
     }
 
     /** À noite, os vigilantes guardam a cama do dono, dormindo ele ou não; os monstros que chegam perto dela são caçados. */
@@ -295,6 +353,7 @@ public final class AffectionBrain {
         item = ItemStack.EMPTY;
         ticks = 0;
         started = false;
+        slept = false;
         if (g == Gesture.GIFT) {
             item = DragonGifts.roll(dragon, bond.friendship());
             if (item.isEmpty()) {
@@ -400,6 +459,11 @@ public final class AffectionBrain {
             return;
         }
         ticks++;
+        if (gesture == Gesture.SCRUFF && target.isShiftKeyDown()) {
+            stop(100); // o dono não quer ir: entendido, até a noite que vem
+            react(Gesture.HUFF, target);
+            return;
+        }
         if (phase == Phase.APPROACH) {
             approach();
         } else if (!started) {
@@ -418,6 +482,9 @@ public final class AffectionBrain {
 
     /** Ainda dá para continuar: mais tolerante que {@link #able}, porque um carinho não para por pouco. */
     private boolean fit() {
+        if (gesture == Gesture.SNUGGLE && dragon.getTarget() != null && dragon.distanceToSqr(dragon.getTarget()) > 20 * 20 && !(dragon.getTarget() instanceof net.minecraft.world.entity.Mob mob && mob.getTarget() == target)) {
+            dragon.setTarget(null); // não larga o dono por um monstro lá longe
+        }
         if (!dragon.isAlive() || dragon.isModelDead() || dragon.isFlying() || dragon.isHovering() || dragon.isPassenger()
                 || !dragon.getPassengers().isEmpty() || dragon.getTarget() != null) {
             return false;
@@ -441,8 +508,8 @@ public final class AffectionBrain {
             return;
         }
         if (ticks > 320 || gap > 60) {
-            if (gesture == Gesture.GUARD && gap < 24) {
-                arrive(); // não cabe no quarto: guarda do lado de fora
+            if ((gesture == Gesture.GUARD || gesture == Gesture.SNUGGLE) && gap < 24) {
+                arrive(); // não cabe no quarto: fica do lado de fora
             } else {
                 stop(600);
             }
@@ -479,10 +546,10 @@ public final class AffectionBrain {
         double size = dragon.getRenderSize();
         double side = dragon.getBbWidth() * 0.5;
         return switch (g) {
-            case NUZZLE -> 0.61 * size + 0.35;
+            case NUZZLE, SCRUFF -> 0.61 * size + 0.35;
             case LICK -> 0.69 * size + 0.4;
             case GIFT -> 0.66 * size + 0.9;
-            case CURL, SHELTER -> side + 1.4;
+            case CURL, SHELTER, SNUGGLE -> side + 1.4;
             case GUARD -> side + 3.0;
             case PLAY -> 0.65 * size + 1.8;
             case GREET -> 0.65 * size + 4.0;
@@ -503,6 +570,8 @@ public final class AffectionBrain {
         float wanted = (float) (Mth.atan2(to.z - dragon.getZ(), to.x - dragon.getX()) * Mth.RAD_TO_DEG) - 90F;
         if (gesture == Gesture.GUARD) {
             wanted += 180F;
+        } else if (gesture == Gesture.SNUGGLE) {
+            wanted -= 90F; // dormindo, o corpo se curva para a direita: é desse lado que o dono fica
         } else if (gesture == Gesture.CURL || gesture == Gesture.SHELTER) {
             wanted += Mth.wrapDegrees(wanted - dragon.getYRot()) > 0F ? -90F : 90F;
         }
@@ -607,11 +676,56 @@ public final class AffectionBrain {
                 }
             }
             case GUARD -> guard(level);
+            case SNUGGLE -> snuggle();
+            case SCRUFF -> {
+                if (ticks == 8) {
+                    purr(1F);
+                }
+                if (ticks == 26 && target instanceof ServerPlayer owner) {
+                    stop(0);
+                    bond.quirks.carry(owner);
+                }
+            }
             default -> {
             }
         }
         if (phase == Phase.PERFORM && gesture.ticks > 0 && ticks >= gesture.ticks) {
             finish();
+        }
+    }
+
+    /** Enrolado no dono até amanhecer; acordar assim faz bem aos dois. */
+    private void snuggle() {
+        if (target.isSleeping()) {
+            slept = true;
+            BlockPos bed = target.getSleepingPos().orElse(post);
+            if (post != null && !bed.closerThan(post, 3)) {
+                begin(Gesture.SNUGGLE, target, bed); // foi dormir noutra cama
+                return;
+            }
+        }
+        if (!night()) {
+            if (slept) {
+                bond.add(3F);
+                target.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 200, 0, false, false, true), dragon);
+                dragon.heal(dragon.getMaxHealth() * 0.1F);
+                if (target instanceof ServerPlayer owner) {
+                    owner.displayClientMessage(Component.translatable("poisondragons.quirk.cuddled", dragon.getDisplayName()).withStyle(ChatFormatting.LIGHT_PURPLE), true);
+                }
+            }
+            finish();
+            return;
+        }
+        if (post == null || !target.isSleeping() && !post.closerThan(target.blockPosition(), 12)) {
+            stop(100); // levantou e foi embora
+            nextCuddle = now() + 200;
+            return;
+        }
+        if (ticks % 110 == 20) {
+            purr(0.45F);
+        }
+        if (ticks % 200 == 60) {
+            head((ServerLevel) dragon.level(), ParticleTypes.HEART, 1);
         }
     }
 
@@ -669,6 +783,11 @@ public final class AffectionBrain {
      */
     private void hold(boolean on) {
         dragon.targetSelector.setControlFlag(Goal.Flag.MOVE, !on);
+    }
+
+    /** Para o que estiver fazendo, sem esperar para o próximo. */
+    public void stop() {
+        stop(0);
     }
 
     /** Para o que estiver fazendo e espera pelo menos {@code wait} ticks até o próximo. */

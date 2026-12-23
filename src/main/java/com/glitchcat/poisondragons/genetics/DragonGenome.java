@@ -99,6 +99,8 @@ public final class DragonGenome {
     public boolean expressed;
     /** Hora do mundo em que transcendeu (ver {@code Transcendence}); 0 = não. É do indivíduo: não passa aos filhotes. */
     public long ascendedAt;
+    /** A coloração (0..3) que a forma transcendida tomou da variante de antes; -1 = a mais próxima das cores do dragão. */
+    public int ascendedVariant = -1;
     /** Nomes dos pais para a tela de linhagem ("" = selvagem/desconhecido). */
     public String motherName = "";
     public String fatherName = "";
@@ -161,6 +163,27 @@ public final class DragonGenome {
     @Nullable
     public Ascension ascension() {
         return ascendedAt > 0L ? Ascension.ofType(dragonType) : null;
+    }
+
+    /** A coloração da forma transcendida; quem transcendeu antes de elas existirem recebe a mais próxima das cores que tem. */
+    public int ascendedVariant() {
+        return ascendedVariant >= 0 ? ascendedVariant : nearestVariant();
+    }
+
+    /** A variante da espécie com o dorso mais parecido com o deste dragão, sem contar albinismo nem melanismo. */
+    public int nearestVariant() {
+        return WildGenomes.nearestVariant(dragonType, ColorMath.mix(primary[0], primary[1], 0.5f));
+    }
+
+    /**
+     * A variante que o dragão mostra: a que o Ice and Fire sorteou para ele, a não ser que o cruzamento ou as seringas o
+     * tenham deixado bem mais perto da cor de outra.
+     */
+    public int shownVariant(int own) {
+        int back = ColorMath.mix(primary[0], primary[1], 0.5f), near = nearestVariant();
+        int v = Math.floorMod(own, 4);
+        return ColorMath.distance(WildGenomes.variantColors(dragonType, v)[0], back)
+                <= ColorMath.distance(WildGenomes.variantColors(dragonType, near)[0], back) + 0.06f ? v : near;
     }
 
     public PatternType expressedPattern() {
@@ -331,7 +354,7 @@ public final class DragonGenome {
                 expressed ? luminousLevel() : 0, !crystal ? DragonPhenotype.BONE : metal ? DragonPhenotype.METAL_BONE : DragonPhenotype.CRYSTAL_BONE,
                 crystal && hasGlowingBones(), boneTint, WildGenomes.WATER.equals(dragonType),
                 WildGenomes.POISON.equals(dragonType), WildGenomes.BACTERIA.equals(dragonType),
-                WildGenomes.GHOST.equals(dragonType), WildGenomes.WIND.equals(dragonType), WildGenomes.END.equals(dragonType), rank(), ascension());
+                WildGenomes.GHOST.equals(dragonType), WildGenomes.WIND.equals(dragonType), WildGenomes.END.equals(dragonType), rank(), ascension(), ascendedAt > 0L ? ascendedVariant() : 0);
     }
 
     private static float avg(float[] v) {
@@ -540,6 +563,9 @@ public final class DragonGenome {
         t.putBoolean("Expressed", expressed);
         if (ascendedAt > 0L) {
             t.putLong("AscendedAt", ascendedAt);
+            if (ascendedVariant >= 0) {
+                t.putByte("AscendedVariant", (byte) ascendedVariant);
+            }
         }
         t.putString("Mother", motherName);
         t.putString("Father", fatherName);
@@ -655,6 +681,7 @@ public final class DragonGenome {
         generation = t.getInt("Generation");
         expressed = t.getBoolean("Expressed");
         ascendedAt = t.getLong("AscendedAt");
+        ascendedVariant = t.contains("AscendedVariant") ? t.getByte("AscendedVariant") & 3 : -1;
         motherName = t.getString("Mother");
         fatherName = t.getString("Father");
         motherGenes = t.contains("MotherGenes") ? t.getCompound("MotherGenes").copy() : null;

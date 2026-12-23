@@ -81,6 +81,7 @@ public final class PDConfig {
     public static final ForgeConfigSpec.BooleanValue AFFECTION_GIFTS;
     public static final ForgeConfigSpec.BooleanValue DRAGON_QUIRKS;
     public static final ForgeConfigSpec.BooleanValue DRAGON_NESTS;
+    public static final ForgeConfigSpec.BooleanValue DRAGON_CARRIES_OWNER;
     public static final ForgeConfigSpec.IntValue ADOPTION_MAX_FRIENDSHIP;
 
     // Dragão de vento
@@ -113,6 +114,8 @@ public final class PDConfig {
                 .define("dragonQuirks", true);
         DRAGON_NESTS = b.comment("Dragões caseiros fazem um ninho de verdade (troca o chão natural por blocos de ninho) a até 125 blocos da cama do dono.")
                 .define("dragonNests", true);
+        DRAGON_CARRIES_OWNER = b.comment("À noite, dragões crescidos com a mania de dormir aninhados pegam o dono pela gola e o levam ao ninho (agachar recusa ou solta).")
+                .define("dragonCarriesOwner", true);
         ADOPTION_MAX_FRIENDSHIP = b.comment("Com amizade acima disto, o dragão não aceita ser dado a outro jogador (0 desliga a adoção, 100 aceita sempre).")
                 .defineInRange("adoptionMaxFriendship", 60, 0, 100);
         b.pop();

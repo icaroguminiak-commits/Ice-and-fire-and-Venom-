@@ -21,6 +21,16 @@ final class GesturePose {
     static final float[][] OPEN_WING = {{6, -3, -112}, {-44, 0, 5}, {33, 0, 0}, {65, 0, 0}, {99, 0, 0}, {133, 0, 0},
             {5, 0, 0}, {5, 0, 0}, {5, 0, 0}, {5, 0, 0}, {-83, 0, 1}};
 
+    /** Aninhado: ângulos (x, y, z) do pescoço, da base à cabeça, e da cauda. */
+    private static final float[][] NEST_NECK = {{0.15F, 0.28F, -0.10F}, {-0.05F, 0.62F, 0F}, {0F, 0.74F, 0F}, {-0.18F, 0.36F, -0.26F}};
+    private static final float[][] NEST_TAIL = {{-0.10F, -0.34F, -0.12F}, {-0.10F, -0.42F, -0.04F}, {0.11F, -0.48F, -0.04F}, {0.04F, -0.50F, 0F}, {0.18F, -0.58F, 0F}};
+
+    private static void toward(AdvancedModelBox box, float[] angles, float k, float pitch) {
+        box.rotateAngleX += (pitch - box.rotateAngleX) * k;
+        box.rotateAngleY += (angles[1] - box.rotateAngleY) * k;
+        box.rotateAngleZ += (angles[2] - box.rotateAngleZ) * k;
+    }
+
     private GesturePose() {
     }
 
@@ -53,7 +63,7 @@ final class GesturePose {
             if (age >= bond.playing.end) {
                 bond.playing = null;
             } else {
-                pose(rig, dragon, bond.playing, age, bond.playing.weight(age) * still);
+                pose(rig, dragon, bond.playing, age, bond.playing.weight(age) * (bond.playing.gesture == Gesture.SNUGGLE ? 1F : still));
             }
         }
     }
@@ -124,6 +134,37 @@ final class GesturePose {
                     box.rotateAngleY -= w * side * 0.42F;
                 }
                 rig.closeEyes(rig.neck[3]);
+            }
+            case SNUGGLE -> {
+                // o Ice and Fire já o deita como quem dorme, mas cada corpo se curva de um jeito: aqui todos fecham o anel para a
+                // direita, onde o dono está, com o focinho de um lado e a cauda do outro
+                float breath = Mth.sin(t * 0.055F);
+                // o de raio dorme de peito erguido, apoiado nas asas: o corpo fica, e é o pescoço que desce o que falta
+                float raised = Math.max(0F, 0.217F - rig.bodyUpper.rotateAngleX);
+                boolean upright = raised > 0.3F;
+                for (int i = 0; i < 4; i++) {
+                    toward(rig.neck[i], NEST_NECK[i], w, NEST_NECK[i][0] + (upright && i < 3 ? raised * 0.45F : 0F));
+                }
+                for (int i = 0; i < rig.tail.length; i++) {
+                    float[] bend = NEST_TAIL[Math.min(i, NEST_TAIL.length - 1)];
+                    toward(rig.tail[i], bend, w, upright ? rig.tail[i].rotateAngleX : bend[0]);
+                }
+                rig.bodyUpper.rotateAngleX += 0.014F * breath * w;
+                rig.jaw.rotateAngleX += (rig.jaw.defaultRotationX - rig.jaw.rotateAngleX) * w;
+                rig.bodyLower.rotateAngleX += (-0.264F - 0.010F * breath - rig.bodyLower.rotateAngleX) * w;
+                rig.closeEyes(rig.neck[3]);
+            }
+            case SCRUFF -> {
+                float bow = hold(t, 6F, 22F, 60F, 61F); // desce, abre a boca e fecha na gola
+                neck(rig, w * (down * bow - 0.1F * (1F - bow)), w * near, 0F);
+                recoil(rig, w * back);
+                head(rig, w * 0.12F * bow, 0F, 0F, w * 0.5F * hold(t, 8F, 16F, 21F, 26F));
+                wag(rig, w * 0.2F, t * 0.25F, 0F);
+            }
+            case HAUL -> {
+                neck(rig, w * -0.30F, 0F, 0F);
+                head(rig, w * 0.12F, 0F, w * 0.03F * Mth.sin(t * 0.12F), w * 0.12F);
+                wag(rig, w * 0.18F, t * 0.2F, w * -0.08F);
             }
             case PLAY -> {
                 float phase = t % 24F;

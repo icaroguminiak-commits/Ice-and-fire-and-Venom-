@@ -107,8 +107,9 @@ public class EndDragonGameTests {
         DragonGenetics.set(nest, genome);
         Vec3 p = nest.position();
         h.runAfterDelay(100, () -> {
-            List<EntityEndDragon> born = h.getLevel().getEntitiesOfClass(EntityEndDragon.class, new AABB(p, p).inflate(2));
-            h.assertTrue(!born.isEmpty(), "o ovo no ninho não chocou");
+            List<EntityEndDragon> born = h.getLevel().getEntitiesOfClass(EntityEndDragon.class, new AABB(p, p).inflate(9, 4, 9), e -> e.getAgeInTicks() < 100); // ele já sai andando
+            h.assertTrue(!born.isEmpty(), "o ovo no ninho não chocou: ovo vivo " + nest.isAlive() + ", idade " + nest.getDragonAge() + ", em " + h.relativeVec(nest.position()) + ", filhotes "
+                    + h.getLevel().getEntitiesOfClass(EntityEndDragon.class, new AABB(p, p).inflate(30)).stream().map(e -> h.relativeVec(e.position()) + " idade " + e.getAgeInTicks()).toList());
             DragonGenome got = DragonGenetics.get(born.get(0)).orElse(null);
             h.assertTrue(got != null && got.seed == 9090L && born.get(0).getVariant() == 2, "o filhote não herdou o genoma ou a variante");
             h.assertTrue(floor.isAlive(), "o ovo fora do ninho não deveria chocar");

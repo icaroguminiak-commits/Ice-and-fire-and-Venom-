@@ -6,13 +6,13 @@ import com.mojang.blaze3d.platform.NativeImage;
 import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import com.mojang.blaze3d.vertex.VertexFormat;
 import com.glitchcat.poisondragons.genetics.DragonPhenotype;
-import com.glitchcat.poisondragons.transcend.Ascension;
+import com.glitchcat.poisondragons.client.render.RecoloredTexture;
+import com.glitchcat.poisondragons.transcend.AscendedLook;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.RenderStateShard;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.resources.ResourceLocation;
 
-import java.util.Arrays;
 
 /** Tipos de desenho próprios dos dragões: tentáculos de sculk, halo dos olhos e reflexo do cromado. */
 public final class DragonRenderTypes extends RenderStateShard {
@@ -34,9 +34,8 @@ public final class DragonRenderTypes extends RenderStateShard {
 
     private static RenderType tendrils;
     private static RenderType tendrilsLight;
-    /** Folhas das formas transcendidas, na ordem de {@link Ascension}. */
-    private static final ResourceLocation[] FORMS = Arrays.stream(Ascension.values())
-            .map(form -> PoisonDragons.id("textures/models/ascended/" + form.id + ".png")).toArray(ResourceLocation[]::new);
+    /** Folhas das formas transcendidas, na ordem de {@link AscendedLook}. */
+    private static final ResourceLocation[] FORMS = new ResourceLocation[AscendedLook.count()];
     /** Tipos de desenho dos atlas de espécie, na ordem de {@code DragonPhenotype.ATLAS_*} (criados na primeira vez). */
     private static final RenderType[] ATLAS_TYPES = new RenderType[DragonPhenotype.ATLAS_FORMS + FORMS.length];
     private static final RenderType[] ATLAS_LIGHTS = new RenderType[ATLAS_TYPES.length];
@@ -107,8 +106,15 @@ public final class DragonRenderTypes extends RenderStateShard {
             case 4 -> BONES;
             case 5 -> COAT;
             case 6 -> ENDER;
-            default -> which >= DragonPhenotype.ATLAS_FORMS ? FORMS[which - DragonPhenotype.ATLAS_FORMS] : TENDRILS;
+            default -> which >= DragonPhenotype.ATLAS_FORMS ? form(which - DragonPhenotype.ATLAS_FORMS) : TENDRILS;
         };
+    }
+
+    private static ResourceLocation form(int look) {
+        if (FORMS[look] == null) {
+            FORMS[look] = RecoloredTexture.of(AscendedLook.byIndex(look), "textures/models/ascended/");
+        }
+        return FORMS[look];
     }
 
     static RenderType atlasType(int which) {

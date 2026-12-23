@@ -49,6 +49,9 @@ public class EntityVoidShade extends Mob {
     /** De quem é a sombra: o perfil do jogador que morreu (com a skin) e as camadas dela que ele mostra. Vazio nas outras. */
     private static final EntityDataAccessor<CompoundTag> LIKENESS = SynchedEntityData.defineId(EntityVoidShade.class, EntityDataSerializers.COMPOUND_TAG);
 
+    /** Coloração do dragão que a chamou. */
+    private static final EntityDataAccessor<Integer> LOOK = SynchedEntityData.defineId(EntityVoidShade.class, EntityDataSerializers.INT);
+
     @Nullable
     private GameProfile likeness;
     private int shownParts;
@@ -82,10 +85,11 @@ public class EntityVoidShade extends Mob {
         EntityVoidShade shade = new EntityVoidShade(PDEntities.VOID_SHADE.get(), level);
         shade.dragon = dragon;
         shade.entityData.set(SIZE, Mth.clamp(size, 0.6F, 2.2F));
+        shade.entityData.set(LOOK, AscendedBreath.look(dragon));
         shade.refreshDimensions();
         shade.moveTo(at.x, at.y, at.z, dragon.getRandom().nextFloat() * 360.0F, 0.0F);
         level.addFreshEntity(shade);
-        AscendedParticles.shades(level, at.add(0.0D, shade.getBbHeight() / 2.0D, 0.0D), 26, shade.getBbWidth());
+        AscendedParticles.shades(shade.look(), level, at.add(0.0D, shade.getBbHeight() / 2.0D, 0.0D), 26, shade.getBbWidth());
         level.playSound(null, at.x, at.y, at.z, SoundEvents.SOUL_ESCAPE, SoundSource.HOSTILE, 1.6F, 0.5F);
         return shade;
     }
@@ -114,6 +118,11 @@ public class EntityVoidShade extends Mob {
             shade.moveTo(dead.getX(), dead.getY(), dead.getZ(), dead.getYRot(), 0.0F);
         }
         return shade;
+    }
+
+    /** O Dragão do Vazio na coloração de quem chamou esta sombra. */
+    AscendedLook look() {
+        return AscendedLook.of(Ascension.VOID, this.entityData.get(LOOK));
     }
 
     private static List<EntityVoidShade> of(EntityDragonBase dragon) {
@@ -147,6 +156,7 @@ public class EntityVoidShade extends Mob {
     protected void defineSynchedData() {
         super.defineSynchedData();
         this.entityData.define(SIZE, 1.0F);
+        this.entityData.define(LOOK, 0);
         this.entityData.define(LIKENESS, new CompoundTag());
     }
 
@@ -242,7 +252,7 @@ public class EntityVoidShade extends Mob {
 
     private void vanish() {
         if (this.level() instanceof ServerLevel level) {
-            AscendedParticles.shades(level, this.getBoundingBox().getCenter(), 18, this.getBbWidth());
+            AscendedParticles.shades(this.look(), level, this.getBoundingBox().getCenter(), 18, this.getBbWidth());
         }
         this.discard();
     }

@@ -24,6 +24,7 @@ import com.glitchcat.poisondragons.registry.PDEntities;
 import com.glitchcat.poisondragons.registry.PDItems;
 import com.glitchcat.poisondragons.transcend.AscendedBreath;
 import com.glitchcat.poisondragons.transcend.AscendedBreath;
+import com.glitchcat.poisondragons.transcend.AscendedLook;
 import com.glitchcat.poisondragons.transcend.Ascension;
 import com.glitchcat.poisondragons.transcend.EntityVoidShade;
 import com.glitchcat.poisondragons.transcend.EntityAscendedShot;
@@ -214,6 +215,41 @@ public class TranscendenceGameTests {
             Transcendence.revert(d);
             h.assertTrue(Transcendence.form(d) == null, form + ": não voltou à forma comum");
         }
+        h.succeed();
+    }
+
+    /** Quatro colorações por forma, vindas da variante de antes, guardadas no save e nas quarenta peles diferentes. */
+    @GameTest(template = "arena", timeoutTicks = 60)
+    public static void formsKeepTheColorVariant(GameTestHelper h) {
+        java.util.Set<Integer> atlases = new java.util.HashSet<>(), colors = new java.util.HashSet<>();
+        java.util.Set<Long> skins = new java.util.HashSet<>();
+        for (Ascension form : Ascension.values()) {
+            for (int v = 0; v < AscendedLook.VARIANTS; v++) {
+                EntityDragonBase d = dragon(h, form, 8.5, 8.5, 20);
+                d.setVariant(v);
+                DragonGenome g = com.glitchcat.poisondragons.genetics.WildGenomes.create(form.type, v, RandomSource.create(31 + v));
+                g.seed = 9L;
+                DragonGenetics.set(d, g);
+                Transcendence.transcend(d);
+                g = DragonGenetics.get(d).orElseThrow();
+                h.assertTrue(g.ascendedVariant == v && g.phenotype().formVariant() == v, form + " " + v + ": a coloração virou " + g.ascendedVariant);
+                AscendedLook look = AscendedLook.of(d);
+                h.assertTrue(look == AscendedLook.of(form, v) && look == AscendedLook.byIndex(look.index()), form + " " + v + ": coloração errada");
+                h.assertTrue(atlases.add(g.phenotype().atlas()) && skins.add(g.phenotype().textureKey()) && colors.add(look.color), form + " " + v + ": igual a outra");
+                DragonGenome loaded = DragonGenome.fromTag(g.save());
+                h.assertTrue(loaded.ascendedVariant == v && loaded.phenotype().textureKey() == g.phenotype().textureKey(), form + " " + v + ": não ficou no save");
+                // quem transcendeu antes de elas existirem não tem a marca: vale a cor que ele tem
+                g.ascendedVariant = -1;
+                g.invalidate();
+                h.assertTrue(DragonGenome.fromTag(g.save()).phenotype().formVariant() == g.nearestVariant(), form + " " + v + ": o antigo ficou sem coloração");
+                float tint = look.tint(1.5F);
+                h.assertTrue((int) ((tint - 5F) / 3F) == look.index(), form + " " + v + ": tinta das partículas fora do lugar");
+                Transcendence.revert(d);
+                h.assertTrue(DragonGenetics.get(d).orElseThrow().ascendedVariant == -1 && AscendedLook.of(d) == null, form + ": não voltou à forma comum");
+                d.discard();
+            }
+        }
+        h.assertTrue(atlases.size() == 40, "são " + atlases.size() + " folhas, e não 40");
         h.succeed();
     }
 

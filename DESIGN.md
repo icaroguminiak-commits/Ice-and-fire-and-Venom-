@@ -226,6 +226,23 @@ Chaves do Ice and Fire reaproveitadas (ex.: `dragon.armor_head`) não precisam s
 | Itens, blocos e forja | `item/**`, `block/**`, `forge/**`, `registry/PD{Items,Blocks,BlockEntities,Menus}`, `data/poisondragons/{recipes,loot_tables/blocks,tags/items,tags/blocks}/**`, `data/minecraft/tags/**` (exceto damage_type), `data/forge/tags/**`, `tools/lang/items.json` |
 | Assets | `tools/*.py` (menos `pngio.py`/`lang.py`), `assets/poisondragons/{textures,models,blockstates}/**` |
 
+## Colorações transcendidas e a mania de dormir aninhado (23/12/2026)
+
+- `transcend/AscendedLook` = forma + coloração (0..3). `DragonGenome.ascendedVariant` guarda a variante de antes (`shownVariant` no
+  instante da transcendência; −1 em quem transcendeu antes disso, e aí vale `nearestVariant`). Só a coloração 0 está escrita em
+  texturas e tabelas; as outras saem de `AscendedLook.map`, que leva cada cor pelos pares de `ANCHORS`. Usam-na `AscendedPainter`
+  (pele), `RecoloredTexture` (folha das peças e textura do tiro, feitas ao carregar), a tabela de `BacteriaParticles` e as telas. Cor
+  nova numa forma não precisa de quatro versões; só confira na vitrine (`cores_`) se ela cai perto do par certo.
+- O tiro sincroniza `AscendedLook.index()`; a tinta das partículas é `look.tint(t)` (30 unidades por coloração).
+- `Quirk.CUDDLER` só entra na vaga livre da segunda mania e é sorteado por último: as manias de dragões antigos não mudam. Toda mania
+  nova deve seguir essa regra.
+- `AffectionBrain.cuddle` decide a cada segundo, à noite; o gesto `SNUGGLE` dura até amanhecer e segura o sono do Ice and Fire
+  no servidor (`keepsAwake`); no cliente, `isSleeping` devolve verdadeiro para o corpo deitar, e `GesturePose` fecha o anel sempre para
+  a direita (o corpo de raio dorme de peito erguido e tem conta própria). `SCRUFF` pega e passa para `QuirkBrain.carry`, que cria um `Haul`: o dono vira passageiro, mas
+  `getControllingPassenger` devolve null (`DragonBond.hauling`, nos dois lados; o pacote do gesto `HAUL` vai antes de montar),
+  `updatePreyInMouth` só o posiciona e `FlightMoveHelper` fica parado enquanto o `Haul` dirige o voo. No cliente,
+  `LayerDragonRiderMixin` o desenha pendurado e `HumanoidModelMixin` encolhe braços e pernas.
+
 ## Manias, adoção e equipamento (22/12/2026)
 
 - `bond/Quirk` sai do genoma (`Quirk.of`: temperamentos + espécie + semente) e fica em `Personality.quirks`. `bond/QuirkBrain` pensa a cada

@@ -54,7 +54,7 @@ O [GUIA.md](GUIA.md) explica tudo em detalhe: receitas, chances, comandos e opç
   próximo e o contorna através das paredes quando está perto.
 - **Categorias genéticas** Alfa, Tau, Gama e Ômega em qualquer dragão: maiores, mais fortes, mais perto de transcender, com aura
   nos olhos, espinhos, asas e cauda próprios; e a mutação **Asas de Titã**, que voa 80% mais rápido.
-- **Manias** herdadas dos pais, e o **Termo de Adoção**, para dar um dragão a outro jogador.
+- **Manias** herdadas dos pais (há até quem durma enrolado em volta de você e o leve pela gola para o ninho), e o **Termo de Adoção**, para dar um dragão a outro jogador.
 - **Efeitos nas armas e armaduras**: espadas elementais animadas na mão e no inventário, rastro do elemento em cada golpe, brilho no aço dracônico e pulso na Liga da
   Transcendência.
 - **Amizade** de 0 a 100% com qualquer dragão domesticado, com um bônus pequeno por espécie no máximo; **personalidades**
@@ -62,7 +62,7 @@ O [GUIA.md](GUIA.md) explica tudo em detalhe: receitas, chances, comandos e opç
   a cabeça, lamber, trazer presentes, montar guarda na sua cama, deitar junto, brincar, abrigar da chuva.
 - **Seringa de genes**: tira um gene ao acaso de um dragão (3 vezes; a quarta mata) e aplica em outro; em ovos, na
   **bancada genética**, que mostra em % quanto o ovo ainda aguenta.
-- **Transcendência**: dragões de estágio 5 com 700 dias podem tentar (1 em 409.600) virar a forma transcendida da espécie
+- **Transcendência**: dragões de estágio 5 com 700 dias podem tentar (1 em 409.600) virar a forma transcendida da espécie, em uma de quatro colorações (a que ele já tinha decide qual)
   — Magma, Permafrost, Tempestade, Decadência, Ether, Abissal, Phyrexian, Hollow, Tornado ou Vazio —, com estágios 6 e 7, corpo, sopro e
   poderes próprios; no 7, +75% em tudo e os dragões menores fogem.
 - **Dragão de veneno com veias de peçonha** que pulsam, musgo nas asas e cogumelos crescendo pelo corpo.

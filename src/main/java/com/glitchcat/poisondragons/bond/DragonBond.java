@@ -234,14 +234,29 @@ public final class DragonBond {
         }
     }
 
+    /** Cliente: o corpo deve estar deitado, como o Ice and Fire desenha quem dorme. */
+    public boolean lyingPose() {
+        return playing != null && playing.gesture == Gesture.SNUGGLE;
+    }
+
     /** Cliente: o corpo deve estar na pose sentada. */
     public boolean seatedPose() {
         return playing != null && playing.gesture.seated;
     }
 
+    /** Nos dois lados: o dono vai na boca, como um filhote, e não na sela. */
+    public boolean hauling() {
+        return dragon.level().isClientSide ? playing != null && playing.gesture == Gesture.HAUL : quirks.carrying();
+    }
+
+    /** Onde quem vai na boca fica. */
+    public Vec3 grip(net.minecraft.world.entity.Entity passenger) {
+        return Haul.grip(dragon, passenger);
+    }
+
     /** Servidor: de guarda, o dragão não dorme. */
     public boolean keepsAwake() {
-        return brain.keepsAwake();
+        return brain.keepsAwake() || quirks.haul() != null;
     }
 
     public QuirkBrain quirks() {

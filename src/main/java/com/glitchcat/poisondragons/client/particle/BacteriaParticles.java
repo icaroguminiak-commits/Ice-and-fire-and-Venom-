@@ -2,7 +2,10 @@ package com.glitchcat.poisondragons.client.particle;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.LightLayer;
+import com.glitchcat.poisondragons.genetics.ColorMath;
 import com.glitchcat.poisondragons.particle.CorruptionParticleOptions;
+import com.glitchcat.poisondragons.transcend.AscendedLook;
+import com.glitchcat.poisondragons.transcend.Ascension;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 import net.minecraft.client.Camera;
 import net.minecraft.client.multiplayer.ClientLevel;
@@ -34,7 +37,7 @@ public final class BacteriaParticles {
     private static final float[][] VOID = {{0.95F, 0.55F, 1.00F}, {0.74F, 0.12F, 0.86F}, {0.28F, 0.04F, 0.42F}};
 
     /** Formas transcendidas (tinta 5 em diante, três unidades por forma, na ordem de {@code Ascension}). */
-    private static final float[][] ASCENDED = {
+    private static final float[][] ASCENDED = recolored(new float[][]{
             {1.00F, 0.86F, 0.38F}, {1.00F, 0.38F, 0.06F}, {0.36F, 0.09F, 0.05F},
             {0.95F, 1.00F, 1.00F}, {0.60F, 0.90F, 1.00F}, {0.24F, 0.50F, 0.78F},
             {0.98F, 0.98F, 1.00F}, {0.55F, 0.72F, 1.00F}, {0.32F, 0.27F, 0.56F},
@@ -44,7 +47,18 @@ public final class BacteriaParticles {
             {0.06F, 0.04F, 0.07F}, {0.26F, 0.07F, 0.12F}, {0.91F, 0.87F, 0.82F},
             {1.00F, 0.97F, 0.95F}, {0.90F, 0.10F, 0.20F}, {0.12F, 0.02F, 0.05F},
             {1.00F, 1.00F, 1.00F}, {0.74F, 0.90F, 1.00F}, {0.52F, 0.63F, 0.74F},
-            {0.80F, 0.84F, 0.94F}, {0.07F, 0.07F, 0.10F}, {0.02F, 0.02F, 0.03F}};
+            {0.80F, 0.84F, 0.94F}, {0.07F, 0.07F, 0.10F}, {0.02F, 0.02F, 0.03F}});
+
+    /** As mesmas cores nas quatro colorações, na ordem de {@code AscendedLook}. */
+    private static float[][] recolored(float[][] base) {
+        float[][] out = new float[AscendedLook.count() * 3][];
+        for (int i = 0; i < out.length; i++) {
+            float[] c = base[i % base.length];
+            int rgb = AscendedLook.byIndex(i / 3).map(ColorMath.rgbf(c[0], c[1], c[2]));
+            out[i] = i < base.length ? c : new float[]{ColorMath.r(rgb) / 255F, ColorMath.g(rgb) / 255F, ColorMath.b(rgb) / 255F};
+        }
+        return out;
+    }
 
     /** As cores entre as quais a tinta cai e onde, entre elas ({@code out[0]}). */
     private static float[][] between(float tint, float jitter, float[] out) {
@@ -139,7 +153,7 @@ public final class BacteriaParticles {
                     Math.min(1.0F, Mth.lerp(t, from[2], to[2]) * shade));
             // as formas transcendidas sopram mais denso e com luz própria
             this.ascended = o.tint() >= 5.0F;
-            int form = (int) ((o.tint() - 5.0F) / 3.0F);
+            int form = (int) ((o.tint() - 5.0F) / 3.0F) % Ascension.values().length;
             this.glow = o.tint() < -2.5F ? 13 : o.tint() < 0.0F ? 0 : !this.ascended ? 11 : form == 3 || form == 6 ? 4 : form == 8 ? 6 : form == 9 ? 8 : 15; // Decadência e Phyrexian, na ordem de Ascension
             this.startAlpha = this.ascended ? 1.0F : this.core ? 0.9F : 0.8F;
             this.alpha = this.startAlpha;

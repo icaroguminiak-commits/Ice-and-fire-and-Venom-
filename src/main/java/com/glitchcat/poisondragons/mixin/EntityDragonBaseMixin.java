@@ -15,10 +15,13 @@ import com.glitchcat.poisondragons.transcend.AscensionState;
 import com.glitchcat.poisondragons.transcend.Fear;
 import com.glitchcat.poisondragons.transcend.Transcendence;
 import net.minecraft.network.chat.Component;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.TamableAnimal;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.phys.Vec3;
 import org.jetbrains.annotations.NotNull;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
@@ -137,10 +140,42 @@ public abstract class EntityDragonBaseMixin extends TamableAnimal implements Bon
         }
     }
 
+    @Inject(method = {"isSleeping", "m_5803_"}, at = @At("HEAD"), cancellable = true)
+    private void poisondragons$asleepAroundOwner(CallbackInfoReturnable<Boolean> cir) {
+        if (this.poisondragons$bond != null && ((EntityDragonBase) (Object) this).level().isClientSide && this.poisondragons$bond.lyingPose()) {
+            cir.setReturnValue(true);
+        }
+    }
+
+    /** O dono carregado pela gola não pilota: sem isto, iria para a sela. */
+    @Inject(method = {"getControllingPassenger", "m_6688_"}, at = @At("HEAD"), cancellable = true)
+    private void poisondragons$cargo(CallbackInfoReturnable<LivingEntity> cir) {
+        if (this.poisondragons$bond != null && this.poisondragons$bond.hauling()) {
+            cir.setReturnValue(null);
+        }
+    }
+
+    /** Nem é presa: nada de sacudir e morder. */
+    @Inject(method = "updatePreyInMouth", at = @At("HEAD"), cancellable = true)
+    private void poisondragons$gentle(Entity prey, CallbackInfo ci) {
+        if (this.poisondragons$bond != null && this.poisondragons$bond.hauling()) {
+            Vec3 at = this.poisondragons$bond.grip(prey);
+            prey.setPos(at.x, at.y, at.z);
+            ci.cancel();
+        }
+    }
+
+    @Inject(method = {"getDismountLocationForPassenger", "m_7688_"}, at = @At("HEAD"), cancellable = true)
+    private void poisondragons$letGo(LivingEntity passenger, CallbackInfoReturnable<Vec3> cir) {
+        if (this.poisondragons$bond != null && this.poisondragons$bond.hauling()) {
+            cir.setReturnValue(passenger.position());
+        }
+    }
+
     /** O Ice and Fire ruge ao acaso: no meio de um carinho, ou de guarda na cama do dono, não. */
     @Inject(method = "roar", at = @At("HEAD"), cancellable = true)
     private void poisondragons$quietWhileAffectionate(CallbackInfo ci) {
-        if (this.poisondragons$bond != null && this.poisondragons$bond.brain().busy()) {
+        if (this.poisondragons$bond != null && (this.poisondragons$bond.brain().busy() || this.poisondragons$bond.quirks().carrying())) {
             ci.cancel();
         }
     }

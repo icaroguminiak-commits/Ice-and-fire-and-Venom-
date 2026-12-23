@@ -42,6 +42,8 @@ public final class QuirkBrain {
     /** Até onde da cama do dono o ninho pode ficar. */
     public static final int NEST_RANGE = 125;
     private static final int NEST_MIN = 14;
+    /** O ninho para o qual ele leva o dono fica mais perto: é onde os dois vão dormir. */
+    private static final int CUDDLE_RANGE = 48;
     private static final double TERRITORY = 24.0;
     private static final int THINK = 40;
 
@@ -78,6 +80,15 @@ public final class QuirkBrain {
     private UUID buddy;
     @Nullable
     private Vec3 ownerSpot;
+    /** O dono na boca, a caminho do ninho. */
+    @Nullable
+    private Haul haul;
+    /** Quem feriu o dono, e até quando o protetor vai atrás. */
+    @Nullable
+    private LivingEntity foe;
+    private long foeUntil;
+    /** A última noite (dia do mundo) em que quis levá-lo. */
+    private long carriedNight = -1;
 
     QuirkBrain(EntityDragonBase dragon, DragonBond bond) {
         this.dragon = dragon;
@@ -91,6 +102,7 @@ public final class QuirkBrain {
         this.nextNest = t.getLong("NextNest");
         this.nextTrip = t.getLong("NextTrip");
         this.nextNap = t.getLong("NextNap");
+        this.carriedNight = t.contains("CarriedNight") ? t.getLong("CarriedNight") : -1;
         this.ownerSpot = t.contains("SpotX") ? new Vec3(t.getDouble("SpotX"), t.getDouble("SpotY"), t.getDouble("SpotZ")) : null;
     }
 
@@ -105,6 +117,7 @@ public final class QuirkBrain {
         t.putLong("NextNest", this.nextNest);
         t.putLong("NextTrip", this.nextTrip);
         t.putLong("NextNap", this.nextNap);
+        t.putLong("CarriedNight", this.carriedNight);
         if (this.ownerSpot != null) {
             t.putDouble("SpotX", this.ownerSpot.x);
             t.putDouble("SpotY", this.ownerSpot.y);
@@ -115,6 +128,10 @@ public final class QuirkBrain {
     /** Dono novo: o que era da vida antiga não vale mais. */
     void forget() {
         this.done();
+        if (this.carrying()) {
+            this.haul.owner.stopRiding();
+        }
+        this.carriedNight = -1;
         this.nest = null;
         this.nestBuilt = false;
         this.buddy = null;
@@ -127,7 +144,22 @@ public final class QuirkBrain {
     }
 
     public boolean moving() {
-        return this.task != Task.NONE;
+        return this.task != Task.NONE || this.haul != null;
+    }
+
+    @Nullable
+    Haul haul() {
+        return this.haul;
+    }
+
+    /** Com o dono na boca: ele é carga, e não quem pilota. */
+    public boolean carrying() {
+        return this.haul != null && !this.haul.fetching;
+    }
+
+    /** Voando para buscar o dono ou com ele na boca, por conta própria. */
+    public boolean steering() {
+        return this.haul != null && this.haul.airborne();
     }
 
     @Nullable
@@ -156,6 +188,17 @@ public final class QuirkBrain {
     // ------------------------------------------------------------------------------------------------ pensar
 
     void tick() {
+        if (this.dragon.getTarget() != null && !this.dragon.getTarget().isAlive()) {
+            this.dragon.setTarget(null); // o Ice and Fire pode guardar um alvo já morto, e com alvo ele não se deita nem brinca
+        }
+        if (this.haul != null) {
+            Haul now = this.haul;
+            if (now.tick()) {
+                this.haul = null;
+                this.bond.save();
+            }
+            return;
+        }
         if (this.napUntil != 0) {
             this.nap();
         }
@@ -172,6 +215,9 @@ public final class QuirkBrain {
         }
         ServerPlayer owner = this.dragon.getOwner() instanceof ServerPlayer p && p.level() == this.dragon.level() && p.isAlive() && !p.isSpectator() ? p : null;
         List<Quirk> quirks = this.bond.personality().quirks();
+        if (this.foe != null) {
+            this.pursue(owner);
+        }
         if (quirks.contains(Quirk.PROTECTIVE) && owner != null && this.protect(owner)) {
             return;
         }
@@ -201,6 +247,11 @@ public final class QuirkBrain {
             case HOMESICK -> {
                 if (this.free()) {
                     this.miss(owner, now);
+                }
+            }
+            case CUDDLER -> {
+                if (this.free() && owner != null && PDConfig.DRAGON_NESTS.get() && !this.has(Quirk.NESTER)) {
+                    this.nest(owner, now);
                 }
             }
             case NESTER -> {
@@ -299,6 +350,10 @@ public final class QuirkBrain {
             return;
         }
         BlockPos bed = owner.getRespawnDimension() == this.dragon.level().dimension() ? owner.getRespawnPosition() : null;
+        if (this.has(Quirk.CUDDLER) && this.dragon.getDragonStage() >= 3 && bed == null) {
+            // o ninho é para o dono também: sem cama, serve perto de onde ele está
+            bed = this.nest != null && this.nest.distSqr(owner.blockPosition()) < NEST_RANGE * NEST_RANGE ? this.nest : owner.blockPosition();
+        }
         if (bed == null || this.dragon.getDragonStage() < 2 || this.bond.friendship() < 25F) {
             return;
         }
@@ -329,7 +384,7 @@ public final class QuirkBrain {
     /** Uma tentativa por vez, só em chunk já carregado e perto o bastante para ele chegar andando. */
     @Nullable
     public BlockPos findNest(ServerLevel level, BlockPos bed) {
-        double a = this.dragon.getRandom().nextDouble() * Math.PI * 2.0, d = NEST_MIN + this.dragon.getRandom().nextDouble() * (NEST_RANGE - NEST_MIN - 4);
+        double a = this.dragon.getRandom().nextDouble() * Math.PI * 2.0, d = NEST_MIN + this.dragon.getRandom().nextDouble() * ((this.has(Quirk.NESTER) ? NEST_RANGE : CUDDLE_RANGE) - NEST_MIN - 4);
         BlockPos at = BlockPos.containing(bed.getX() + Math.cos(a) * d, 0, bed.getZ() + Math.sin(a) * d);
         return level.isLoaded(at) ? this.fitNest(level, at, bed) : null;
     }
@@ -579,8 +634,89 @@ public final class QuirkBrain {
         if (this.dragon.canAttack(by) && !by.isAlliedTo(owner)) {
             this.dragon.setInSittingPose(false);
             this.dragon.setTarget(by);
+            this.foe = by;
+            this.foeUntil = this.now() + 300;
         }
         this.dragon.roar();
+        return true;
+    }
+
+    /** Quem feriu o dono não é esquecido só porque a inteligência do Ice and Fire largou o alvo. */
+    private void pursue(@Nullable ServerPlayer owner) {
+        if (owner == null || !this.foe.isAlive() || this.foe.level() != this.dragon.level() || this.now() > this.foeUntil || this.dragon.isOrderedToSit()
+                || this.foe.distanceToSqr(this.dragon) > 48 * 48) {
+            this.foe = null;
+        } else if (this.dragon.getTarget() == null && this.dragon.canAttack(this.foe)) {
+            this.dragon.setTarget(this.foe);
+        }
+    }
+
+    // ------------------------------------------------------------------------------------------------ carregar o dono
+
+    /** O ninho pronto, ou o lar que o dono marcou com o cajado; null se não há ou se é de outra dimensão. */
+    @Nullable
+    BlockPos home() {
+        if (!this.dragon.hasHomePosition || this.dragon.homePos == null || this.dragon.homePos.getPosition() == null) {
+            return null;
+        }
+        String dimension = this.dragon.homePos.getDimension();
+        BlockPos home = this.dragon.homePos.getPosition();
+        if (dimension != null && !dimension.isEmpty() && !dimension.equals(this.dragon.level().dimension().location().toString())) {
+            return null;
+        }
+        return home.equals(this.nest) && !this.nestBuilt ? null : home;
+    }
+
+    private long night() {
+        return this.dragon.level().getDayTime() / 24000L;
+    }
+
+    /** Crescido, solto e com um ninho a que levá-lo; o dono, à toa e longe do ninho. Vale por uma tentativa: só responde sim uma vez por noite. */
+    boolean wantsToCarry(ServerPlayer owner, int still) {
+        if (!PDConfig.DRAGON_CARRIES_OWNER.get() || this.dragon.getDragonStage() < 3 || this.dragon.getCommand() != 0 || this.dragon.isOrderedToSit()
+                || this.carriedNight == this.night() || still < 100) {
+            return false;
+        }
+        if (!idle(owner) || !this.dragon.isAlive() || this.dragon.isModelDead() || this.dragon.isNoAi() || this.dragon.getTarget() != null || !this.dragon.getPassengers().isEmpty()
+                || this.dragon.isPassenger() || this.dragon.isInLove() || this.dragon.isFuelingForge() || this.dragon.isLeashed() || this.dragon.isInWater()) {
+            return false;
+        }
+        BlockPos home = this.home();
+        if (home == null || home.closerThan(owner.blockPosition(), 9) || !home.closerThan(owner.blockPosition(), NEST_RANGE + 25)) {
+            return false;
+        }
+        this.carriedNight = this.night();
+        this.bond.save();
+        return true;
+    }
+
+    /** Acordado, a pé, sem nada aberto e a céu aberto: debaixo de um teto a boca do dragão não chega. */
+    public static boolean idle(ServerPlayer owner) {
+        return !owner.isSleeping() && !owner.isPassenger() && !owner.isShiftKeyDown() && !owner.getAbilities().flying && !owner.isFallFlying() && !owner.isSpectator()
+                && owner.containerMenu == owner.inventoryMenu && !owner.isInWater() && owner.level().getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, owner.getBlockX(), owner.getBlockZ()) <= owner.getY() + 1.0;
+    }
+
+    /** Vai voando até o dono; lá, pousa e o pega. */
+    void fetch(ServerPlayer owner) {
+        this.done();
+        this.wake();
+        this.haul = new Haul(this.dragon, this.bond, owner, this.home(), true);
+        this.haul.start();
+    }
+
+    /** Pega o dono pela gola e sai para o ninho. Também é o caminho dos testes. */
+    public boolean carry(ServerPlayer owner) {
+        BlockPos home = this.home();
+        if (home == null || this.haul != null || !this.dragon.getPassengers().isEmpty() || owner.isPassenger()) {
+            return false;
+        }
+        this.done();
+        this.wake();
+        this.haul = new Haul(this.dragon, this.bond, owner, home, false);
+        if (!this.haul.start()) {
+            this.haul = null;
+            return false;
+        }
         return true;
     }
 

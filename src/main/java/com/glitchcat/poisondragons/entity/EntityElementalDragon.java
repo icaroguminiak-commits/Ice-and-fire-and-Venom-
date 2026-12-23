@@ -16,6 +16,7 @@ import com.glitchcat.poisondragons.api.IElementForgeInput;
 import com.glitchcat.poisondragons.forge.ElementForgeBlock;
 import com.glitchcat.poisondragons.genetics.GeneticsHooks;
 import com.glitchcat.poisondragons.transcend.AscendedBreath;
+import com.glitchcat.poisondragons.transcend.AscendedLook;
 import com.glitchcat.poisondragons.transcend.AscendedParticles;
 import com.glitchcat.poisondragons.transcend.Ascension;
 import com.glitchcat.poisondragons.transcend.Transcendence;
@@ -349,7 +350,7 @@ public abstract class EntityElementalDragon extends EntityDragonBase {
         if (form != null) {
             Vec3 end = blocked ? hit.getLocation() : front;
             if (this.level().isClientSide) {
-                AscendedParticles.jet(form, this, head, end, reached);
+                AscendedParticles.jet(AscendedLook.of(this), this, head, end, reached);
             } else if (!blocked || !this.feedForge(hit.getBlockPos())) {
                 AscendedBreath.tick(form, this, head, end, blocked, reached);
             }

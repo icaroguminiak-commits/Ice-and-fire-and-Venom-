@@ -1,6 +1,7 @@
 package com.glitchcat.poisondragons.client.render;
 
 import com.glitchcat.poisondragons.PoisonDragons;
+import com.glitchcat.poisondragons.transcend.AscendedLook;
 import com.glitchcat.poisondragons.transcend.Ascension;
 import com.glitchcat.poisondragons.transcend.EntityAscendedShot;
 import com.mojang.blaze3d.vertex.PoseStack;
@@ -17,8 +18,6 @@ import net.minecraft.util.Mth;
 import org.jetbrains.annotations.NotNull;
 import org.joml.Vector3f;
 
-import java.util.EnumMap;
-import java.util.Map;
 
 /**
  * O ataque carregado das formas transcendidas: um cubo cheio com a textura da forma e cascas translúcidas girando em volta,
@@ -26,16 +25,28 @@ import java.util.Map;
  * que incha e murcha com aros se fechando; o redemoinho, aros que afunilam; o tornado, uma coluna de aros que abre para cima; e o Cero, um feixe quadrado.
  */
 public class RenderAscendedShot extends EntityRenderer<EntityAscendedShot> {
-    private static final Map<Ascension, ResourceLocation> TEXTURES = new EnumMap<>(Ascension.class);
-    private static final Map<Ascension, RenderType> SOLID = new EnumMap<>(Ascension.class), SHELL = new EnumMap<>(Ascension.class);
+    /** Por {@link AscendedLook#index()}, feitas na primeira vez que cada coloração aparece. */
+    private static final ResourceLocation[] TEXTURES = new ResourceLocation[AscendedLook.count()];
+    private static final RenderType[] SOLID = new RenderType[TEXTURES.length], SHELL = new RenderType[TEXTURES.length];
 
-    static {
-        for (Ascension form : Ascension.values()) {
-            ResourceLocation texture = PoisonDragons.id("textures/entity/ascended_shot/" + form.id + ".png");
-            TEXTURES.put(form, texture);
-            SOLID.put(form, RenderType.entityCutoutNoCull(texture));
-            SHELL.put(form, RenderType.entityTranslucentEmissive(texture));
+    private static ResourceLocation texture(AscendedLook look) {
+        int i = look.index();
+        if (TEXTURES[i] == null) {
+            TEXTURES[i] = RecoloredTexture.of(look, "textures/entity/ascended_shot/");
+            SOLID[i] = RenderType.entityCutoutNoCull(TEXTURES[i]);
+            SHELL[i] = RenderType.entityTranslucentEmissive(TEXTURES[i]);
         }
+        return TEXTURES[i];
+    }
+
+    private static RenderType solid(EntityAscendedShot shot) {
+        texture(shot.look());
+        return SOLID[shot.look().index()];
+    }
+
+    private static RenderType shell(EntityAscendedShot shot) {
+        texture(shot.look());
+        return SHELL[shot.look().index()];
     }
 
     public RenderAscendedShot(EntityRendererProvider.Context context) {
@@ -65,9 +76,10 @@ public class RenderAscendedShot extends EntityRenderer<EntityAscendedShot> {
             } else if (form == Ascension.ABYSSAL && in > 0F) {
                 size *= 1.4F;
             }
-            cube(pose, buffers.getBuffer(SOLID.get(form)), size, age * 9F, age * 6F, 1F, 1F, 1F, 1F, LightTexture.FULL_BRIGHT);
-            VertexConsumer shell = buffers.getBuffer(SHELL.get(form));
-            float r = form == Ascension.VOID ? 0.08F : (form.color >> 16 & 255) / 255F, g = (form.color >> 8 & 255) / 255F, b = (form.color & 255) / 255F;
+            cube(pose, buffers.getBuffer(solid(shot)), size, age * 9F, age * 6F, 1F, 1F, 1F, 1F, LightTexture.FULL_BRIGHT);
+            VertexConsumer shell = buffers.getBuffer(shell(shot));
+            int color = shot.look().color;
+            float r = form == Ascension.VOID ? 0.08F : (color >> 16 & 255) / 255F, g = (color >> 8 & 255) / 255F, b = (color & 255) / 255F;
             cube(pose, shell, size * 1.3F, -age * 7F, age * 10F, r, g, b, 0.45F, LightTexture.FULL_BRIGHT);
             cube(pose, shell, size * 1.6F, age * 5F, -age * 8F, r, g, b, 0.25F, LightTexture.FULL_BRIGHT);
             float reach = (float) EntityAscendedShot.radius(form);
@@ -83,7 +95,7 @@ public class RenderAscendedShot extends EntityRenderer<EntityAscendedShot> {
 
     /** A poça de vazio: um disco negro de borda viva e os tentáculos que saem dela, subindo no começo e afundando no fim. */
     private static void pool(EntityAscendedShot shot, PoseStack pose, MultiBufferSource buffers, float age, float in, int light) {
-        VertexConsumer vc = buffers.getBuffer(SOLID.get(Ascension.VOID));
+        VertexConsumer vc = buffers.getBuffer(solid(shot));
         float show = Math.min(1F, in * 8F) * Math.min(1F, (1F - in) * 9F);
         float reach = (float) EntityAscendedShot.radius(Ascension.VOID);
         pose.translate(0F, -shot.getBbHeight() / 2F + 0.03F, 0F);
@@ -115,7 +127,7 @@ public class RenderAscendedShot extends EntityRenderer<EntityAscendedShot> {
 
     /** Nuvem de blocos achatados, como as do céu do jogo, em volta de um miolo claro. */
     private static void cloud(EntityAscendedShot shot, PoseStack pose, MultiBufferSource buffers, float age, float grow) {
-        VertexConsumer vc = buffers.getBuffer(SOLID.get(Ascension.STORM));
+        VertexConsumer vc = buffers.getBuffer(solid(shot));
         // clarão de vez em quando, por dentro
         boolean flash = (shot.tickCount / 2 * 7919 & 15) < 2;
         int light = flash ? LightTexture.FULL_BRIGHT : LightTexture.pack(6, 12);
@@ -146,14 +158,15 @@ public class RenderAscendedShot extends EntityRenderer<EntityAscendedShot> {
         }
         pose.mulPose(Axis.YP.rotation((float) Mth.atan2(reach.x, reach.z)));
         pose.mulPose(Axis.XP.rotation((float) -Mth.atan2(reach.y, Mth.sqrt(reach.x * reach.x + reach.z * reach.z))));
-        VertexConsumer solid = buffers.getBuffer(SOLID.get(Ascension.HOLLOW));
-        VertexConsumer shell = buffers.getBuffer(SHELL.get(Ascension.HOLLOW));
+        VertexConsumer solid = buffers.getBuffer(solid(shot));
+        VertexConsumer shell = buffers.getBuffer(shell(shot));
         float scroll = -age * 0.4F;
+        int red = shot.look().map(0xFF1F38), black = shot.look().map(0x29050F);
         prism(pose, solid, width * 0.42F, length, age * 0.5F, scroll, 1F, 0.96F, 0.96F, 1F);
-        prism(pose, shell, width * 0.75F, length, -age * 0.35F, scroll * 1.4F, 1F, 0.12F, 0.22F, 0.7F);
-        prism(pose, shell, width * 1.05F, length, age * 0.25F, scroll * 0.7F, 0.16F, 0.02F, 0.06F, 0.45F);
+        prism(pose, shell, width * 0.75F, length, -age * 0.35F, scroll * 1.4F, (red >> 16 & 255) / 255F, (red >> 8 & 255) / 255F, (red & 255) / 255F, 0.7F);
+        prism(pose, shell, width * 1.05F, length, age * 0.25F, scroll * 0.7F, (black >> 16 & 255) / 255F, (black >> 8 & 255) / 255F, (black & 255) / 255F, 0.45F);
         // bola na boca
-        cube(pose, shell, width * 1.25F, age * 20F, age * 14F, 1F, 0.2F, 0.3F, 0.7F, LightTexture.FULL_BRIGHT);
+        cube(pose, shell, width * 1.25F, age * 20F, age * 14F, (red >> 16 & 255) / 255F, (red >> 8 & 255) / 255F, (red & 255) / 255F, 0.7F, LightTexture.FULL_BRIGHT);
     }
 
     /** Prisma quadrado ao longo de +Z. */
@@ -205,7 +218,7 @@ public class RenderAscendedShot extends EntityRenderer<EntityAscendedShot> {
 
     /** O tornado: aros translúcidos que abrem para cima, cada um num compasso, com a coluna entortando devagar. */
     private static void tornado(EntityAscendedShot shot, PoseStack pose, MultiBufferSource buffers, float age, float in) {
-        VertexConsumer vc = buffers.getBuffer(SHELL.get(Ascension.TORNADO));
+        VertexConsumer vc = buffers.getBuffer(shell(shot));
         float show = Math.min(1F, in * 9F) * Math.min(1F, (1F - in) * 9F);
         int rows = 13;
         float reach = (float) EntityAscendedShot.radius(Ascension.TORNADO) * 0.62F;
@@ -266,6 +279,6 @@ public class RenderAscendedShot extends EntityRenderer<EntityAscendedShot> {
 
     @Override
     public @NotNull ResourceLocation getTextureLocation(@NotNull EntityAscendedShot shot) {
-        return TEXTURES.get(shot.form());
+        return texture(shot.look());
     }
 }

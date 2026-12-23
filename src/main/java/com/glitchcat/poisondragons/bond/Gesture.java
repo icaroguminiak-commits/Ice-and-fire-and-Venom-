@@ -27,7 +27,13 @@ public enum Gesture {
     /** Recebendo carinho: olhos fechados, cabeça encostada na mão. */
     PURR("purr", 44, false, false),
     /** Abre uma asa sobre o dono na chuva. */
-    SHELTER("shelter", -1, false, true);
+    SHELTER("shelter", -1, false, true),
+    /** Dormindo enrolado em volta do dono, como em volta de um ovo. */
+    SNUGGLE("snuggle", -1, false, false),
+    /** Abaixa a cabeça e pega o dono pela gola. */
+    SCRUFF("scruff", 40, false, false),
+    /** Levando o dono pendurado na boca ({@link Haul}). */
+    HAUL("haul", -1, false, false);
 
     public final String id;
     /** Duração em ticks; -1 para os que duram até o servidor mandar parar. */

@@ -185,7 +185,7 @@ public final class PDCommands {
                 .then(Commands.literal("affection").then(Commands.argument("dragon", EntityArgument.entity())
                         .then(Commands.argument("gesture", StringArgumentType.word())
                                 .suggests((c, b) -> SharedSuggestionProvider.suggest(Arrays.stream(Gesture.values())
-                                        .filter(g -> g != Gesture.NONE && g != Gesture.CARRY).map(g -> g.id), b))
+                                        .filter(g -> g != Gesture.NONE && g != Gesture.CARRY && g != Gesture.HAUL).map(g -> g.id), b))
                                 .executes(PDCommands::affection)))));
     }
 
@@ -237,7 +237,7 @@ public final class PDCommands {
     private static int affection(CommandContext<CommandSourceStack> c) throws CommandSyntaxException {
         EntityDragonBase dragon = tamed(EntityArgument.getEntity(c, "dragon"));
         Gesture gesture = Gesture.byId(StringArgumentType.getString(c, "gesture"));
-        if (gesture == Gesture.NONE || gesture == Gesture.CARRY) {
+        if (gesture == Gesture.NONE || gesture == Gesture.CARRY || gesture == Gesture.HAUL) {
             throw BAD_VALUE.create();
         }
         LivingEntity to = c.getSource().getEntity() instanceof LivingEntity e && e != dragon ? e : dragon.getOwner();
