@@ -1,0 +1,18 @@
+{
+  "type": "poisondragons:collar_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "poisondragons:collar"
+    },
+    {
+      "tag": "forge:ingots/gold"
+    },
+    {
+      "tag": "forge:nuggets/iron"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:collar_bell"
+  }
+}

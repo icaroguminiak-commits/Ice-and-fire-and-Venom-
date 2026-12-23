@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "###",
+    "# #",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:gems/emerald"
+    }
+  },
+  "result": {
+    "item": "poisondragons:emerald_leggings",
+    "count": 1
+  },
+  "show_notification": true
+}

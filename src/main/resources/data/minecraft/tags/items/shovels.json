@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:dragonsteel_poison_shovel",
+    "poisondragons:emerald_shovel",
+    "poisondragons:dragonsteel_sculk_shovel",
+    "poisondragons:dragonsteel_bacteria_shovel",
+    "poisondragons:dragonsteel_end_shovel",
+    "poisondragons:dragonsteel_ghost_shovel",
+    "poisondragons:dragonsteel_water_shovel",
+    "poisondragons:dragonsteel_wind_shovel",
+    "poisondragons:transcendence_alloy_magma_shovel",
+    "poisondragons:transcendence_alloy_permafrost_shovel",
+    "poisondragons:transcendence_alloy_storm_shovel",
+    "poisondragons:transcendence_alloy_decay_shovel",
+    "poisondragons:transcendence_alloy_ether_shovel",
+    "poisondragons:transcendence_alloy_abyssal_shovel",
+    "poisondragons:transcendence_alloy_phyrexian_shovel",
+    "poisondragons:transcendence_alloy_hollow_shovel",
+    "poisondragons:transcendence_alloy_tornado_shovel",
+    "poisondragons:transcendence_alloy_void_shovel"
+  ]
+}

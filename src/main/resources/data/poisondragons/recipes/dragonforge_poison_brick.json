@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SBS",
+    "BSB",
+    "SBS"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:stone_bricks"
+    },
+    "S": {
+      "tag": "forge:storage_blocks/scales/dragon/poison"
+    }
+  },
+  "result": {
+    "item": "poisondragons:dragonforge_poison_brick",
+    "count": 4
+  },
+  "show_notification": true
+}

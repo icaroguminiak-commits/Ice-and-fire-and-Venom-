@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:mycelium",
+    "minecraft:nether_wart_block",
+    "minecraft:mud",
+    "minecraft:rooted_dirt",
+    "minecraft:red_mushroom_block"
+  ]
+}

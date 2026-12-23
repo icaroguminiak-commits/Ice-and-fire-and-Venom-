@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "iceandfire:dragonbone_sword"
+    },
+    {
+      "item": "poisondragons:wind_dragon_blood"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:dragonbone_sword_wind",
+    "count": 1
+  }
+}

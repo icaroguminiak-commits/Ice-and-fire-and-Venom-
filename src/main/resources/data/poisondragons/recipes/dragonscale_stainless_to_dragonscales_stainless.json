@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "poisondragons:dragonscale_stainless"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:dragonscales_stainless",
+    "count": 9
+  }
+}

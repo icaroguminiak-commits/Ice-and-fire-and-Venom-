@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:dragon_skull_poison",
+    "poisondragons:dragon_skull_sculk",
+    "poisondragons:dragon_skull_bacteria",
+    "poisondragons:dragon_skull_end",
+    "poisondragons:dragon_skull_ghost",
+    "poisondragons:dragon_skull_water",
+    "poisondragons:dragon_skull_wind"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:dragonscale_sculk",
+    "poisondragons:dragonscale_warden",
+    "poisondragons:dragonscale_echo",
+    "poisondragons:dragonscale_deepslate"
+  ]
+}

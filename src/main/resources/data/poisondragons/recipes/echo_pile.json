@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "poisondragons:echo_splinter"
+    },
+    {
+      "item": "poisondragons:echo_splinter"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:echo_pile",
+    "count": 1
+  }
+}

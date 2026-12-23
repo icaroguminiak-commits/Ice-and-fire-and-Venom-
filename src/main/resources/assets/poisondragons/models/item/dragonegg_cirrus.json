@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "poisondragons:item/dragonegg_cirrus"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "poisondragons:bred": 1
+      },
+      "model": "poisondragons:item/dragonegg_bred"
+    }
+  ]
+}

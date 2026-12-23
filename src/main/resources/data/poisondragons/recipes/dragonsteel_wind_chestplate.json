@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "# #",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "poisondragons:dragonsteel_wind_ingot"
+    }
+  },
+  "result": {
+    "item": "poisondragons:dragonsteel_wind_chestplate",
+    "count": 1
+  },
+  "show_notification": true
+}

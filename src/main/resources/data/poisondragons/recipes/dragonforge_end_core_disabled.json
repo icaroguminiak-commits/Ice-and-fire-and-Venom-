@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    "BHB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "poisondragons:dragonforge_end_brick"
+    },
+    "H": {
+      "item": "poisondragons:end_dragon_heart"
+    }
+  },
+  "result": {
+    "item": "poisondragons:dragonforge_end_core_disabled",
+    "count": 1
+  },
+  "show_notification": true
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "poisondragons:summoning_crystal_ghost"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:summoning_crystal_ghost",
+    "count": 1
+  }
+}

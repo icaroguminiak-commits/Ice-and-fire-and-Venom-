@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:iron_block",
+    "minecraft:calcite",
+    "minecraft:white_wool",
+    "minecraft:quartz_block"
+  ]
+}

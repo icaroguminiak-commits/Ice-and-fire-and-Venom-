@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "poisondragons:item/collar_band",
+    "layer1": "poisondragons:item/collar_totem"
+  }
+}

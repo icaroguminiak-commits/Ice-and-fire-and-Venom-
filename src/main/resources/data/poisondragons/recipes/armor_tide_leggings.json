@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "###",
+    "# #",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "item": "poisondragons:dragonscales_tide"
+    }
+  },
+  "result": {
+    "item": "poisondragons:armor_tide_leggings",
+    "count": 1
+  },
+  "show_notification": true
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:dragon_venom",
+    "poisondragons:dragon_sonic",
+    "poisondragons:dragon_bacteria",
+    "poisondragons:dragon_end",
+    "poisondragons:dragon_ghost",
+    "poisondragons:dragon_water",
+    "poisondragons:dragon_wind"
+  ]
+}

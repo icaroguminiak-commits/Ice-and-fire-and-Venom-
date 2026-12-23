@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "poisondragons:chimera_stew"
+    },
+    {
+      "item": "iceandfire:hydra_heart"
+    },
+    {
+      "item": "iceandfire:cyclops_eye"
+    },
+    {
+      "item": "iceandfire:deathworm_egg_giant"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:hydra_feast",
+    "count": 1
+  }
+}

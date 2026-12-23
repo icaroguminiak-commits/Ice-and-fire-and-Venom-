@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "poisondragons:summoning_crystal_bacteria"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:summoning_crystal_bacteria",
+    "count": 1
+  }
+}

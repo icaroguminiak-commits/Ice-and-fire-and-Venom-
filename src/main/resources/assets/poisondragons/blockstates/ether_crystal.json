@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "poisondragons:block/ether_crystal"
+      },
+      {
+        "model": "poisondragons:block/ether_crystal",
+        "y": 90
+      },
+      {
+        "model": "poisondragons:block/ether_crystal",
+        "y": 180
+      },
+      {
+        "model": "poisondragons:block/ether_crystal",
+        "y": 270
+      }
+    ]
+  }
+}

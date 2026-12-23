@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "poisondragons:block/dragonforge_poison_brick",
+    "top": "poisondragons:block/dragonforge_poison_brick",
+    "side": "poisondragons:block/dragonforge_poison_brick_grill"
+  }
+}

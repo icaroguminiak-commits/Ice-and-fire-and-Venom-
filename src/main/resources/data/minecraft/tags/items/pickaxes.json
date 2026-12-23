@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:dragonsteel_poison_pickaxe",
+    "poisondragons:emerald_pickaxe",
+    "poisondragons:dragonsteel_sculk_pickaxe",
+    "poisondragons:dragonsteel_bacteria_pickaxe",
+    "poisondragons:dragonsteel_end_pickaxe",
+    "poisondragons:dragonsteel_ghost_pickaxe",
+    "poisondragons:dragonsteel_water_pickaxe",
+    "poisondragons:dragonsteel_wind_pickaxe",
+    "poisondragons:transcendence_alloy_magma_pickaxe",
+    "poisondragons:transcendence_alloy_permafrost_pickaxe",
+    "poisondragons:transcendence_alloy_storm_pickaxe",
+    "poisondragons:transcendence_alloy_decay_pickaxe",
+    "poisondragons:transcendence_alloy_ether_pickaxe",
+    "poisondragons:transcendence_alloy_abyssal_pickaxe",
+    "poisondragons:transcendence_alloy_phyrexian_pickaxe",
+    "poisondragons:transcendence_alloy_hollow_pickaxe",
+    "poisondragons:transcendence_alloy_tornado_pickaxe",
+    "poisondragons:transcendence_alloy_void_pickaxe"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "poisondragons:dragonscale_necrotic"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:dragonscales_necrotic",
+    "count": 9
+  }
+}

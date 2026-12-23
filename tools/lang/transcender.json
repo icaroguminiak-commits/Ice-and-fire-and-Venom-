@@ -1,0 +1,55 @@
+{
+  "poisondragons.ascension.magma": ["Magma Dragon", "Dragão de Magma"],
+  "poisondragons.ascension.magma.desc": ["Its breath melts armor and turns the ground into magma.", "O sopro derrete a armadura e transforma o chão em magma."],
+  "poisondragons.ascension.permafrost": ["Permafrost Dragon", "Dragão Permafrost"],
+  "poisondragons.ascension.permafrost.desc": ["Its breath freezes to the bone and raises ice spikes.", "O sopro congela até os ossos e levanta espinhos de gelo."],
+  "poisondragons.ascension.storm": ["Storm Dragon", "Dragão da Tempestade"],
+  "poisondragons.ascension.storm.desc": ["Its breath is wind and chained lightning, and calls a storm cloud.", "O sopro é vento e raio em cadeia, e chama uma nuvem de tempestade."],
+  "poisondragons.ascension.decay": ["Decay Dragon", "Dragão da Decadência"],
+  "poisondragons.ascension.decay.desc": ["Its breath rots flesh and eats away maximum health.", "O sopro apodrece a carne e come a vida máxima."],
+  "poisondragons.ascension.ether": ["Ether Dragon", "Dragão de Ether"],
+  "poisondragons.ascension.ether.desc": ["Its breath corrupts in five levels and implodes into crystals.", "O sopro corrompe em cinco níveis e implode em cristais."],
+  "poisondragons.ascension.abyssal": ["Abyssal Dragon", "Dragão Abissal"],
+  "poisondragons.ascension.abyssal.desc": ["Its breath crushes with the pressure of the deep and pulls prey in.", "O sopro esmaga com a pressão das profundezas e puxa a presa."],
+  "poisondragons.ascension.phyrexian": ["Phyrexian Dragon", "Dragão Phyrexian"],
+  "poisondragons.ascension.phyrexian.desc": ["Its breath is glistening oil: ten marks and the victim is compleated.", "O sopro é óleo reluzente: com dez marcas, a vítima é completada."],
+  "poisondragons.ascension.hollow": ["Hollow Dragon", "Dragão Hollow"],
+  "poisondragons.ascension.hollow.desc": ["It devours souls to heal, and its charge is a Cero.", "Devora almas para se curar, e o ataque carregado é um Cero."],
+
+  "poisondragons.ascension.tornado": ["Tornado Dragon", "Dragão dos Tornados"],
+  "poisondragons.ascension.tornado.desc": ["Its breath is a vortex that carries prey away, and its charge is a tornado that hunts.", "O sopro é um vórtice que carrega a presa, e o ataque carregado é um tornado que persegue."],
+
+  "poisondragons.ascension.void": ["Void Dragon", "Dragão do Vazio"],
+  "poisondragons.ascension.void.desc": ["Its breath empties mind and will, those who die hollowed leave a shade that fights for it, and its charge opens a pool of tendrils.", "O sopro esvazia a mente e a vontade, quem morre esvaziado deixa uma sombra que luta por ele, e o ataque carregado abre uma poça de tentáculos."],
+
+  "poisondragons.transcend.button": ["Transcend", "Transcender"],
+  "poisondragons.transcend.tooltip": ["A chance of 1 in %2$s to become a %1$s. You can try as many times as you want.", "Uma chance em %2$s de virar um %1$s. Você pode tentar quantas vezes quiser."],
+  "poisondragons.transcend.failed": ["Not this time. Attempts so far: %s", "Não foi dessa vez. Tentativas até agora: %s"],
+  "poisondragons.transcend.resting": ["Your dragon is catching its breath.", "Seu dragão está recuperando o fôlego."],
+  "poisondragons.transcend.not_allowed": ["Your dragon can't transcend right now.", "Seu dragão não pode transcender agora."],
+  "poisondragons.transcend.success": ["%1$s has transcended into a %2$s!", "%1$s transcendeu e agora é um %2$s!"],
+  "poisondragons.transcend.your_dragon": ["Your dragon", "Seu dragão"],
+
+  "poisondragons.dna.summary.form": ["Transcendence", "Transcendência"],
+  "poisondragons.dna.form.stage_six": ["Stage 7 at day %1$s (now at day %2$s)", "Estágio 7 no dia %1$s (hoje: dia %2$s)"],
+  "poisondragons.dna.form.stage_seven": ["Stage 7: every stat %s%% higher", "Estágio 7: todos os atributos %s%% maiores"],
+  "poisondragons.dna.form.young": ["Can try at day %1$s (now at day %2$s)", "Pode tentar no dia %1$s (hoje: dia %2$s)"],
+  "poisondragons.dna.form.ready": ["Ready: open the dragon's screen to try.", "Pronto: abra a tela do dragão para tentar."],
+
+  "effect.poisondragons.molten": ["Molten", "Derretido"],
+  "effect.poisondragons.decay": ["Rot", "Apodrecimento"],
+  "effect.poisondragons.ether_corruption": ["Ether Corruption", "Corrupção Etérea"],
+  "effect.poisondragons.abyssal_pressure": ["Abyssal Pressure", "Pressão Abissal"],
+  "effect.poisondragons.phyresis": ["Phyresis", "Phyresis"],
+  "effect.poisondragons.hollowed": ["Hollowed", "Esvaziado"],
+  "entity.poisondragons.void_shade": ["Shade", "Sombra"],
+
+  "block.poisondragons.ether_crystal": ["Ether Crystal", "Cristal de Ether"],
+  "block.poisondragons.oil_slick": ["Glistening Oil", "Óleo Reluzente"],
+  "entity.poisondragons.ascended_shot": ["Transcended Breath", "Sopro Transcendido"],
+
+  "commands.poisondragons.transcend.done": ["%1$s is now a %2$s", "%1$s agora é um %2$s"],
+  "commands.poisondragons.transcend.reverted": ["%s is back to its common form", "%s voltou à forma comum"],
+  "commands.poisondragons.transcend.none": ["This dragon has no transcended form, or already has one", "Este dragão não tem forma transcendida, ou já transcendeu"],
+  "commands.poisondragons.age": ["%1$s is now %2$s days old", "%1$s agora tem %2$s dias"]
+}

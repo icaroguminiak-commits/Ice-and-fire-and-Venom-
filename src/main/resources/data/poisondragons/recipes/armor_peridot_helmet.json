@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "###",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "item": "poisondragons:dragonscales_peridot"
+    }
+  },
+  "result": {
+    "item": "poisondragons:armor_peridot_helmet",
+    "count": 1
+  },
+  "show_notification": true
+}

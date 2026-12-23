@@ -1,0 +1,82 @@
+{
+  "block.poisondragons.coal_pile": [
+    "Coal Pile",
+    "Pilha de Carvão"
+  ],
+  "block.poisondragons.ectoplasm_pile": [
+    "Ectoplasm Pile",
+    "Pilha de Ectoplasma"
+  ],
+  "block.poisondragons.gene_bench": [
+    "Gene Splicing Bench",
+    "Bancada Genética"
+  ],
+  "container.poisondragons.gene_bench": [
+    "Gene Splicing Bench",
+    "Bancada Genética"
+  ],
+  "poisondragons.bench.inject": [
+    "Make incision",
+    "Fazer incisão"
+  ],
+  "poisondragons.bench.inject_risk": [
+    "Risk it (%s%% to die)",
+    "Arriscar (%s%% de morrer)"
+  ],
+  "poisondragons.bench.endurance": [
+    "Endurance",
+    "Resistência"
+  ],
+  "poisondragons.bench.safe": [
+    "Safe incisions: %1$s of %2$s",
+    "Incisões seguras: %1$s/%2$s"
+  ],
+  "poisondragons.bench.risk": [
+    "Risk on the next: %s%%",
+    "Risco na próxima: %s%%"
+  ],
+  "poisondragons.bench.no_egg": [
+    "Place a dragon egg in the cradle.",
+    "Ponha um ovo de dragão no berço."
+  ],
+  "poisondragons.bench.no_syringe": [
+    "Add a filled gene syringe.",
+    "Ponha uma seringa com um gene."
+  ],
+  "poisondragons.bench.done": [
+    "Gene accepted.",
+    "Gene aceito."
+  ],
+  "poisondragons.bench.died": [
+    "The egg did not survive the incision.",
+    "O ovo não resistiu à incisão."
+  ],
+  "poisondragons.bench.help_0": [
+    "This egg takes %s incisions without any risk.",
+    "Este ovo aguenta %s incisões sem risco nenhum."
+  ],
+  "poisondragons.bench.help_1": [
+    "Past that, each incision can kill it: 35%% on the first, 25%% more on each one after.",
+    "Depois disso, cada incisão pode matá-lo: 35%% na primeira e 25%% a mais em cada uma das seguintes."
+  ],
+  "poisondragons.bench.help_2": [
+    "Eggs of very different parents are tougher (2 to 6 incisions).",
+    "Ovos de pais bem diferentes são mais resistentes (de 2 a 6 incisões)."
+  ],
+  "poisondragons.bench.tooltip": [
+    "DNA incisions: %1$s of %2$s safe",
+    "Incisões de DNA: %1$s de %2$s seguras"
+  ],
+  "item.poisondragons.gene_sample.egg": [
+    "An egg is too delicate for that: use a Gene Splicing Bench.",
+    "Um ovo é delicado demais para isso: use uma Bancada Genética."
+  ],
+  "block.poisondragons.iron_pile": [
+    "Iron Nugget Pile",
+    "Pilha de Pepitas de Ferro"
+  ],
+  "block.poisondragons.prismarine_pile": [
+    "Prismarine Pile",
+    "Pilha de Prismarinho"
+  ]
+}

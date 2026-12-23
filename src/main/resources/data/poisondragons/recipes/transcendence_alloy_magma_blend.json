@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:netherite_ingot"
+    },
+    {
+      "item": "iceandfire:dragonsteel_fire_ingot"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:transcendence_alloy_magma_blend",
+    "count": 1
+  }
+}

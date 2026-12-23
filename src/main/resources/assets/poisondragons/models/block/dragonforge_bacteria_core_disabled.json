@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "poisondragons:block/dragonforge_bacteria_core_disabled"
+  }
+}

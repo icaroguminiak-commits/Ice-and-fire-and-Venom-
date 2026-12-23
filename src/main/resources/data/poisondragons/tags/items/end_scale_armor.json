@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:armor_void_helmet",
+    "poisondragons:armor_void_chestplate",
+    "poisondragons:armor_void_leggings",
+    "poisondragons:armor_void_boots",
+    "poisondragons:armor_endstone_helmet",
+    "poisondragons:armor_endstone_chestplate",
+    "poisondragons:armor_endstone_leggings",
+    "poisondragons:armor_endstone_boots",
+    "poisondragons:armor_purpur_helmet",
+    "poisondragons:armor_purpur_chestplate",
+    "poisondragons:armor_purpur_leggings",
+    "poisondragons:armor_purpur_boots",
+    "poisondragons:armor_pearl_helmet",
+    "poisondragons:armor_pearl_chestplate",
+    "poisondragons:armor_pearl_leggings",
+    "poisondragons:armor_pearl_boots"
+  ]
+}

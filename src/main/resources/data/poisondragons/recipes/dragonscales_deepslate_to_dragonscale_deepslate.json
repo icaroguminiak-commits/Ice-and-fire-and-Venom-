@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "poisondragons:dragonscales_deepslate"
+    }
+  },
+  "result": {
+    "item": "poisondragons:dragonscale_deepslate",
+    "count": 1
+  },
+  "show_notification": true
+}

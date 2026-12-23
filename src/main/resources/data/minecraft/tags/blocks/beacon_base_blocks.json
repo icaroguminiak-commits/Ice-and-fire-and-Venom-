@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:dragonsteel_poison_block",
+    "poisondragons:dragonsteel_sculk_block",
+    "poisondragons:dragonsteel_bacteria_block",
+    "poisondragons:dragonsteel_end_block",
+    "poisondragons:dragonsteel_ghost_block",
+    "poisondragons:dragonsteel_water_block",
+    "poisondragons:dragonsteel_wind_block"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:armor_zephyr_helmet",
+    "poisondragons:armor_zephyr_chestplate",
+    "poisondragons:armor_zephyr_leggings",
+    "poisondragons:armor_zephyr_boots",
+    "poisondragons:armor_stainless_helmet",
+    "poisondragons:armor_stainless_chestplate",
+    "poisondragons:armor_stainless_leggings",
+    "poisondragons:armor_stainless_boots",
+    "poisondragons:armor_cirrus_helmet",
+    "poisondragons:armor_cirrus_chestplate",
+    "poisondragons:armor_cirrus_leggings",
+    "poisondragons:armor_cirrus_boots",
+    "poisondragons:armor_gale_helmet",
+    "poisondragons:armor_gale_chestplate",
+    "poisondragons:armor_gale_leggings",
+    "poisondragons:armor_gale_boots"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "poisondragons:dragonscales_shoal"
+    }
+  },
+  "result": {
+    "item": "poisondragons:dragonscale_shoal",
+    "count": 1
+  },
+  "show_notification": true
+}

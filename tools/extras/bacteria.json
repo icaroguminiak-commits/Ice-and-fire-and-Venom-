@@ -1,0 +1,173 @@
+{
+  "tipo": "dragao",
+  "id": "bacteria",
+  "nome": [
+    "Bacteria",
+    "Bactéria"
+  ],
+  "base": "fire",
+  "cor_texto": "LIGHT_PURPLE",
+  "efeito": "WEAKNESS",
+  "efeito_nome": [
+    "Infection",
+    "Infecção"
+  ],
+  "particula": "CRIMSON_SPORE",
+  "dano_sopro": 2.2,
+  "variantes": [
+    {
+      "id": "crimson",
+      "nome": [
+        "Fuchsia",
+        "Fúcsia"
+      ],
+      "texto": "LIGHT_PURPLE",
+      "dorso": "#E0408A",
+      "ventre": "#FFD3E4",
+      "desenho": "#A81E62",
+      "olhos": "#FF4FA3",
+      "chifres": "#FFF0F5"
+    },
+    {
+      "id": "pallid",
+      "nome": [
+        "Blush",
+        "Rosa Pastel"
+      ],
+      "texto": "WHITE",
+      "dorso": "#F9C9DC",
+      "ventre": "#FFF3F8",
+      "desenho": "#E86FA5",
+      "olhos": "#FF6FB1",
+      "chifres": "#FFF8FB"
+    },
+    {
+      "id": "necrotic",
+      "nome": [
+        "Orchid",
+        "Orquídea"
+      ],
+      "texto": "DARK_PURPLE",
+      "dorso": "#B8488F",
+      "ventre": "#F3C4E2",
+      "desenho": "#7E2463",
+      "olhos": "#FF7AD0",
+      "chifres": "#FBE6F3"
+    },
+    {
+      "id": "septic",
+      "nome": [
+        "Rose",
+        "Rosa"
+      ],
+      "texto": "RED",
+      "dorso": "#F07BA8",
+      "ventre": "#FFE3EC",
+      "desenho": "#C9396F",
+      "olhos": "#FF5C93",
+      "chifres": "#FFEFF4"
+    }
+  ],
+  "ninho_ovo": [
+    "minecraft:mycelium",
+    "minecraft:nether_wart_block",
+    "minecraft:mud",
+    "minecraft:rooted_dirt",
+    "minecraft:red_mushroom_block"
+  ],
+  "ensopado": [
+    "minecraft:rotten_flesh",
+    "minecraft:red_mushroom",
+    "minecraft:brown_mushroom"
+  ],
+  "cristal": "minecraft:fermented_spider_eye",
+  "biomas": [
+    "minecraft:mushroom_fields",
+    "minecraft:dark_forest",
+    {
+      "id": "#forge:is_mushroom",
+      "required": false
+    },
+    {
+      "id": "#forge:is_spooky",
+      "required": false
+    },
+    {
+      "id": "#c:mushroom",
+      "required": false
+    },
+    {
+      "id": "#c:is_mushroom",
+      "required": false
+    },
+    {
+      "id": "#c:is_spooky",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:fungal_fen",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:mycotoxic_undergrowth",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:fungal_jungle",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:weeping_witch_forest",
+      "required": false
+    }
+  ],
+  "aco": {
+    "metal": [
+      "#4A1230",
+      "#8A2A5C",
+      "#C95C93",
+      "#F29CC2",
+      "#FFE3EF"
+    ],
+    "veio": [
+      "#7A1248",
+      "#E0408A",
+      "#FF7FB6",
+      "#FFE3EF"
+    ],
+    "tijolo": [
+      "#2E1220",
+      "#4A2036",
+      "#6B3450",
+      "#8C4B6C",
+      "#B06E90"
+    ],
+    "brilho": [
+      "#5A1038",
+      "#C02A74",
+      "#FF5CA0",
+      "#FF9CC6",
+      "#FFEFF6"
+    ],
+    "nucleo": "espiral",
+    "golpe": [
+      "Infects the target; Infection spreads to nearby creatures",
+      "Infecta o alvo; a Infecção passa para as criaturas em volta"
+    ]
+  },
+  "caverna": {
+    "parede": [
+      "minecraft:packed_mud",
+      "minecraft:nether_wart_block"
+    ],
+    "tesouro": "GOLD",
+    "minerios": [
+      "minecraft:coal_ore",
+      "minecraft:deepslate_coal_ore"
+    ],
+    "chance": 300,
+    "trocar_loot": {
+      "minecraft:gold_nugget": "minecraft:fermented_spider_eye"
+    }
+  }
+}

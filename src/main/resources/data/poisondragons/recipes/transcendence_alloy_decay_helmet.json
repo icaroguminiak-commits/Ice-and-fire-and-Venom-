@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "###",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "item": "poisondragons:transcendence_alloy_decay_ingot"
+    }
+  },
+  "result": {
+    "item": "poisondragons:transcendence_alloy_decay_helmet",
+    "count": 1
+  },
+  "show_notification": true
+}

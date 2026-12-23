@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "poisondragons:dragonscales_jade"
+    }
+  },
+  "result": {
+    "item": "poisondragons:dragonscale_jade",
+    "count": 1
+  },
+  "show_notification": true
+}

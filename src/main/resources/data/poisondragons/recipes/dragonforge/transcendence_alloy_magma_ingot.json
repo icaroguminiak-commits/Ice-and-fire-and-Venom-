@@ -1,0 +1,14 @@
+{
+  "type": "iceandfire:dragonforge",
+  "dragon_type": "fire",
+  "cook_time": 1500,
+  "input": {
+    "item": "poisondragons:transcendence_alloy_magma_blend"
+  },
+  "blood": {
+    "item": "iceandfire:fire_dragon_heart"
+  },
+  "result": {
+    "item": "poisondragons:transcendence_alloy_magma_ingot"
+  }
+}

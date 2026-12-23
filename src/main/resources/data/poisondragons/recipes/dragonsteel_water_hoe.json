@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MM",
+    " H",
+    " H"
+  ],
+  "key": {
+    "M": {
+      "item": "poisondragons:dragonsteel_water_ingot"
+    },
+    "H": {
+      "tag": "forge:bones/wither"
+    }
+  },
+  "result": {
+    "item": "poisondragons:dragonsteel_water_hoe",
+    "count": 1
+  },
+  "show_notification": true
+}

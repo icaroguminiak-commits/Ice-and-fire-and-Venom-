@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "poisondragons:dragonsteel_wind_block"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:dragonsteel_wind_ingot",
+    "count": 9
+  }
+}

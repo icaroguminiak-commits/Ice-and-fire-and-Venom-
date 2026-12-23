@@ -1,0 +1,21 @@
+{
+  "type": "poisondragons:collar_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "poisondragons:collar"
+    },
+    {
+      "item": "iceandfire:troll_tusk"
+    },
+    {
+      "item": "minecraft:blaze_powder"
+    },
+    {
+      "item": "minecraft:blaze_powder"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:collar_fury"
+  }
+}

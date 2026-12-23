@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "poisondragons:item/summoning_crystal_sculk"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "has_dragon": 1
+      },
+      "model": "poisondragons:item/summoning_crystal_sculk_active"
+    }
+  ]
+}

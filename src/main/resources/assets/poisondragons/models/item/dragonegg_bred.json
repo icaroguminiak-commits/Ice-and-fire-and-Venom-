@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "poisondragons:item/dragonegg_bred_base",
+    "layer1": "poisondragons:item/dragonegg_bred_spots"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "poisondragons:item/dragonsteel_end_hoe"
+  }
+}

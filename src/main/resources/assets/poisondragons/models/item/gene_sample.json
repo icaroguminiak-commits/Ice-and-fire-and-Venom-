@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "poisondragons:item/gene_sample",
+    "layer1": "poisondragons:item/gene_sample_overlay"
+  }
+}

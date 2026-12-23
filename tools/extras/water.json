@@ -1,0 +1,215 @@
+{
+  "tipo": "dragao",
+  "id": "water",
+  "nome": [
+    "Water",
+    "Água"
+  ],
+  "base": "ice",
+  "cor_texto": "AQUA",
+  "efeito": "DIG_SLOWDOWN",
+  "efeito_nome": [
+    "Soaked",
+    "Encharcado"
+  ],
+  "particula": "SPLASH",
+  "dano_sopro": 2.2,
+  "variantes": [
+    {
+      "id": "mist",
+      "nome": [
+        "Mist",
+        "Névoa"
+      ],
+      "texto": "WHITE",
+      "dorso": "#BFE4F7",
+      "ventre": "#F4FCFF",
+      "desenho": "#7FC4E6",
+      "olhos": "#FFE27A",
+      "chifres": "#F29AC0"
+    },
+    {
+      "id": "shoal",
+      "nome": [
+        "Shoal",
+        "Cardume"
+      ],
+      "texto": "BLUE",
+      "dorso": "#74BDF0",
+      "ventre": "#D6F1FC",
+      "desenho": "#3A86CC",
+      "olhos": "#FF9E6B",
+      "chifres": "#F2B544"
+    },
+    {
+      "id": "lagoon",
+      "nome": [
+        "Lagoon",
+        "Laguna"
+      ],
+      "texto": "AQUA",
+      "dorso": "#3FB4DD",
+      "ventre": "#B8F2F0",
+      "desenho": "#1D7FAE",
+      "olhos": "#F7F08A",
+      "chifres": "#E8577A"
+    },
+    {
+      "id": "tide",
+      "nome": [
+        "Tide",
+        "Maré"
+      ],
+      "texto": "DARK_AQUA",
+      "dorso": "#139DB2",
+      "ventre": "#7FE3DD",
+      "desenho": "#0B5F79",
+      "olhos": "#B6FFE9",
+      "chifres": "#B368D9"
+    }
+  ],
+  "ninho_ovo": [
+    "minecraft:prismarine",
+    "minecraft:prismarine_bricks",
+    "minecraft:dark_prismarine",
+    "minecraft:sea_lantern",
+    "minecraft:wet_sponge"
+  ],
+  "ensopado": [
+    "minecraft:prismarine_crystals",
+    "minecraft:tropical_fish",
+    "minecraft:kelp"
+  ],
+  "cristal": "minecraft:nautilus_shell",
+  "biomas": [
+    "#minecraft:is_ocean",
+    "#minecraft:is_beach",
+    "#minecraft:is_river",
+    {
+      "id": "#forge:is_water",
+      "required": false
+    },
+    {
+      "id": "#forge:is_beach",
+      "required": false
+    },
+    {
+      "id": "#c:ocean",
+      "required": false
+    },
+    {
+      "id": "#c:is_ocean",
+      "required": false
+    },
+    {
+      "id": "#c:deep_ocean",
+      "required": false
+    },
+    {
+      "id": "#c:is_deep_ocean",
+      "required": false
+    },
+    {
+      "id": "#c:river",
+      "required": false
+    },
+    {
+      "id": "#c:is_river",
+      "required": false
+    },
+    {
+      "id": "#c:beach",
+      "required": false
+    },
+    {
+      "id": "#c:is_beach",
+      "required": false
+    },
+    {
+      "id": "alexscaves:abyssal_chasm",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:dead_sea",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:rainbow_beach",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:dacite_shore",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:tropics",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:gravel_beach",
+      "required": false
+    },
+    {
+      "id": "terralith:warm_river",
+      "required": false
+    },
+    {
+      "id": "terralith:gravel_beach",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:tropical_river",
+      "required": false
+    }
+  ],
+  "caverna": {
+    "parede": [
+      "minecraft:prismarine",
+      "minecraft:dark_prismarine"
+    ],
+    "tesouro": "SILVER",
+    "minerios": [
+      "minecraft:prismarine_bricks",
+      "minecraft:sea_lantern"
+    ],
+    "chance": 260,
+    "trocar_loot": {
+      "iceandfire:silver_nugget": "minecraft:prismarine_crystals",
+      "iceandfire:silver_ingot": "minecraft:prismarine_shard"
+    }
+  },
+  "aco": {
+    "nucleo": "espiral",
+    "metal": [
+      "#06303F",
+      "#15627E",
+      "#2896B4",
+      "#5CC8D8",
+      "#B8F0F0"
+    ],
+    "veio": [
+      "#7A1F4B",
+      "#E0557F",
+      "#F7A8BE",
+      "#FFE6EA"
+    ],
+    "tijolo": [
+      "#173F42",
+      "#2E6B68",
+      "#4F9688",
+      "#7DBBA6",
+      "#B4DCC6"
+    ],
+    "brilho": [
+      "#0A3F66",
+      "#1272A8",
+      "#22AEDD",
+      "#7FE3F2",
+      "#F2FFFF"
+    ],
+    "golpe": [
+      "Pressurized blow: double knockback, and Soaked for 15 seconds",
+      "Golpe pressurizado: empurrão em dobro e Encharcado por 15 segundos"
+    ]
+  }
+}

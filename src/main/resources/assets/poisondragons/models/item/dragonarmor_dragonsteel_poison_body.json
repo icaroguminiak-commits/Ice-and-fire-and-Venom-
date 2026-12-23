@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "poisondragons:item/dragonarmor_dragonsteel_poison_body"
+  }
+}

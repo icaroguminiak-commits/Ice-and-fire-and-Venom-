@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "poisondragons:dragonscale_specter"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:dragonscales_specter",
+    "count": 9
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "poisondragons:dragonscale_sculk"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:dragonscales_sculk",
+    "count": 9
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#poisondragons:has_end_dragon_nests",
+  "features": "poisondragons:end_dragon_cave",
+  "step": "underground_structures"
+}

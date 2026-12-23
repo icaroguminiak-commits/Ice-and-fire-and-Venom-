@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " C ",
+    "BOB",
+    "AGA"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:chain"
+    },
+    "B": {
+      "item": "iceandfire:dragonbone"
+    },
+    "O": {
+      "item": "minecraft:compass"
+    },
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "G": {
+      "tag": "forge:ingots/gold"
+    }
+  },
+  "result": {
+    "item": "poisondragons:wyrmseeker_amulet",
+    "count": 1
+  },
+  "show_notification": true
+}

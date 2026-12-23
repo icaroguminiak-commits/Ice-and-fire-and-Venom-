@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "poisondragons:block/poison_lily"
+  },
+  "render_type": "minecraft:cutout"
+}

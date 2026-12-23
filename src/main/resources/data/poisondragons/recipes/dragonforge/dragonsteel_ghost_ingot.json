@@ -1,0 +1,14 @@
+{
+  "type": "iceandfire:dragonforge",
+  "dragon_type": "ghost",
+  "cook_time": 1000,
+  "input": {
+    "tag": "forge:ingots/iron"
+  },
+  "blood": {
+    "item": "poisondragons:ghost_dragon_blood"
+  },
+  "result": {
+    "item": "poisondragons:dragonsteel_ghost_ingot"
+  }
+}

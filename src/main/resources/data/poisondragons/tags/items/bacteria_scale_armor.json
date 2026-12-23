@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:armor_crimson_helmet",
+    "poisondragons:armor_crimson_chestplate",
+    "poisondragons:armor_crimson_leggings",
+    "poisondragons:armor_crimson_boots",
+    "poisondragons:armor_pallid_helmet",
+    "poisondragons:armor_pallid_chestplate",
+    "poisondragons:armor_pallid_leggings",
+    "poisondragons:armor_pallid_boots",
+    "poisondragons:armor_necrotic_helmet",
+    "poisondragons:armor_necrotic_chestplate",
+    "poisondragons:armor_necrotic_leggings",
+    "poisondragons:armor_necrotic_boots",
+    "poisondragons:armor_septic_helmet",
+    "poisondragons:armor_septic_chestplate",
+    "poisondragons:armor_septic_leggings",
+    "poisondragons:armor_septic_boots"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "iceandfire:dragonforge",
+  "dragon_type": "poison",
+  "cook_time": 1500,
+  "input": {
+    "item": "poisondragons:transcendence_alloy_decay_blend"
+  },
+  "blood": {
+    "item": "poisondragons:poison_dragon_heart"
+  },
+  "result": {
+    "item": "poisondragons:transcendence_alloy_decay_ingot"
+  }
+}

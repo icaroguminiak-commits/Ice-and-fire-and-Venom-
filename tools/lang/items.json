@@ -1,0 +1,318 @@
+{
+  "item.poisondragons.dragonscales_jade": [
+    "Jade Dragon Scales",
+    "Escamas de Dragão Jade"
+  ],
+  "item.poisondragons.dragonegg_jade": [
+    "Jade Dragon Egg",
+    "Ovo de Dragão Jade"
+  ],
+  "block.poisondragons.dragonscale_jade": [
+    "Block of Jade Dragon Scales",
+    "Bloco de Escamas de Dragão Jade"
+  ],
+  "item.poisondragons.armor_jade_helmet": [
+    "Jade Dragon Scale Helmet",
+    "Elmo de Escamas de Dragão Jade"
+  ],
+  "item.poisondragons.armor_jade_chestplate": [
+    "Jade Dragon Scale Chestplate",
+    "Peitoral de Escamas de Dragão Jade"
+  ],
+  "item.poisondragons.armor_jade_leggings": [
+    "Jade Dragon Scale Leggings",
+    "Calças de Escamas de Dragão Jade"
+  ],
+  "item.poisondragons.armor_jade_boots": [
+    "Jade Dragon Scale Boots",
+    "Botas de Escamas de Dragão Jade"
+  ],
+  "item.poisondragons.dragonscales_peridot": [
+    "Peridot Dragon Scales",
+    "Escamas de Dragão Peridoto"
+  ],
+  "item.poisondragons.dragonegg_peridot": [
+    "Peridot Dragon Egg",
+    "Ovo de Dragão Peridoto"
+  ],
+  "block.poisondragons.dragonscale_peridot": [
+    "Block of Peridot Dragon Scales",
+    "Bloco de Escamas de Dragão Peridoto"
+  ],
+  "item.poisondragons.armor_peridot_helmet": [
+    "Peridot Dragon Scale Helmet",
+    "Elmo de Escamas de Dragão Peridoto"
+  ],
+  "item.poisondragons.armor_peridot_chestplate": [
+    "Peridot Dragon Scale Chestplate",
+    "Peitoral de Escamas de Dragão Peridoto"
+  ],
+  "item.poisondragons.armor_peridot_leggings": [
+    "Peridot Dragon Scale Leggings",
+    "Calças de Escamas de Dragão Peridoto"
+  ],
+  "item.poisondragons.armor_peridot_boots": [
+    "Peridot Dragon Scale Boots",
+    "Botas de Escamas de Dragão Peridoto"
+  ],
+  "item.poisondragons.dragonscales_chartreuse": [
+    "Chartreuse Dragon Scales",
+    "Escamas de Dragão Chartreuse"
+  ],
+  "item.poisondragons.dragonegg_chartreuse": [
+    "Chartreuse Dragon Egg",
+    "Ovo de Dragão Chartreuse"
+  ],
+  "block.poisondragons.dragonscale_chartreuse": [
+    "Block of Chartreuse Dragon Scales",
+    "Bloco de Escamas de Dragão Chartreuse"
+  ],
+  "item.poisondragons.armor_chartreuse_helmet": [
+    "Chartreuse Dragon Scale Helmet",
+    "Elmo de Escamas de Dragão Chartreuse"
+  ],
+  "item.poisondragons.armor_chartreuse_chestplate": [
+    "Chartreuse Dragon Scale Chestplate",
+    "Peitoral de Escamas de Dragão Chartreuse"
+  ],
+  "item.poisondragons.armor_chartreuse_leggings": [
+    "Chartreuse Dragon Scale Leggings",
+    "Calças de Escamas de Dragão Chartreuse"
+  ],
+  "item.poisondragons.armor_chartreuse_boots": [
+    "Chartreuse Dragon Scale Boots",
+    "Botas de Escamas de Dragão Chartreuse"
+  ],
+  "item.poisondragons.dragonscales_sulfur": [
+    "Sulfur Dragon Scales",
+    "Escamas de Dragão Enxofre"
+  ],
+  "item.poisondragons.dragonegg_sulfur": [
+    "Sulfur Dragon Egg",
+    "Ovo de Dragão Enxofre"
+  ],
+  "block.poisondragons.dragonscale_sulfur": [
+    "Block of Sulfur Dragon Scales",
+    "Bloco de Escamas de Dragão Enxofre"
+  ],
+  "item.poisondragons.armor_sulfur_helmet": [
+    "Sulfur Dragon Scale Helmet",
+    "Elmo de Escamas de Dragão Enxofre"
+  ],
+  "item.poisondragons.armor_sulfur_chestplate": [
+    "Sulfur Dragon Scale Chestplate",
+    "Peitoral de Escamas de Dragão Enxofre"
+  ],
+  "item.poisondragons.armor_sulfur_leggings": [
+    "Sulfur Dragon Scale Leggings",
+    "Calças de Escamas de Dragão Enxofre"
+  ],
+  "item.poisondragons.armor_sulfur_boots": [
+    "Sulfur Dragon Scale Boots",
+    "Botas de Escamas de Dragão Enxofre"
+  ],
+  "itemGroup.poisondragons": [
+    "Ice and Fire: Poison Dragons",
+    "Ice and Fire: Dragões de Veneno"
+  ],
+  "item.poisondragons.poison_dragon_blood": [
+    "Poison Dragon Blood",
+    "Sangue de Dragão de Veneno"
+  ],
+  "item.poisondragons.poison_dragon_heart": [
+    "Poison Dragon Heart",
+    "Coração de Dragão de Veneno"
+  ],
+  "item.poisondragons.poison_dragon_flesh": [
+    "Poison Dragon Flesh",
+    "Carne de Dragão de Veneno"
+  ],
+  "item.poisondragons.poison_dragon_flesh.desc": [
+    "Burns your throat with venom and makes the world spin.",
+    "Queima a garganta com peçonha e faz o mundo girar."
+  ],
+  "item.poisondragons.dragon_skull_poison": [
+    "Poison Dragon Skull",
+    "Crânio de Dragão de Veneno"
+  ],
+  "item.poisondragons.poison_stew": [
+    "Poison Stew",
+    "Ensopado Venenoso"
+  ],
+  "item.poisondragons.summoning_crystal_poison": [
+    "Poison Summoning Crystal",
+    "Cristal de Invocação de Veneno"
+  ],
+  "item.poisondragons.dragonbone_sword_poison": [
+    "Venomous Dragonbone Sword",
+    "Espada de Osso de Dragão Venenosa"
+  ],
+  "item.poisondragons.dragonsteel_poison_ingot": [
+    "Poison Dragonsteel Ingot",
+    "Lingote de Aço Dracônico de Veneno"
+  ],
+  "item.poisondragons.dragonsteel_poison_sword": [
+    "Poison Dragonsteel Sword",
+    "Espada de Aço Dracônico de Veneno"
+  ],
+  "item.poisondragons.dragonsteel_poison_pickaxe": [
+    "Poison Dragonsteel Pickaxe",
+    "Picareta de Aço Dracônico de Veneno"
+  ],
+  "item.poisondragons.dragonsteel_poison_axe": [
+    "Poison Dragonsteel Axe",
+    "Machado de Aço Dracônico de Veneno"
+  ],
+  "item.poisondragons.dragonsteel_poison_shovel": [
+    "Poison Dragonsteel Shovel",
+    "Pá de Aço Dracônico de Veneno"
+  ],
+  "item.poisondragons.dragonsteel_poison_hoe": [
+    "Poison Dragonsteel Hoe",
+    "Enxada de Aço Dracônico de Veneno"
+  ],
+  "item.poisondragons.dragonsteel_poison_helmet": [
+    "Poison Dragonsteel Helmet",
+    "Elmo de Aço Dracônico de Veneno"
+  ],
+  "item.poisondragons.dragonsteel_poison_chestplate": [
+    "Poison Dragonsteel Chestplate",
+    "Peitoral de Aço Dracônico de Veneno"
+  ],
+  "item.poisondragons.dragonsteel_poison_leggings": [
+    "Poison Dragonsteel Leggings",
+    "Calças de Aço Dracônico de Veneno"
+  ],
+  "item.poisondragons.dragonsteel_poison_boots": [
+    "Poison Dragonsteel Boots",
+    "Botas de Aço Dracônico de Veneno"
+  ],
+  "item.poisondragons.dragonarmor_dragonsteel_poison": [
+    "Poison Dragonsteel Dragon Armor",
+    "Armadura de Dragão de Aço Dracônico de Veneno"
+  ],
+  "item.poisondragons.dragonarmor_dragonsteel_poison_head": [
+    "Poison Dragonsteel Dragon Armor (Head)",
+    "Armadura de Dragão de Aço Dracônico de Veneno (Cabeça)"
+  ],
+  "item.poisondragons.dragonarmor_dragonsteel_poison_neck": [
+    "Poison Dragonsteel Dragon Armor (Neck)",
+    "Armadura de Dragão de Aço Dracônico de Veneno (Pescoço)"
+  ],
+  "item.poisondragons.dragonarmor_dragonsteel_poison_body": [
+    "Poison Dragonsteel Dragon Armor (Body)",
+    "Armadura de Dragão de Aço Dracônico de Veneno (Corpo)"
+  ],
+  "item.poisondragons.dragonarmor_dragonsteel_poison_tail": [
+    "Poison Dragonsteel Dragon Armor (Tail)",
+    "Armadura de Dragão de Aço Dracônico de Veneno (Cauda)"
+  ],
+  "item.poisondragons.lineage_lens": [
+    "Lineage Lens",
+    "Lente de Linhagem"
+  ],
+  "item.poisondragons.lineage_lens.desc_0": [
+    "Use on a dragon or a dragon egg to read its bloodline:",
+    "Use num dragão ou num ovo de dragão para ler a linhagem:"
+  ],
+  "item.poisondragons.lineage_lens.desc_1": [
+    "colors, patterns, hidden genes and parents.",
+    "cores, desenhos, genes escondidos e pais."
+  ],
+  "item.poisondragons.spawn_egg_poison_dragon": [
+    "Poison Dragon Spawn Egg",
+    "Ovo Gerador de Dragão de Veneno"
+  ],
+  "item.poisondragons.dragonegg.bred": [
+    "Bred egg",
+    "Ovo de cruzamento"
+  ],
+  "item.poisondragons.dragonegg.generation": [
+    "Generation %s",
+    "Geração %s"
+  ],
+  "item.poisondragons.dragonegg.pattern": [
+    "Pattern: %s",
+    "Desenho: %s"
+  ],
+  "item.poisondragons.dragonegg.parents": [
+    "Parents: %s × %s",
+    "Pais: %s × %s"
+  ],
+  "item.poisondragons.dragonegg.unknown_parent": [
+    "wild",
+    "selvagem"
+  ],
+  "item.poisondragons.poison_scale_armor.set_bonus": [
+    "Full set: immune to poison and Dragon Venom",
+    "Conjunto completo: imune a veneno e à Peçonha Dracônica"
+  ],
+  "dragon_sword_poison.hurt1": [
+    "A blade soaked in venom",
+    "Uma lâmina embebida em peçonha"
+  ],
+  "dragon_sword_poison.hurt2": [
+    "Inflicts Dragon Venom, Slowness and Weakness",
+    "Causa Peçonha Dracônica, Lentidão e Fraqueza"
+  ],
+  "dragonsteel_poison.hurt": [
+    "Inflicts Dragon Venom for 15 seconds and knocks back",
+    "Causa Peçonha Dracônica por 15 segundos e empurra"
+  ],
+  "dragon.poison": [
+    "Poison Dragon",
+    "Dragão de Veneno"
+  ],
+  "container.poisondragons.dragonforge_poison": [
+    "Poison Dragon Forge",
+    "Forja Dracônica de Veneno"
+  ],
+  "block.poisondragons.dragonsteel_poison_block": [
+    "Block of Poison Dragonsteel",
+    "Bloco de Aço Dracônico de Veneno"
+  ],
+  "block.poisondragons.dragonforge_poison_brick": [
+    "Poison Dragon Forge Brick",
+    "Tijolo da Forja Dracônica de Veneno"
+  ],
+  "block.poisondragons.dragonforge_poison_input": [
+    "Poison Dragon Forge Input",
+    "Entrada da Forja Dracônica de Veneno"
+  ],
+  "block.poisondragons.dragonforge_poison_core": [
+    "Poison Dragon Forge Core",
+    "Núcleo da Forja Dracônica de Veneno"
+  ],
+  "block.poisondragons.dragonforge_poison_core_disabled": [
+    "Poison Dragon Forge Core",
+    "Núcleo da Forja Dracônica de Veneno"
+  ],
+  "block.poisondragons.blighted_dirt": [
+    "Blighted Dirt",
+    "Terra Contaminada"
+  ],
+  "block.poisondragons.blighted_grass": [
+    "Blighted Grass",
+    "Grama Contaminada"
+  ],
+  "block.poisondragons.blighted_stone": [
+    "Blighted Stone",
+    "Pedra Contaminada"
+  ],
+  "block.poisondragons.blighted_cobblestone": [
+    "Blighted Cobblestone",
+    "Pedregulho Contaminado"
+  ],
+  "block.poisondragons.blighted_gravel": [
+    "Blighted Gravel",
+    "Cascalho Contaminado"
+  ],
+  "block.poisondragons.blighted_dirt_path": [
+    "Blighted Dirt Path",
+    "Caminho de Terra Contaminado"
+  ],
+  "block.poisondragons.poison_lily": [
+    "Poison Lily",
+    "Lírio Venenoso"
+  ]
+}

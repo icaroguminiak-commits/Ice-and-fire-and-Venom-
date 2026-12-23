@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "###",
+    "# #",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "item": "poisondragons:dragonsteel_ghost_ingot"
+    }
+  },
+  "result": {
+    "item": "poisondragons:dragonsteel_ghost_leggings",
+    "count": 1
+  },
+  "show_notification": true
+}

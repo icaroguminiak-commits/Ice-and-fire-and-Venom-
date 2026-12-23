@@ -1,0 +1,32 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.glitchcat.poisondragons.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "poisondragons.refmap.json",
+  "mixins": [
+    "ContainerDragonMixin",
+    "TileEntityDragonforgeMixin",
+    "DragonTypeMixin",
+    "EntityDragonBaseMixin",
+    "EntityDragonEggMixin",
+    "FlightMoveHelperMixin",
+    "ItemDragonEggMixin",
+    "NativeBreathMixin",
+    "TileEntityEggInIceMixin",
+    "WorldGenRegionMixin"
+  ],
+  "client": [
+    "client.BasicEntityModelMixin",
+    "client.DragonAnimatorMixin",
+    "client.GuiDragonMixin",
+    "client.HumanoidArmorLayerMixin",
+    "client.ItemRendererMixin",
+    "client.LayerDragonEyesMixin",
+    "client.RenderBuffersMixin",
+    "client.RenderDragonBaseMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

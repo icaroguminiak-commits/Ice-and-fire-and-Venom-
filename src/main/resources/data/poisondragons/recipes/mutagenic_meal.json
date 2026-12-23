@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "iceandfire:dragon_meal"
+    },
+    {
+      "item": "iceandfire:ambrosia"
+    },
+    {
+      "item": "iceandfire:pixie_dust"
+    },
+    {
+      "item": "iceandfire:cockatrice_eye"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:mutagenic_meal",
+    "count": 1
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ender_pearl",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "poisondragons:pearl_pile",
+              "properties": {
+                "layers": "2"
+              }
+            }
+          ],
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ender_pearl",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "poisondragons:pearl_pile",
+              "properties": {
+                "layers": "3"
+              }
+            }
+          ],
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ender_pearl",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "poisondragons:pearl_pile",
+              "properties": {
+                "layers": "4"
+              }
+            }
+          ],
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ender_pearl",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "poisondragons:pearl_pile",
+              "properties": {
+                "layers": "5"
+              }
+            }
+          ],
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ender_pearl",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "poisondragons:pearl_pile",
+              "properties": {
+                "layers": "6"
+              }
+            }
+          ],
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ender_pearl",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "poisondragons:pearl_pile",
+              "properties": {
+                "layers": "7"
+              }
+            }
+          ],
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ender_pearl",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "poisondragons:pearl_pile",
+              "properties": {
+                "layers": "8"
+              }
+            }
+          ],
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ender_pearl"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "poisondragons:pearl_pile",
+              "properties": {
+                "layers": "1"
+              }
+            },
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "poisondragons:pearl_pile",
+              "properties": {
+                "layers": "3"
+              }
+            },
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "poisondragons:pearl_pile",
+              "properties": {
+                "layers": "5"
+              }
+            },
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "poisondragons:pearl_pile",
+              "properties": {
+                "layers": "7"
+              }
+            }
+          ]
+        },
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.5
+        }
+      ]
+    }
+  ]
+}

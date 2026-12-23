@@ -1,0 +1,14 @@
+{
+  "type": "iceandfire:dragonforge",
+  "dragon_type": "sculk",
+  "cook_time": 1500,
+  "input": {
+    "item": "poisondragons:transcendence_alloy_ether_blend"
+  },
+  "blood": {
+    "item": "poisondragons:sculk_dragon_heart"
+  },
+  "result": {
+    "item": "poisondragons:transcendence_alloy_ether_ingot"
+  }
+}

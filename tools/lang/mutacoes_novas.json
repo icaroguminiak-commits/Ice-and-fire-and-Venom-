@@ -1,0 +1,186 @@
+{
+  "poisondragons.gene.forks": [
+    "Tail forks",
+    "Bifurcações da cauda"
+  ],
+  "poisondragons.dna.gene.forks": [
+    "Tail forks",
+    "Bifurcações da cauda"
+  ],
+  "poisondragons.dna.gene.forks.desc": [
+    "How each tail splits in two: 0 to 3. One splits only the tip, two splits it from the middle, three splits it twice, with 4 tips.",
+    "Como cada cauda se divide em duas: 0 a 3. Com 1, só a ponta; com 2, desde o meio; com 3, divide duas vezes e fica com 4 pontas."
+  ],
+  "poisondragons.dna.gene.heterochromia": [
+    "Heterochromia",
+    "Heterocromia"
+  ],
+  "poisondragons.dna.gene.heterochromia.desc": [
+    "Each side of the face shows one of the two eye color alleles.",
+    "Cada lado do rosto mostra um dos dois alelos da cor dos olhos."
+  ],
+  "poisondragons.dna.gene.fluorescent_eyes": [
+    "Fluorescent eyes",
+    "Olhos fluorescentes"
+  ],
+  "poisondragons.dna.gene.fluorescent_eyes.desc": [
+    "Neon irises that glow on their own and leave a faint halo in the dark.",
+    "Íris neon que brilham sozinhas e deixam um halo fraco no escuro."
+  ],
+  "poisondragons.dna.gene.prognathism": [
+    "Prognathism",
+    "Prognatismo"
+  ],
+  "poisondragons.dna.gene.prognathism.desc": [
+    "The lower jaw grows past the upper one, with tusks sticking out. Bites harder.",
+    "A mandíbula cresce para a frente da maxila, com presas para fora. Morde mais forte."
+  ],
+  "poisondragons.dna.allele.heterochromia": [
+    "heterochromia",
+    "heterocromia"
+  ],
+  "poisondragons.dna.allele.fluorescent_eyes": [
+    "fluorescent eyes",
+    "olhos fluorescentes"
+  ],
+  "poisondragons.dna.allele.prognathism": [
+    "prognathism",
+    "prognatismo"
+  ],
+  "poisondragons.covering.sculk": [
+    "sculk scales",
+    "escamas de sculk"
+  ],
+  "poisondragons.covering.sculk_fur": [
+    "fur overgrown with sculk",
+    "pelagem tomada por sculk"
+  ],
+  "poisondragons.covering.sculk_feathers": [
+    "feathers overgrown with sculk",
+    "plumagem tomada por sculk"
+  ],
+  "poisondragons.interaction.forked_tails": [
+    "Forks + many tails: every tail forks, each a little thinner",
+    "Bifurcação + muitas caudas: todas as caudas se dividem, cada uma um pouco mais fina"
+  ],
+  "poisondragons.interaction.sculk_glow": [
+    "Sculk scales: the specks pulse in the dark, in the Deep Dark palette",
+    "Escamas de sculk: os pontos pulsam no escuro, na paleta da Deep Dark"
+  ],
+  "poisondragons.interaction.sculk_mix": [
+    "Sculk + fur or feathers: sculk patches grow over the coat",
+    "Sculk + pelagem ou plumagem: manchas de sculk crescem sobre a pelagem"
+  ],
+  "poisondragons.interaction.tusks": [
+    "Prognathism: the lower tusks stay visible with the mouth closed",
+    "Prognatismo: as presas de baixo aparecem com a boca fechada"
+  ],
+  "poisondragons.dna.summary.forks": [
+    "Tail forks: %s",
+    "Bifurcações da cauda: %s"
+  ],
+  "poisondragons.bone.bone": [
+    "common bone",
+    "osso comum"
+  ],
+  "poisondragons.bone.crystal": [
+    "crystal",
+    "cristal"
+  ],
+  "poisondragons.bone.quartz": [
+    "quartz",
+    "quartzo"
+  ],
+  "poisondragons.bone.amethyst": [
+    "amethyst",
+    "ametista"
+  ],
+  "poisondragons.bone.prismarine": [
+    "prismarine",
+    "prismarinho"
+  ],
+  "poisondragons.bone.coal": [
+    "coal",
+    "carvão"
+  ],
+  "poisondragons.bone.copper": [
+    "copper",
+    "cobre"
+  ],
+  "poisondragons.bone.iron": [
+    "iron",
+    "ferro"
+  ],
+  "poisondragons.bone.gold": [
+    "gold",
+    "ouro"
+  ],
+  "poisondragons.bone.redstone": [
+    "redstone",
+    "redstone"
+  ],
+  "poisondragons.bone.lapis": [
+    "lapis lazuli",
+    "lápis-lazúli"
+  ],
+  "poisondragons.bone.emerald": [
+    "emerald",
+    "esmeralda"
+  ],
+  "poisondragons.bone.diamond": [
+    "diamond",
+    "diamante"
+  ],
+  "poisondragons.bone.netherite": [
+    "netherite",
+    "netherita"
+  ],
+  "poisondragons.dna.gene.bones": [
+    "Bone material",
+    "Material dos ossos"
+  ],
+  "poisondragons.dna.gene.bones.desc": [
+    "Common bone hides the others. With two mutant alleles, horns, spikes and claws crystallize; two different materials grow side by side.",
+    "O osso comum esconde os outros. Com dois alelos mutantes, chifres, espinhos e garras cristalizam; dois materiais diferentes crescem lado a lado."
+  ],
+  "poisondragons.dna.gene.glowing_bones": [
+    "Glowing bones",
+    "Ossos luminosos"
+  ],
+  "poisondragons.dna.gene.glowing_bones.desc": [
+    "Bioluminescent crystals. Only shows on crystallized bones.",
+    "Cristais bioluminescentes. Só aparece em ossos cristalizados."
+  ],
+  "poisondragons.dna.gene.metallic_bones": [
+    "Metallic bones",
+    "Ossos metálicos"
+  ],
+  "poisondragons.dna.gene.metallic_bones.desc": [
+    "Gives any material a metal sheen. Only shows on crystallized bones; copper, iron, gold and netherite already have it.",
+    "Dá brilho de metal a qualquer material. Só aparece em ossos cristalizados; cobre, ferro, ouro e netherita já têm."
+  ],
+  "poisondragons.dna.allele.glowing_bones": [
+    "glowing bones",
+    "ossos luminosos"
+  ],
+  "poisondragons.dna.allele.metallic_bones": [
+    "metallic bones",
+    "ossos metálicos"
+  ],
+  "poisondragons.dna.summary.bones": [
+    "Bones: %s",
+    "Ossos: %s"
+  ],
+  "poisondragons.interaction.crystal_bones": [
+    "Crystallized bones: crystals replace horns and spikes and add armor",
+    "Ossos cristalizados: cristais no lugar dos chifres e espinhos, e mais armadura"
+  ],
+  "poisondragons.interaction.mixed_bones": [
+    "Two bone materials: both crystals grow on the same dragon",
+    "Dois materiais de osso: os dois cristais crescem no mesmo dragão"
+  ],
+  "poisondragons.interaction.crystal_fur": [
+    "Crystals + fur: the spikes pierce the coat, and no velvet covers the horns",
+    "Cristais + pelagem: os espinhos atravessam o pelo, e os chifres ficam sem veludo"
+  ]
+}

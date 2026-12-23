@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:dragonsteel_poison_axe",
+    "poisondragons:emerald_axe",
+    "poisondragons:dragonsteel_sculk_axe",
+    "poisondragons:dragonsteel_bacteria_axe",
+    "poisondragons:dragonsteel_end_axe",
+    "poisondragons:dragonsteel_ghost_axe",
+    "poisondragons:dragonsteel_water_axe",
+    "poisondragons:dragonsteel_wind_axe",
+    "poisondragons:transcendence_alloy_magma_axe",
+    "poisondragons:transcendence_alloy_permafrost_axe",
+    "poisondragons:transcendence_alloy_storm_axe",
+    "poisondragons:transcendence_alloy_decay_axe",
+    "poisondragons:transcendence_alloy_ether_axe",
+    "poisondragons:transcendence_alloy_abyssal_axe",
+    "poisondragons:transcendence_alloy_phyrexian_axe",
+    "poisondragons:transcendence_alloy_hollow_axe",
+    "poisondragons:transcendence_alloy_tornado_axe",
+    "poisondragons:transcendence_alloy_void_axe"
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "tipo": "dragao",
+  "id": "wind",
+  "nome": [
+    "Wind",
+    "Vento"
+  ],
+  "base": "lightning",
+  "cor_texto": "WHITE",
+  "efeito": "LEVITATION",
+  "efeito_nome": [
+    "Windswept",
+    "Vendaval"
+  ],
+  "particula": "CLOUD",
+  "dano_sopro": 2.0,
+  "variantes": [
+    {
+      "id": "zephyr",
+      "nome": [
+        "Zephyr",
+        "Zéfiro"
+      ],
+      "texto": "WHITE",
+      "dorso": "#ECE9E2",
+      "ventre": "#FCFBF7",
+      "desenho": "#C2C7CE",
+      "olhos": "#38B6FF",
+      "chifres": "#AEB7C0"
+    },
+    {
+      "id": "stainless",
+      "nome": [
+        "Stainless",
+        "Inox"
+      ],
+      "texto": "GRAY",
+      "dorso": "#A9B2BB",
+      "ventre": "#E6EAED",
+      "desenho": "#7A8590",
+      "olhos": "#2FA4FF",
+      "chifres": "#DCE1E5"
+    },
+    {
+      "id": "cirrus",
+      "nome": [
+        "Cirrus",
+        "Cirro"
+      ],
+      "texto": "AQUA",
+      "dorso": "#CAD5DE",
+      "ventre": "#F5F9FB",
+      "desenho": "#8FA5B8",
+      "olhos": "#6CE4FF",
+      "chifres": "#98A6B3"
+    },
+    {
+      "id": "gale",
+      "nome": [
+        "Gale",
+        "Ventania"
+      ],
+      "texto": "DARK_GRAY",
+      "dorso": "#727C86",
+      "ventre": "#C6CDD3",
+      "desenho": "#4B555F",
+      "olhos": "#8FD0FF",
+      "chifres": "#E9EDF0"
+    }
+  ],
+  "ninho_ovo": [
+    "minecraft:iron_block",
+    "minecraft:calcite",
+    "minecraft:white_wool",
+    "minecraft:quartz_block"
+  ],
+  "ensopado": [
+    "minecraft:feather",
+    "minecraft:sugar",
+    "minecraft:glow_berries"
+  ],
+  "cristal": "minecraft:feather",
+  "biomas": [
+    "minecraft:jagged_peaks",
+    "minecraft:stony_peaks",
+    "minecraft:meadow",
+    "minecraft:savanna_plateau",
+    "minecraft:windswept_savanna",
+    {
+      "id": "#forge:is_peak",
+      "required": false
+    },
+    {
+      "id": "#c:mountain_peak",
+      "required": false
+    },
+    {
+      "id": "#c:is_mountain/peak",
+      "required": false
+    }
+  ],
+  "aco": {
+    "metal": [
+      "#3A424A",
+      "#6E7882",
+      "#A3AEB8",
+      "#D2DAE0",
+      "#FFFFFF"
+    ],
+    "veio": [
+      "#1E5E8C",
+      "#3FA9E0",
+      "#9FE2FF",
+      "#FFFFFF"
+    ],
+    "tijolo": [
+      "#4A4F55",
+      "#6B7178",
+      "#8E959C",
+      "#B4BABF",
+      "#DADDDF"
+    ],
+    "brilho": [
+      "#1D4E70",
+      "#3C93C4",
+      "#7CCDF0",
+      "#C4EEFF",
+      "#FFFFFF"
+    ],
+    "nucleo": "espiral",
+    "golpe": [
+      "Lifts the target in a vortex that drags in whatever is around it",
+      "Ergue o alvo num vórtice que puxa o que estiver em volta"
+    ]
+  },
+  "caverna": {
+    "parede": [
+      "minecraft:calcite",
+      "minecraft:polished_diorite"
+    ],
+    "tesouro": "SILVER",
+    "minerios": [
+      "minecraft:iron_ore",
+      "minecraft:deepslate_iron_ore"
+    ],
+    "chance": 300,
+    "trocar_loot": {
+      "minecraft:gold_nugget": "minecraft:iron_nugget"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "poisondragons:dragonscale_mirage"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:dragonscales_mirage",
+    "count": 9
+  }
+}

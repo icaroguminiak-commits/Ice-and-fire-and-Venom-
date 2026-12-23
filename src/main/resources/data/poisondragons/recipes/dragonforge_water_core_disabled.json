@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    "BHB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "poisondragons:dragonforge_water_brick"
+    },
+    "H": {
+      "item": "poisondragons:water_dragon_heart"
+    }
+  },
+  "result": {
+    "item": "poisondragons:dragonforge_water_core_disabled",
+    "count": 1
+  },
+  "show_notification": true
+}

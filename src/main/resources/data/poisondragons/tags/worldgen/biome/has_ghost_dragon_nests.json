@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:old_growth_pine_taiga",
+    "minecraft:old_growth_spruce_taiga",
+    "minecraft:windswept_forest",
+    "minecraft:windswept_hills",
+    {
+      "id": "#forge:is_dead",
+      "required": false
+    },
+    {
+      "id": "#c:is_dead",
+      "required": false
+    },
+    {
+      "id": "#c:dead",
+      "required": false
+    }
+  ]
+}

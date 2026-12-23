@@ -1,0 +1,16 @@
+{
+  "type": "poisondragons:collar_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "poisondragons:collar"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:collar_pendant",
+    "nbt": "{Gem:\"amethyst\"}"
+  }
+}

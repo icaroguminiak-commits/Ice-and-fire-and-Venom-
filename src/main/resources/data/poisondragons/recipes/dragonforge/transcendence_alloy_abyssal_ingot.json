@@ -1,0 +1,14 @@
+{
+  "type": "iceandfire:dragonforge",
+  "dragon_type": "water",
+  "cook_time": 1500,
+  "input": {
+    "item": "poisondragons:transcendence_alloy_abyssal_blend"
+  },
+  "blood": {
+    "item": "poisondragons:water_dragon_heart"
+  },
+  "result": {
+    "item": "poisondragons:transcendence_alloy_abyssal_ingot"
+  }
+}

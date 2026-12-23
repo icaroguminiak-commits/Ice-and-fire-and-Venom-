@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "poisondragons:dragonscale_pallid"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:dragonscales_pallid",
+    "count": 9
+  }
+}

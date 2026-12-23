@@ -1,0 +1,135 @@
+{
+  "tipo": "dragao",
+  "id": "end",
+  "nome": [
+    "End",
+    "End"
+  ],
+  "base": "fire",
+  "cor_texto": "LIGHT_PURPLE",
+  "efeito": "GLOWING",
+  "efeito_nome": [
+    "Void Touch",
+    "Toque do Vazio"
+  ],
+  "particula": "DRAGON_BREATH",
+  "dano_sopro": 2.0,
+  "variantes": [
+    {
+      "id": "void",
+      "nome": [
+        "Void",
+        "Vazio"
+      ],
+      "texto": "DARK_PURPLE",
+      "dorso": "#17141C",
+      "ventre": "#34303C",
+      "desenho": "#5B2C83",
+      "olhos": "#E079FA",
+      "chifres": "#8C8A92"
+    },
+    {
+      "id": "endstone",
+      "nome": [
+        "End Stone",
+        "Pedra do End"
+      ],
+      "texto": "YELLOW",
+      "dorso": "#DADCA0",
+      "ventre": "#F3F4D0",
+      "desenho": "#A3A272",
+      "olhos": "#CC2BFA",
+      "chifres": "#4A3B57"
+    },
+    {
+      "id": "purpur",
+      "nome": [
+        "Purpur",
+        "Púrpura"
+      ],
+      "texto": "LIGHT_PURPLE",
+      "dorso": "#9C6B9E",
+      "ventre": "#D3AFD3",
+      "desenho": "#643D68",
+      "olhos": "#FFB4FF",
+      "chifres": "#EDE3C8"
+    },
+    {
+      "id": "pearl",
+      "nome": [
+        "Ender Pearl",
+        "Pérola do End"
+      ],
+      "texto": "DARK_AQUA",
+      "dorso": "#0E4A44",
+      "ventre": "#2BA692",
+      "desenho": "#092823",
+      "olhos": "#C6F36B",
+      "chifres": "#17141C"
+    }
+  ],
+  "ninho_ovo": [
+    "minecraft:end_stone",
+    "minecraft:end_stone_bricks",
+    "minecraft:purpur_block",
+    "minecraft:obsidian"
+  ],
+  "ensopado": [
+    "minecraft:chorus_fruit",
+    "minecraft:ender_pearl",
+    "minecraft:beetroot"
+  ],
+  "cristal": "minecraft:ender_eye",
+  "biomas": [
+    "#minecraft:is_overworld"
+  ],
+  "aco": {
+    "metal": [
+      "#0D0A12",
+      "#1F1A29",
+      "#3A3148",
+      "#5E5070",
+      "#9C8BB0"
+    ],
+    "veio": [
+      "#5A1E8C",
+      "#A23FE0",
+      "#E079FA",
+      "#FFD6FF"
+    ],
+    "tijolo": [
+      "#6E6F48",
+      "#96976A",
+      "#BFC08C",
+      "#DDDFA5",
+      "#F3F4D0"
+    ],
+    "brilho": [
+      "#3A0F5E",
+      "#7A28B8",
+      "#C04FEF",
+      "#EFA6FF",
+      "#FFFFFF"
+    ],
+    "nucleo": "espiral",
+    "golpe": [
+      "Tears the target through the void to a random spot nearby",
+      "Arranca o alvo pelo vazio para um ponto próximo ao acaso"
+    ]
+  },
+  "caverna": {
+    "parede": [
+      "minecraft:end_stone",
+      "minecraft:obsidian"
+    ],
+    "tesouro": "SILVER",
+    "minerios": [
+      "minecraft:obsidian",
+      "minecraft:crying_obsidian"
+    ],
+    "chance": 3,
+    "trocar_loot": {
+      "minecraft:gold_nugget": "minecraft:ender_pearl"
+    }
+  }
+}

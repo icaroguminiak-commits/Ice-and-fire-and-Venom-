@@ -1,0 +1,26 @@
+{
+  "poisondragons.variant.jade": ["Jade", "Jade"],
+  "poisondragons.variant.peridot": ["Peridot", "Peridoto"],
+  "poisondragons.variant.chartreuse": ["Chartreuse", "Chartreuse"],
+  "poisondragons.variant.sulfur": ["Sulfur", "Enxofre"],
+
+  "poisondragons.pattern.solid": ["Solid", "Liso"],
+  "poisondragons.pattern.spots": ["Spots", "Manchas"],
+  "poisondragons.pattern.speckles": ["Speckles", "Salpicos"],
+  "poisondragons.pattern.stripes": ["Stripes", "Listras"],
+  "poisondragons.pattern.bands": ["Bands", "Faixas"],
+  "poisondragons.pattern.marble": ["Marbled", "Marmorizado"],
+  "poisondragons.pattern.rosettes": ["Rosettes", "Rosetas"],
+  "poisondragons.pattern.reticulated": ["Reticulated", "Reticulado"],
+  "poisondragons.pattern.chevrons": ["Chevrons", "Divisas"],
+
+  "poisondragons.dragon_type.fire": ["Fire Dragon", "Dragão de Fogo"],
+  "poisondragons.dragon_type.ice": ["Ice Dragon", "Dragão de Gelo"],
+  "poisondragons.dragon_type.lightning": ["Lightning Dragon", "Dragão de Raio"],
+  "poisondragons.dragon_type.poison": ["Poison Dragon", "Dragão de Veneno"],
+
+  "effect.poisondragons.dragon_venom": ["Dragon Venom", "Peçonha Dracônica"],
+  "effect.poisondragons.dragon_venom.description": ["Poison that can kill and corrodes armor. Inflicted by poison dragons and their weapons.", "Veneno que pode matar e corrói a armadura. Causado por dragões de veneno e suas armas."],
+
+  "poisondragons.configuration.title": ["Poison Dragons", "Dragões de Veneno"]
+}

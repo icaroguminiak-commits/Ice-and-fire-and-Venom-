@@ -1,0 +1,206 @@
+{
+  "poisondragons.variant.mist": [
+    "Mist",
+    "Névoa"
+  ],
+  "item.poisondragons.dragonscales_mist": [
+    "Mist Dragon Scales",
+    "Escamas de Dragão Névoa"
+  ],
+  "item.poisondragons.dragonegg_mist": [
+    "Mist Dragon Egg",
+    "Ovo de Dragão Névoa"
+  ],
+  "block.poisondragons.dragonscale_mist": [
+    "Block of Mist Dragon Scales",
+    "Bloco de Escamas de Dragão Névoa"
+  ],
+  "item.poisondragons.armor_mist_helmet": [
+    "Mist Dragon Scale Helmet",
+    "Elmo de Escamas de Dragão Névoa"
+  ],
+  "item.poisondragons.armor_mist_chestplate": [
+    "Mist Dragon Scale Chestplate",
+    "Peitoral de Escamas de Dragão Névoa"
+  ],
+  "item.poisondragons.armor_mist_leggings": [
+    "Mist Dragon Scale Leggings",
+    "Calças de Escamas de Dragão Névoa"
+  ],
+  "item.poisondragons.armor_mist_boots": [
+    "Mist Dragon Scale Boots",
+    "Botas de Escamas de Dragão Névoa"
+  ],
+  "poisondragons.variant.shoal": [
+    "Shoal",
+    "Cardume"
+  ],
+  "item.poisondragons.dragonscales_shoal": [
+    "Shoal Dragon Scales",
+    "Escamas de Dragão Cardume"
+  ],
+  "item.poisondragons.dragonegg_shoal": [
+    "Shoal Dragon Egg",
+    "Ovo de Dragão Cardume"
+  ],
+  "block.poisondragons.dragonscale_shoal": [
+    "Block of Shoal Dragon Scales",
+    "Bloco de Escamas de Dragão Cardume"
+  ],
+  "item.poisondragons.armor_shoal_helmet": [
+    "Shoal Dragon Scale Helmet",
+    "Elmo de Escamas de Dragão Cardume"
+  ],
+  "item.poisondragons.armor_shoal_chestplate": [
+    "Shoal Dragon Scale Chestplate",
+    "Peitoral de Escamas de Dragão Cardume"
+  ],
+  "item.poisondragons.armor_shoal_leggings": [
+    "Shoal Dragon Scale Leggings",
+    "Calças de Escamas de Dragão Cardume"
+  ],
+  "item.poisondragons.armor_shoal_boots": [
+    "Shoal Dragon Scale Boots",
+    "Botas de Escamas de Dragão Cardume"
+  ],
+  "poisondragons.variant.lagoon": [
+    "Lagoon",
+    "Laguna"
+  ],
+  "item.poisondragons.dragonscales_lagoon": [
+    "Lagoon Dragon Scales",
+    "Escamas de Dragão Laguna"
+  ],
+  "item.poisondragons.dragonegg_lagoon": [
+    "Lagoon Dragon Egg",
+    "Ovo de Dragão Laguna"
+  ],
+  "block.poisondragons.dragonscale_lagoon": [
+    "Block of Lagoon Dragon Scales",
+    "Bloco de Escamas de Dragão Laguna"
+  ],
+  "item.poisondragons.armor_lagoon_helmet": [
+    "Lagoon Dragon Scale Helmet",
+    "Elmo de Escamas de Dragão Laguna"
+  ],
+  "item.poisondragons.armor_lagoon_chestplate": [
+    "Lagoon Dragon Scale Chestplate",
+    "Peitoral de Escamas de Dragão Laguna"
+  ],
+  "item.poisondragons.armor_lagoon_leggings": [
+    "Lagoon Dragon Scale Leggings",
+    "Calças de Escamas de Dragão Laguna"
+  ],
+  "item.poisondragons.armor_lagoon_boots": [
+    "Lagoon Dragon Scale Boots",
+    "Botas de Escamas de Dragão Laguna"
+  ],
+  "poisondragons.variant.tide": [
+    "Tide",
+    "Maré"
+  ],
+  "item.poisondragons.dragonscales_tide": [
+    "Tide Dragon Scales",
+    "Escamas de Dragão Maré"
+  ],
+  "item.poisondragons.dragonegg_tide": [
+    "Tide Dragon Egg",
+    "Ovo de Dragão Maré"
+  ],
+  "block.poisondragons.dragonscale_tide": [
+    "Block of Tide Dragon Scales",
+    "Bloco de Escamas de Dragão Maré"
+  ],
+  "item.poisondragons.armor_tide_helmet": [
+    "Tide Dragon Scale Helmet",
+    "Elmo de Escamas de Dragão Maré"
+  ],
+  "item.poisondragons.armor_tide_chestplate": [
+    "Tide Dragon Scale Chestplate",
+    "Peitoral de Escamas de Dragão Maré"
+  ],
+  "item.poisondragons.armor_tide_leggings": [
+    "Tide Dragon Scale Leggings",
+    "Calças de Escamas de Dragão Maré"
+  ],
+  "item.poisondragons.armor_tide_boots": [
+    "Tide Dragon Scale Boots",
+    "Botas de Escamas de Dragão Maré"
+  ],
+  "dragon.water": [
+    "Water Dragon",
+    "Dragão de Água"
+  ],
+  "poisondragons.dragon_type.water": [
+    "Water Dragon",
+    "Dragão de Água"
+  ],
+  "entity.poisondragons.water_dragon": [
+    "Water Dragon",
+    "Dragão de Água"
+  ],
+  "entity.poisondragons.water_dragon_egg": [
+    "Water Dragon Egg",
+    "Ovo de Dragão de Água"
+  ],
+  "entity.poisondragons.water_dragon_skull": [
+    "Water Dragon Skull",
+    "Crânio de Dragão de Água"
+  ],
+  "item.poisondragons.spawn_egg_water_dragon": [
+    "Water Dragon Spawn Egg",
+    "Ovo Gerador de Dragão de Água"
+  ],
+  "item.poisondragons.water_dragon_blood": [
+    "Water Dragon Blood",
+    "Sangue de Dragão de Água"
+  ],
+  "item.poisondragons.water_dragon_heart": [
+    "Water Dragon Heart",
+    "Coração de Dragão de Água"
+  ],
+  "item.poisondragons.water_dragon_flesh": [
+    "Water Dragon Flesh",
+    "Carne de Dragão de Água"
+  ],
+  "item.poisondragons.water_dragon_flesh.desc": [
+    "Eating it inflicts Soaked",
+    "Comer causa Encharcado"
+  ],
+  "item.poisondragons.dragon_skull_water": [
+    "Water Dragon Skull",
+    "Crânio de Dragão de Água"
+  ],
+  "item.poisondragons.water_stew": [
+    "Sea Stew",
+    "Ensopado Marinho"
+  ],
+  "item.poisondragons.summoning_crystal_water": [
+    "Water Summoning Crystal",
+    "Cristal de Invocação de Água"
+  ],
+  "item.poisondragons.dragonbone_sword_water": [
+    "Water Dragonbone Sword",
+    "Espada de Osso de Dragão de Água"
+  ],
+  "item.poisondragons.water_scale_armor.set_bonus": [
+    "Full set: immune to Soaked, half water dragon damage, breathe underwater",
+    "Conjunto completo: imune a Encharcado, metade do dano de dragão de água, respira embaixo d'água"
+  ],
+  "dragon_sword_water.hurt1": [
+    "Pressurized water strike on every hit",
+    "Golpe de água pressurizada a cada acerto"
+  ],
+  "dragon_sword_water.hurt2": [
+    "Inflicts Soaked and knocks back",
+    "Causa Encharcado e empurra"
+  ],
+  "death.attack.poisondragons.dragon_water": [
+    "%1$s was killed by a water dragon's breath",
+    "%1$s morreu pelo sopro de um dragão de água"
+  ],
+  "death.attack.poisondragons.dragon_water.player": [
+    "%1$s was killed by the breath of %2$s",
+    "%1$s morreu pelo sopro de %2$s"
+  ]
+}

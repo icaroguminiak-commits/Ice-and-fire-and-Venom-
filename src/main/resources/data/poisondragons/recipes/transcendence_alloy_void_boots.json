@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "# #",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "item": "poisondragons:transcendence_alloy_void_ingot"
+    }
+  },
+  "result": {
+    "item": "poisondragons:transcendence_alloy_void_boots",
+    "count": 1
+  },
+  "show_notification": true
+}

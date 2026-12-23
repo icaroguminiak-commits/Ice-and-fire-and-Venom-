@@ -1,0 +1,34 @@
+{
+  "entity.poisondragons.poison_dragon": [
+    "Poison Dragon",
+    "Dragão de Veneno"
+  ],
+  "entity.poisondragons.poison_dragon_egg": [
+    "Poison Dragon Egg",
+    "Ovo de Dragão de Veneno"
+  ],
+  "entity.poisondragons.poison_dragon_charge": [
+    "Venom Charge",
+    "Carga de Peçonha"
+  ],
+  "entity.poisondragons.poison_dragon_skull": [
+    "Poison Dragon Skull",
+    "Crânio de Dragão de Veneno"
+  ],
+  "death.attack.poisondragons.dragon_poison": [
+    "%1$s choked on a poison dragon's breath",
+    "%1$s sufocou no sopro de um dragão de veneno"
+  ],
+  "death.attack.poisondragons.dragon_poison.player": [
+    "%1$s was gassed by %2$s",
+    "%1$s foi envenenado por %2$s"
+  ],
+  "death.attack.poisondragons.dragon_venom": [
+    "%1$s succumbed to dragon venom",
+    "%1$s sucumbiu à peçonha dracônica"
+  ],
+  "death.attack.poisondragons.dragon_venom.player": [
+    "%1$s succumbed to dragon venom from %2$s",
+    "%1$s sucumbiu à peçonha dracônica de %2$s"
+  ]
+}

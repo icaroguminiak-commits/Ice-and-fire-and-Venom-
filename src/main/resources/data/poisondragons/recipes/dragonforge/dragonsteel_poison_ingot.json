@@ -1,0 +1,14 @@
+{
+  "type": "iceandfire:dragonforge",
+  "dragon_type": "poison",
+  "cook_time": 1000,
+  "input": {
+    "tag": "forge:ingots/iron"
+  },
+  "blood": {
+    "item": "poisondragons:poison_dragon_blood"
+  },
+  "result": {
+    "item": "poisondragons:dragonsteel_poison_ingot"
+  }
+}

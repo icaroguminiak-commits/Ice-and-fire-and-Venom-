@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:armor_jade_helmet",
+    "poisondragons:armor_jade_chestplate",
+    "poisondragons:armor_jade_leggings",
+    "poisondragons:armor_jade_boots",
+    "poisondragons:armor_peridot_helmet",
+    "poisondragons:armor_peridot_chestplate",
+    "poisondragons:armor_peridot_leggings",
+    "poisondragons:armor_peridot_boots",
+    "poisondragons:armor_chartreuse_helmet",
+    "poisondragons:armor_chartreuse_chestplate",
+    "poisondragons:armor_chartreuse_leggings",
+    "poisondragons:armor_chartreuse_boots",
+    "poisondragons:armor_sulfur_helmet",
+    "poisondragons:armor_sulfur_chestplate",
+    "poisondragons:armor_sulfur_leggings",
+    "poisondragons:armor_sulfur_boots"
+  ]
+}

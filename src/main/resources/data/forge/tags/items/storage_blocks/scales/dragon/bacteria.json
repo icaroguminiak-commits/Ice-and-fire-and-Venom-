@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:dragonscale_crimson",
+    "poisondragons:dragonscale_pallid",
+    "poisondragons:dragonscale_necrotic",
+    "poisondragons:dragonscale_septic"
+  ]
+}

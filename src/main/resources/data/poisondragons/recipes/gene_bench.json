@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "VSV",
+    "GEG",
+    "PPP"
+  ],
+  "key": {
+    "V": {
+      "tag": "forge:glass"
+    },
+    "S": {
+      "item": "poisondragons:gene_syringe"
+    },
+    "G": {
+      "tag": "forge:ingots/gold"
+    },
+    "E": {
+      "tag": "forge:gems/emerald"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "result": {
+    "item": "poisondragons:gene_bench",
+    "count": 1
+  },
+  "show_notification": true
+}

@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:armor_sculk_helmet",
+    "poisondragons:armor_sculk_chestplate",
+    "poisondragons:armor_sculk_leggings",
+    "poisondragons:armor_sculk_boots",
+    "poisondragons:armor_warden_helmet",
+    "poisondragons:armor_warden_chestplate",
+    "poisondragons:armor_warden_leggings",
+    "poisondragons:armor_warden_boots",
+    "poisondragons:armor_echo_helmet",
+    "poisondragons:armor_echo_chestplate",
+    "poisondragons:armor_echo_leggings",
+    "poisondragons:armor_echo_boots",
+    "poisondragons:armor_deepslate_helmet",
+    "poisondragons:armor_deepslate_chestplate",
+    "poisondragons:armor_deepslate_leggings",
+    "poisondragons:armor_deepslate_boots"
+  ]
+}

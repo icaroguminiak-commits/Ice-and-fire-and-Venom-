@@ -1,0 +1,15 @@
+{
+  "type": "poisondragons:collar_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "poisondragons:collar"
+    },
+    {
+      "item": "minecraft:totem_of_undying"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:collar_totem"
+  }
+}

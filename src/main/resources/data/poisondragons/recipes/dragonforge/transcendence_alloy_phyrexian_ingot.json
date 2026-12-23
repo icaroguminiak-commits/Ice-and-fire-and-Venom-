@@ -1,0 +1,14 @@
+{
+  "type": "iceandfire:dragonforge",
+  "dragon_type": "bacteria",
+  "cook_time": 1500,
+  "input": {
+    "item": "poisondragons:transcendence_alloy_phyrexian_blend"
+  },
+  "blood": {
+    "item": "poisondragons:bacteria_dragon_heart"
+  },
+  "result": {
+    "item": "poisondragons:transcendence_alloy_phyrexian_ingot"
+  }
+}

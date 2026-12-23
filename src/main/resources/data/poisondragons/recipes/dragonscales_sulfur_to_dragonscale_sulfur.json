@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "poisondragons:dragonscales_sulfur"
+    }
+  },
+  "result": {
+    "item": "poisondragons:dragonscale_sulfur",
+    "count": 1
+  },
+  "show_notification": true
+}

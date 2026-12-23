@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:dragonscales_specter",
+    "poisondragons:dragonscales_mirage",
+    "poisondragons:dragonscales_phantasm",
+    "poisondragons:dragonscales_aurora"
+  ]
+}

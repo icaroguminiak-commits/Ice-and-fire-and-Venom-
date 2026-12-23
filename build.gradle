@@ -1,0 +1,177 @@
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+    // Mixins nas classes do Ice and Fire (ovo, forja, renderização) para encaixar o tipo veneno e a genética.
+    id 'org.spongepowered.mixin' version '0.7.+'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+// Testes automáticos e vitrine (src/gametest): não vão para o jar final.
+sourceSets {
+    gametest
+}
+
+configurations {
+    gametestImplementation.extendsFrom implementation
+    gametestCompileOnly.extendsFrom compileOnly
+}
+
+minecraft {
+    mappings channel: mapping_channel, version: mapping_version
+    copyIdeResources = true
+
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            property 'forge.logging.console.level', 'info'
+            jvmArg '-Xmx3G'
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+            mods {
+                "${mod_id}" {
+                    source sourceSets.main
+                }
+            }
+        }
+
+        client {
+            // ./gradlew runClient -Pshowcase : vitrine automática com screenshots dos dragões e itens
+            if (project.hasProperty('dumpTextures')) {
+                property 'poisondragons.dumpTextures', 'true'
+            }
+            if (project.hasProperty('showcase')) {
+                property 'poisondragons.showcase', 'true'
+                args '--username', 'Dev'
+                mods {
+                    "${mod_id}" {
+                        source sourceSets.gametest
+                    }
+                }
+            }
+        }
+
+        server {
+            args '--nogui'
+        }
+
+        // Servidor de testes automáticos: carrega um mundo e roda os GameTests de src/gametest.
+        gameTestServer {
+            property 'forge.enabledGameTestNamespaces', mod_id
+            args '--world', 'mundo_testes'
+            property 'poisondragons.noWildRanks', 'true'
+            mods {
+                "${mod_id}" {
+                    source sourceSets.gametest
+                }
+            }
+        }
+    }
+}
+
+// Mundo novo a cada rodada de testes: o Minecraft guarda o anterior, e os dragões que sobravam entravam na frente dos novos.
+tasks.matching { it.name == 'runGameTestServer' }.configureEach {
+    doFirst { delete file('run/mundo_testes') }
+}
+
+mixin {
+    add sourceSets.main, "${mod_id}.refmap.json"
+    config "${mod_id}.mixins.json"
+}
+
+repositories {
+    maven {
+        name = 'KosmX (Player Animator)'
+        url = 'https://maven.kosmx.dev/'
+    }
+    // Ice and Fire e Citadel não têm maven público estável: usamos os jars da pasta libs/ (copiados da pasta mods).
+    flatDir {
+        dirs 'libs', 'libs/shaders', 'libs/compat'
+    }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+
+    implementation fg.deobf("blank:iceandfire:${iceandfire_version}")
+    implementation fg.deobf("blank:citadel:${citadel_version}")
+
+    // ./gradlew runClient -Pshowcase -Pshaders : vitrine com Oculus e Embeddium, para conferir os dragões com shaders.
+    // Os jars vêm de libs/shaders (copiados da pasta mods) e o pacote de shaders, de run/shaderpacks.
+    if (project.hasProperty('shaders')) {
+        runtimeOnly fg.deobf("blank:oculus:mc1.20.1-1.8.0")
+        runtimeOnly fg.deobf("blank:embeddium:0.3.31")
+    }
+
+    // Só a API de vértices (compat/EmbeddiumWriter), usada se o Embeddium estiver instalado.
+    compileOnly files('libs/shaders/embeddium-0.3.31.jar')
+
+    // Slots de acessório: opcional (compat/CuriosCompat). No desenvolvimento ele roda junto, para testar o amuleto.
+    compileOnly fg.deobf("blank:curios:${curios_version}")
+    runtimeOnly fg.deobf("blank:curios:${curios_version}")
+
+    // Golpes de corpo inteiro das espadas (client/compat/SwordAnimations): opcional.
+    compileOnly fg.deobf("dev.kosmx.player-anim:player-animation-lib-forge:${playeranimator_version}")
+    runtimeOnly fg.deobf("dev.kosmx.player-anim:player-animation-lib-forge:${playeranimator_version}")
+
+    // ./gradlew runClient -Pshowcase -Pcompat : com o Serious Player Animations e os acabamentos (jars da pasta mods em libs/compat).
+    if (project.hasProperty('compat')) {
+        runtimeOnly fg.deobf("blank:seriousplayeranimations:1.1.1")
+        runtimeOnly fg.deobf("blank:clothconfig:pack")
+        runtimeOnly fg.deobf("blank:additionaltrims:1.20.1-1.0.0.2-release")
+        runtimeOnly fg.deobf("blank:upgradedcore:1.20.1-5.0.0.2-release")
+        runtimeOnly fg.deobf("blank:upgradedtrims:1.20.1-1.0.0.4-release")
+        runtimeOnly fg.deobf("blank:upgradedadditionaltrims:1.20.1-1.0.0.4-release")
+    }
+
+    gametestImplementation sourceSets.main.output
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    var replaceProperties = [
+            minecraft_version: minecraft_version, minecraft_version_range: minecraft_version_range,
+            forge_version: forge_version, forge_version_range: forge_version_range,
+            loader_version_range: loader_version_range,
+            mod_id: mod_id, mod_name: mod_name, mod_license: mod_license, mod_version: mod_version,
+            mod_authors: mod_authors, mod_description: mod_description,
+    ]
+    inputs.properties replaceProperties
+
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) {
+        expand replaceProperties + [project: project]
+    }
+}
+
+tasks.named('jar', Jar).configure {
+    // ./gradlew build -Pvitrine : jar à parte com a vitrine dentro, para rodá-la numa cópia de um modpack de verdade
+    // (com -Dpoisondragons.showcase=true). O jar comum nunca a leva.
+    if (project.hasProperty('vitrine')) {
+        archiveClassifier = 'vitrine'
+        from sourceSets.gametest.output
+    }
+    manifest {
+        attributes([
+                'Specification-Title'     : mod_id,
+                'Specification-Vendor'    : mod_authors,
+                'Specification-Version'   : '1',
+                'Implementation-Title'    : project.name,
+                'Implementation-Version'  : project.jar.archiveVersion,
+                'Implementation-Vendor'   : mod_authors,
+                'MixinConfigs'            : "${mod_id}.mixins.json"
+        ])
+    }
+    finalizedBy 'reobfJar'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

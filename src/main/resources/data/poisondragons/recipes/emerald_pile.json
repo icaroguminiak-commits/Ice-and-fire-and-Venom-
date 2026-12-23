@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "poisondragons:emerald_nugget"
+    },
+    {
+      "item": "poisondragons:emerald_nugget"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:emerald_pile",
+    "count": 1
+  }
+}

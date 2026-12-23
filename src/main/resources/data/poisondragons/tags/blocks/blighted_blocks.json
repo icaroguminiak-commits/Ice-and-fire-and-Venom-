@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:blighted_dirt",
+    "poisondragons:blighted_grass",
+    "poisondragons:blighted_stone",
+    "poisondragons:blighted_cobblestone",
+    "poisondragons:blighted_gravel",
+    "poisondragons:blighted_dirt_path"
+  ]
+}

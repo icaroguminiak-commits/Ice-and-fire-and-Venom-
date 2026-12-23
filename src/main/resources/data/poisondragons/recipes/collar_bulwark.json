@@ -1,0 +1,21 @@
+{
+  "type": "poisondragons:collar_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "poisondragons:collar"
+    },
+    {
+      "item": "minecraft:shield"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "minecraft:diamond"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:collar_bulwark"
+  }
+}

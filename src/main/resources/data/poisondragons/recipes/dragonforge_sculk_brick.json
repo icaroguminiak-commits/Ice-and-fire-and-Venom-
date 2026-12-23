@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SBS",
+    "BSB",
+    "SBS"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:stone_bricks"
+    },
+    "S": {
+      "tag": "forge:storage_blocks/scales/dragon/sculk"
+    }
+  },
+  "result": {
+    "item": "poisondragons:dragonforge_sculk_brick",
+    "count": 4
+  },
+  "show_notification": true
+}

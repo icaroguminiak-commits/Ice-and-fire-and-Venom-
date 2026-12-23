@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "poisondragons:block/dragonforge_wind_core_disabled"
+    }
+  }
+}

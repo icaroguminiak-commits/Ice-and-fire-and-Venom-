@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:armor_specter_helmet",
+    "poisondragons:armor_specter_chestplate",
+    "poisondragons:armor_specter_leggings",
+    "poisondragons:armor_specter_boots",
+    "poisondragons:armor_mirage_helmet",
+    "poisondragons:armor_mirage_chestplate",
+    "poisondragons:armor_mirage_leggings",
+    "poisondragons:armor_mirage_boots",
+    "poisondragons:armor_phantasm_helmet",
+    "poisondragons:armor_phantasm_chestplate",
+    "poisondragons:armor_phantasm_leggings",
+    "poisondragons:armor_phantasm_boots",
+    "poisondragons:armor_aurora_helmet",
+    "poisondragons:armor_aurora_chestplate",
+    "poisondragons:armor_aurora_leggings",
+    "poisondragons:armor_aurora_boots"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "iceandfire:dragonforge",
+  "dragon_type": "lightning",
+  "cook_time": 1500,
+  "input": {
+    "item": "poisondragons:transcendence_alloy_storm_blend"
+  },
+  "blood": {
+    "item": "iceandfire:lightning_dragon_heart"
+  },
+  "result": {
+    "item": "poisondragons:transcendence_alloy_storm_ingot"
+  }
+}

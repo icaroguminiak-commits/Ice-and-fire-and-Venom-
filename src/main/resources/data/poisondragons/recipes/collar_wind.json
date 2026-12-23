@@ -1,0 +1,21 @@
+{
+  "type": "poisondragons:collar_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "poisondragons:collar"
+    },
+    {
+      "item": "iceandfire:amphithere_feather"
+    },
+    {
+      "item": "iceandfire:amphithere_feather"
+    },
+    {
+      "item": "minecraft:phantom_membrane"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:collar_wind"
+  }
+}

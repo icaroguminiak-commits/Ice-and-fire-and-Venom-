@@ -1,0 +1,14 @@
+{
+  "type": "iceandfire:dragonforge",
+  "dragon_type": "bacteria",
+  "cook_time": 1000,
+  "input": {
+    "tag": "forge:ingots/iron"
+  },
+  "blood": {
+    "item": "poisondragons:bacteria_dragon_blood"
+  },
+  "result": {
+    "item": "poisondragons:dragonsteel_bacteria_ingot"
+  }
+}

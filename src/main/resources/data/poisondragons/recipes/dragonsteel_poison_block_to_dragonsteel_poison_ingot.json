@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "poisondragons:dragonsteel_poison_block"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:dragonsteel_poison_ingot",
+    "count": 9
+  }
+}

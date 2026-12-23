@@ -1,0 +1,19 @@
+{
+  "poisondragons.element.fire": ["Fire Dragons", "Dragões de Fogo"],
+  "poisondragons.element.ice": ["Ice Dragons", "Dragões de Gelo"],
+  "poisondragons.element.lightning": ["Lightning Dragons", "Dragões de Raio"],
+  "poisondragons.element.poison": ["Poison Dragons", "Dragões de Veneno"],
+  "poisondragons.element.sculk": ["Sculk Dragons", "Dragões de Sculk"],
+  "poisondragons.element.water": ["Water Dragons", "Dragões de Água"],
+  "poisondragons.element.bacteria": ["Bacteria Dragons", "Dragões de Bactéria"],
+  "poisondragons.element.and": [" and ", " e "],
+  "poisondragons.element.comma": [", ", ", "],
+  "poisondragons.element.sword_bonus": ["+%s damage against %s", "+%s de dano contra %s"],
+  "effect.poisondragons.soaked": ["Soaked", "Encharcado"],
+  "effect.poisondragons.soaked.description": ["Slower, cannot burn, and lightning hurts more", "Mais lento, não pega fogo e o raio dói mais"],
+  "effect.poisondragons.infection": ["Infection", "Infecção"],
+  "effect.poisondragons.infection.description": ["Hurts over time, causes nausea, halves healing and spreads to nearby creatures", "Fere com o tempo, dá enjoo, corta a cura pela metade e passa para as criaturas em volta"],
+  "effect.poisondragons.haunting": ["Haunting", "Assombração"],
+  "effect.poisondragons.haunting.description": ["Slower, weaker attacks, and whispers only you can hear", "Mais lento, golpes mais fracos e sussurros que só você ouve"],
+  "entity.poisondragons.ectoplasm_shot": ["Ectoplasm Shot", "Tiro de Ectoplasma"]
+}

@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:transcendence_alloy_magma_ingot",
+    "poisondragons:transcendence_alloy_permafrost_ingot",
+    "poisondragons:transcendence_alloy_storm_ingot",
+    "poisondragons:transcendence_alloy_decay_ingot",
+    "poisondragons:transcendence_alloy_ether_ingot",
+    "poisondragons:transcendence_alloy_abyssal_ingot",
+    "poisondragons:transcendence_alloy_phyrexian_ingot",
+    "poisondragons:transcendence_alloy_hollow_ingot",
+    "poisondragons:transcendence_alloy_tornado_ingot",
+    "poisondragons:transcendence_alloy_void_ingot"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:dragonarmor_dragonsteel_poison_head",
+    "poisondragons:dragonarmor_dragonsteel_poison_neck",
+    "poisondragons:dragonarmor_dragonsteel_poison_body",
+    "poisondragons:dragonarmor_dragonsteel_poison_tail",
+    "poisondragons:dragonarmor_dragonsteel_sculk_head",
+    "poisondragons:dragonarmor_dragonsteel_sculk_neck",
+    "poisondragons:dragonarmor_dragonsteel_sculk_body",
+    "poisondragons:dragonarmor_dragonsteel_sculk_tail",
+    "poisondragons:dragonarmor_dragonsteel_bacteria_head",
+    "poisondragons:dragonarmor_dragonsteel_bacteria_neck",
+    "poisondragons:dragonarmor_dragonsteel_bacteria_body",
+    "poisondragons:dragonarmor_dragonsteel_bacteria_tail",
+    "poisondragons:dragonarmor_dragonsteel_end_head",
+    "poisondragons:dragonarmor_dragonsteel_end_neck",
+    "poisondragons:dragonarmor_dragonsteel_end_body",
+    "poisondragons:dragonarmor_dragonsteel_end_tail",
+    "poisondragons:dragonarmor_dragonsteel_ghost_head",
+    "poisondragons:dragonarmor_dragonsteel_ghost_neck",
+    "poisondragons:dragonarmor_dragonsteel_ghost_body",
+    "poisondragons:dragonarmor_dragonsteel_ghost_tail",
+    "poisondragons:dragonarmor_dragonsteel_water_head",
+    "poisondragons:dragonarmor_dragonsteel_water_neck",
+    "poisondragons:dragonarmor_dragonsteel_water_body",
+    "poisondragons:dragonarmor_dragonsteel_water_tail",
+    "poisondragons:dragonarmor_dragonsteel_wind_head",
+    "poisondragons:dragonarmor_dragonsteel_wind_neck",
+    "poisondragons:dragonarmor_dragonsteel_wind_body",
+    "poisondragons:dragonarmor_dragonsteel_wind_tail"
+  ]
+}

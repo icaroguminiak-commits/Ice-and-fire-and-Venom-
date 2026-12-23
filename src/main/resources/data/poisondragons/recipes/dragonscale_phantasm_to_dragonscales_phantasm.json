@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "poisondragons:dragonscale_phantasm"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:dragonscales_phantasm",
+    "count": 9
+  }
+}

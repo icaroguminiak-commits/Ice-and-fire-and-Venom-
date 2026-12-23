@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "# #",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "poisondragons:dragonscales_aurora"
+    }
+  },
+  "result": {
+    "item": "poisondragons:armor_aurora_chestplate",
+    "count": 1
+  },
+  "show_notification": true
+}

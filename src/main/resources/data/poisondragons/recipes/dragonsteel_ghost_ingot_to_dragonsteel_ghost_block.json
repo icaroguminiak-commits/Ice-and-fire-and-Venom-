@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "poisondragons:dragonsteel_ghost_ingot"
+    }
+  },
+  "result": {
+    "item": "poisondragons:dragonsteel_ghost_block",
+    "count": 1
+  },
+  "show_notification": true
+}

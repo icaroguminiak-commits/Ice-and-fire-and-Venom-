@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "# #",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "item": "poisondragons:dragonscales_necrotic"
+    }
+  },
+  "result": {
+    "item": "poisondragons:armor_necrotic_boots",
+    "count": 1
+  },
+  "show_notification": true
+}

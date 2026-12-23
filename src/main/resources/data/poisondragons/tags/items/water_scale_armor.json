@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:armor_mist_helmet",
+    "poisondragons:armor_mist_chestplate",
+    "poisondragons:armor_mist_leggings",
+    "poisondragons:armor_mist_boots",
+    "poisondragons:armor_shoal_helmet",
+    "poisondragons:armor_shoal_chestplate",
+    "poisondragons:armor_shoal_leggings",
+    "poisondragons:armor_shoal_boots",
+    "poisondragons:armor_lagoon_helmet",
+    "poisondragons:armor_lagoon_chestplate",
+    "poisondragons:armor_lagoon_leggings",
+    "poisondragons:armor_lagoon_boots",
+    "poisondragons:armor_tide_helmet",
+    "poisondragons:armor_tide_chestplate",
+    "poisondragons:armor_tide_leggings",
+    "poisondragons:armor_tide_boots"
+  ]
+}

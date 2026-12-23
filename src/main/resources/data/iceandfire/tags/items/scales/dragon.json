@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "#iceandfire:scales/dragon/poison",
+    "#iceandfire:scales/dragon/sculk",
+    "#iceandfire:scales/dragon/bacteria",
+    "#iceandfire:scales/dragon/end",
+    "#iceandfire:scales/dragon/ghost",
+    "#iceandfire:scales/dragon/water",
+    "#iceandfire:scales/dragon/wind"
+  ]
+}

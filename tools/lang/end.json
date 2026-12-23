@@ -1,0 +1,250 @@
+{
+  "poisondragons.variant.void": [
+    "Void",
+    "Vazio"
+  ],
+  "item.poisondragons.dragonscales_void": [
+    "Void Dragon Scales",
+    "Escamas de Dragão do Vazio"
+  ],
+  "item.poisondragons.dragonegg_void": [
+    "Void Dragon Egg",
+    "Ovo de Dragão do Vazio"
+  ],
+  "block.poisondragons.dragonscale_void": [
+    "Block of Void Dragon Scales",
+    "Bloco de Escamas de Dragão do Vazio"
+  ],
+  "item.poisondragons.armor_void_helmet": [
+    "Void Dragon Scale Helmet",
+    "Elmo de Escamas de Dragão do Vazio"
+  ],
+  "item.poisondragons.armor_void_chestplate": [
+    "Void Dragon Scale Chestplate",
+    "Peitoral de Escamas de Dragão do Vazio"
+  ],
+  "item.poisondragons.armor_void_leggings": [
+    "Void Dragon Scale Leggings",
+    "Calças de Escamas de Dragão do Vazio"
+  ],
+  "item.poisondragons.armor_void_boots": [
+    "Void Dragon Scale Boots",
+    "Botas de Escamas de Dragão do Vazio"
+  ],
+  "poisondragons.variant.endstone": [
+    "End Stone",
+    "Pedra do End"
+  ],
+  "item.poisondragons.dragonscales_endstone": [
+    "End Stone Dragon Scales",
+    "Escamas de Dragão de Pedra do End"
+  ],
+  "item.poisondragons.dragonegg_endstone": [
+    "End Stone Dragon Egg",
+    "Ovo de Dragão de Pedra do End"
+  ],
+  "block.poisondragons.dragonscale_endstone": [
+    "Block of End Stone Dragon Scales",
+    "Bloco de Escamas de Dragão de Pedra do End"
+  ],
+  "item.poisondragons.armor_endstone_helmet": [
+    "End Stone Dragon Scale Helmet",
+    "Elmo de Escamas de Dragão de Pedra do End"
+  ],
+  "item.poisondragons.armor_endstone_chestplate": [
+    "End Stone Dragon Scale Chestplate",
+    "Peitoral de Escamas de Dragão de Pedra do End"
+  ],
+  "item.poisondragons.armor_endstone_leggings": [
+    "End Stone Dragon Scale Leggings",
+    "Calças de Escamas de Dragão de Pedra do End"
+  ],
+  "item.poisondragons.armor_endstone_boots": [
+    "End Stone Dragon Scale Boots",
+    "Botas de Escamas de Dragão de Pedra do End"
+  ],
+  "poisondragons.variant.purpur": [
+    "Purpur",
+    "Púrpura"
+  ],
+  "item.poisondragons.dragonscales_purpur": [
+    "Purpur Dragon Scales",
+    "Escamas de Dragão Púrpura"
+  ],
+  "item.poisondragons.dragonegg_purpur": [
+    "Purpur Dragon Egg",
+    "Ovo de Dragão Púrpura"
+  ],
+  "block.poisondragons.dragonscale_purpur": [
+    "Block of Purpur Dragon Scales",
+    "Bloco de Escamas de Dragão Púrpura"
+  ],
+  "item.poisondragons.armor_purpur_helmet": [
+    "Purpur Dragon Scale Helmet",
+    "Elmo de Escamas de Dragão Púrpura"
+  ],
+  "item.poisondragons.armor_purpur_chestplate": [
+    "Purpur Dragon Scale Chestplate",
+    "Peitoral de Escamas de Dragão Púrpura"
+  ],
+  "item.poisondragons.armor_purpur_leggings": [
+    "Purpur Dragon Scale Leggings",
+    "Calças de Escamas de Dragão Púrpura"
+  ],
+  "item.poisondragons.armor_purpur_boots": [
+    "Purpur Dragon Scale Boots",
+    "Botas de Escamas de Dragão Púrpura"
+  ],
+  "poisondragons.variant.pearl": [
+    "Ender Pearl",
+    "Pérola do End"
+  ],
+  "item.poisondragons.dragonscales_pearl": [
+    "Ender Pearl Dragon Scales",
+    "Escamas de Dragão de Pérola do End"
+  ],
+  "item.poisondragons.dragonegg_pearl": [
+    "Ender Pearl Dragon Egg",
+    "Ovo de Dragão de Pérola do End"
+  ],
+  "block.poisondragons.dragonscale_pearl": [
+    "Block of Ender Pearl Dragon Scales",
+    "Bloco de Escamas de Dragão de Pérola do End"
+  ],
+  "item.poisondragons.armor_pearl_helmet": [
+    "Ender Pearl Dragon Scale Helmet",
+    "Elmo de Escamas de Dragão de Pérola do End"
+  ],
+  "item.poisondragons.armor_pearl_chestplate": [
+    "Ender Pearl Dragon Scale Chestplate",
+    "Peitoral de Escamas de Dragão de Pérola do End"
+  ],
+  "item.poisondragons.armor_pearl_leggings": [
+    "Ender Pearl Dragon Scale Leggings",
+    "Calças de Escamas de Dragão de Pérola do End"
+  ],
+  "item.poisondragons.armor_pearl_boots": [
+    "Ender Pearl Dragon Scale Boots",
+    "Botas de Escamas de Dragão de Pérola do End"
+  ],
+  "poisondragons.element.end": [
+    "End Dragons",
+    "Dragões do End"
+  ],
+  "dragon.end": [
+    "End Dragon",
+    "Dragão do End"
+  ],
+  "poisondragons.dragon_type.end": [
+    "End Dragon",
+    "Dragão do End"
+  ],
+  "entity.poisondragons.end_dragon": [
+    "End Dragon",
+    "Dragão do End"
+  ],
+  "entity.poisondragons.end_dragon_egg": [
+    "End Dragon Egg",
+    "Ovo de Dragão do End"
+  ],
+  "entity.poisondragons.end_dragon_skull": [
+    "End Dragon Skull",
+    "Crânio de Dragão do End"
+  ],
+  "item.poisondragons.spawn_egg_end_dragon": [
+    "End Dragon Spawn Egg",
+    "Ovo Gerador de Dragão do End"
+  ],
+  "item.poisondragons.end_dragon_blood": [
+    "End Dragon Blood",
+    "Sangue de Dragão do End"
+  ],
+  "item.poisondragons.end_dragon_heart": [
+    "End Dragon Heart",
+    "Coração de Dragão do End"
+  ],
+  "item.poisondragons.end_dragon_flesh": [
+    "End Dragon Flesh",
+    "Carne de Dragão do End"
+  ],
+  "item.poisondragons.end_dragon_flesh.desc": [
+    "Eating it inflicts Void Touch",
+    "Comer causa Toque do Vazio"
+  ],
+  "item.poisondragons.dragon_skull_end": [
+    "End Dragon Skull",
+    "Crânio de Dragão do End"
+  ],
+  "item.poisondragons.end_stew": [
+    "End Stew",
+    "Ensopado do End"
+  ],
+  "item.poisondragons.summoning_crystal_end": [
+    "End Summoning Crystal",
+    "Cristal de Invocação do End"
+  ],
+  "item.poisondragons.dragonbone_sword_end": [
+    "End Dragonbone Sword",
+    "Espada de Osso de Dragão do End"
+  ],
+  "item.poisondragons.end_scale_armor.set_bonus": [
+    "Full set: immune to Void Touch, half End dragon damage",
+    "Conjunto completo: imune a Toque do Vazio, metade do dano de dragão do End"
+  ],
+  "dragon_sword_end.hurt1": [
+    "Each hit deals extra End damage, through armor",
+    "Cada golpe dá dano extra do End, atravessando a armadura"
+  ],
+  "dragon_sword_end.hurt2": [
+    "Inflicts Void Touch and knocks back",
+    "Causa Toque do Vazio e empurra"
+  ],
+  "death.attack.poisondragons.dragon_end": [
+    "%1$s was killed by an End dragon's breath",
+    "%1$s morreu pelo sopro de um dragão do End"
+  ],
+  "death.attack.poisondragons.dragon_end.player": [
+    "%1$s was killed by the breath of %2$s",
+    "%1$s morreu pelo sopro de %2$s"
+  ],
+  "effect.poisondragons.void_touch": [
+    "Void Touch",
+    "Toque do Vazio"
+  ],
+  "effect.poisondragons.void_touch.description": [
+    "Cannot teleport and heals half as much",
+    "Não consegue se teletransportar e se cura pela metade"
+  ],
+  "poisondragons.perk.end": [
+    "Endermen ignore your stare, and ender pearls no longer hurt",
+    "Os endermen ignoram seu olhar, e pérolas do End não machucam"
+  ],
+  "block.poisondragons.pearl_pile": [
+    "Ender Pearl Pile",
+    "Pilha de Pérolas do End"
+  ],
+  "item.poisondragons.wyrmseeker_amulet": [
+    "Wyrmseeker Amulet",
+    "Amuleto Farejador"
+  ],
+  "item.poisondragons.wyrmseeker_amulet.desc_0": [
+    "Wear it as a necklace or hold it in the off hand",
+    "Use no slot de colar ou na segunda mão"
+  ],
+  "item.poisondragons.wyrmseeker_amulet.desc_1": [
+    "Chimes toward the nearest wild stage 5 dragon: faster and higher as you get closer",
+    "Tine na direção do dragão selvagem de nível 5 mais próximo: mais rápido e agudo conforme você chega perto"
+  ],
+  "item.poisondragons.wyrmseeker_amulet.desc_2": [
+    "Very close, it outlines the dragon through walls. Sneak and right-click to mute",
+    "Muito perto, contorna o dragão através das paredes. Agachado, clique direito para silenciar"
+  ],
+  "item.poisondragons.wyrmseeker_amulet.muted": [
+    "Sound off: only the light points the way",
+    "Som desligado: só a luz aponta o caminho"
+  ],
+  "item.poisondragons.wyrmseeker_amulet.unmuted": [
+    "Sound on",
+    "Som ligado"
+  ]
+}

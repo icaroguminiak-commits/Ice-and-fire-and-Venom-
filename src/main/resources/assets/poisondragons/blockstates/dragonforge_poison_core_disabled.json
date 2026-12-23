@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "poisondragons:block/dragonforge_poison_core_disabled"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:mineshaft",
+    "minecraft:stronghold",
+    "minecraft:desert_pyramid",
+    "minecraft:jungle_pyramid",
+    "minecraft:trail_ruins",
+    "minecraft:ancient_city",
+    "minecraft:ruined_portal",
+    "minecraft:ruined_portal_desert",
+    "minecraft:ruined_portal_jungle",
+    "minecraft:ruined_portal_swamp",
+    "minecraft:ruined_portal_mountain",
+    {
+      "id": "iceandfire:graveyard",
+      "required": false
+    },
+    {
+      "id": "iceandfire:mausoleum",
+      "required": false
+    },
+    {
+      "id": "cataclysm:abandoned_village",
+      "required": false
+    },
+    {
+      "id": "cataclysm:abandoned_temple",
+      "required": false
+    },
+    {
+      "id": "cataclysm:abandoned_spire",
+      "required": false
+    },
+    {
+      "id": "cataclysm:cursed_pyramid",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:abandoned_prairie_house",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:village/forgotten",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:ancient_stronghold",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:ancient_tower_remains",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:collapsed_kingdom",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:ruined_pyramid",
+      "required": false
+    }
+  ]
+}

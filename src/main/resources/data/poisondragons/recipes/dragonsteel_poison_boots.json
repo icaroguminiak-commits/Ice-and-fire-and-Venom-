@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "# #",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "item": "poisondragons:dragonsteel_poison_ingot"
+    }
+  },
+  "result": {
+    "item": "poisondragons:dragonsteel_poison_boots",
+    "count": 1
+  },
+  "show_notification": true
+}

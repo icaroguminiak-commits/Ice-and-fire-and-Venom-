@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "grill=true": {
+      "model": "poisondragons:block/dragonforge_water_brick_grill"
+    },
+    "grill=false": {
+      "model": "poisondragons:block/dragonforge_water_brick"
+    }
+  }
+}

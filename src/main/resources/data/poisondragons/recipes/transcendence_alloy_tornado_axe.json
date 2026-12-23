@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MM",
+    "MH",
+    " H"
+  ],
+  "key": {
+    "M": {
+      "item": "poisondragons:transcendence_alloy_tornado_ingot"
+    },
+    "H": {
+      "tag": "forge:bones/wither"
+    }
+  },
+  "result": {
+    "item": "poisondragons:transcendence_alloy_tornado_axe",
+    "count": 1
+  },
+  "show_notification": true
+}

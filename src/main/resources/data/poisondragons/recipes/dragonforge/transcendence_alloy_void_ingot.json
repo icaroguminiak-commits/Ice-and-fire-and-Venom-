@@ -1,0 +1,14 @@
+{
+  "type": "iceandfire:dragonforge",
+  "dragon_type": "end",
+  "cook_time": 1500,
+  "input": {
+    "item": "poisondragons:transcendence_alloy_void_blend"
+  },
+  "blood": {
+    "item": "poisondragons:end_dragon_heart"
+  },
+  "result": {
+    "item": "poisondragons:transcendence_alloy_void_ingot"
+  }
+}

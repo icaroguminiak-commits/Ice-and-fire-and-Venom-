@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "# #",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "poisondragons:dragonscales_echo"
+    }
+  },
+  "result": {
+    "item": "poisondragons:armor_echo_chestplate",
+    "count": 1
+  },
+  "show_notification": true
+}

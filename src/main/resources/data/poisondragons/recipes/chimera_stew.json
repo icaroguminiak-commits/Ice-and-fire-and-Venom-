@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "poisondragons:mutagenic_meal"
+    },
+    {
+      "item": "iceandfire:siren_tear"
+    },
+    {
+      "item": "iceandfire:sea_serpent_fang"
+    },
+    {
+      "item": "iceandfire:hippocampus_fin"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:chimera_stew",
+    "count": 1
+  }
+}

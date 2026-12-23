@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "poisondragons:dragonsteel_water_ingot"
+    }
+  },
+  "result": {
+    "item": "poisondragons:dragonsteel_water_block",
+    "count": 1
+  },
+  "show_notification": true
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "poisondragons:dragonscales_phantasm"
+    }
+  },
+  "result": {
+    "item": "poisondragons:dragonscale_phantasm",
+    "count": 1
+  },
+  "show_notification": true
+}

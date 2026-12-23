@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:dragonsteel_poison_hoe",
+    "poisondragons:emerald_hoe",
+    "poisondragons:dragonsteel_sculk_hoe",
+    "poisondragons:dragonsteel_bacteria_hoe",
+    "poisondragons:dragonsteel_end_hoe",
+    "poisondragons:dragonsteel_ghost_hoe",
+    "poisondragons:dragonsteel_water_hoe",
+    "poisondragons:dragonsteel_wind_hoe",
+    "poisondragons:transcendence_alloy_magma_hoe",
+    "poisondragons:transcendence_alloy_permafrost_hoe",
+    "poisondragons:transcendence_alloy_storm_hoe",
+    "poisondragons:transcendence_alloy_decay_hoe",
+    "poisondragons:transcendence_alloy_ether_hoe",
+    "poisondragons:transcendence_alloy_abyssal_hoe",
+    "poisondragons:transcendence_alloy_phyrexian_hoe",
+    "poisondragons:transcendence_alloy_hollow_hoe",
+    "poisondragons:transcendence_alloy_tornado_hoe",
+    "poisondragons:transcendence_alloy_void_hoe"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    "BHB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "poisondragons:dragonforge_ghost_brick"
+    },
+    "H": {
+      "item": "poisondragons:ghost_dragon_heart"
+    }
+  },
+  "result": {
+    "item": "poisondragons:dragonforge_ghost_core_disabled",
+    "count": 1
+  },
+  "show_notification": true
+}

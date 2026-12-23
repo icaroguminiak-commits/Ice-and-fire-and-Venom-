@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "poisondragons:block/oil_slick"
+      },
+      {
+        "model": "poisondragons:block/oil_slick",
+        "y": 90
+      },
+      {
+        "model": "poisondragons:block/oil_slick",
+        "y": 180
+      },
+      {
+        "model": "poisondragons:block/oil_slick",
+        "y": 270
+      }
+    ]
+  }
+}

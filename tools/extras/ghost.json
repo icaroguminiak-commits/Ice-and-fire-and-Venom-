@@ -1,0 +1,150 @@
+{
+  "tipo": "dragao",
+  "id": "ghost",
+  "nome": [
+    "Ghost",
+    "Fantasma"
+  ],
+  "base": "lightning",
+  "cor_texto": "AQUA",
+  "efeito": "WEAKNESS",
+  "efeito_nome": [
+    "Haunting",
+    "Assombração"
+  ],
+  "particula": "SOUL",
+  "dano_sopro": 2.2,
+  "variantes": [
+    {
+      "id": "specter",
+      "nome": [
+        "Specter",
+        "Espectro"
+      ],
+      "texto": "AQUA",
+      "dorso": "#3AA0FF",
+      "ventre": "#C4F0FF",
+      "desenho": "#0F56D0",
+      "olhos": "#8CFF5A",
+      "chifres": "#DDF6FF"
+    },
+    {
+      "id": "mirage",
+      "nome": [
+        "Mirage",
+        "Miragem"
+      ],
+      "texto": "GREEN",
+      "dorso": "#2BE0BE",
+      "ventre": "#D6FFF3",
+      "desenho": "#0B9C8A",
+      "olhos": "#C8FF6A",
+      "chifres": "#E2FFF6"
+    },
+    {
+      "id": "phantasm",
+      "nome": [
+        "Phantasm",
+        "Fantasmagórico"
+      ],
+      "texto": "DARK_PURPLE",
+      "dorso": "#8E4DF5",
+      "ventre": "#E6D6FF",
+      "desenho": "#4E18B8",
+      "olhos": "#7CFFE0",
+      "chifres": "#EFE4FF"
+    },
+    {
+      "id": "aurora",
+      "nome": [
+        "Aurora",
+        "Aurora"
+      ],
+      "texto": "BLUE",
+      "dorso": "#2C4FD6",
+      "ventre": "#A8F2E2",
+      "desenho": "#2BE0BE",
+      "olhos": "#F0FFB0",
+      "chifres": "#CFE0FF"
+    }
+  ],
+  "ninho_ovo": [
+    "minecraft:soul_sand",
+    "minecraft:soul_soil",
+    "minecraft:bone_block",
+    "minecraft:soul_lantern"
+  ],
+  "ensopado": [
+    "minecraft:phantom_membrane",
+    "minecraft:glow_berries",
+    "minecraft:bone_meal"
+  ],
+  "cristal": "minecraft:phantom_membrane",
+  "biomas": [
+    "minecraft:old_growth_pine_taiga",
+    "minecraft:old_growth_spruce_taiga",
+    "minecraft:windswept_forest",
+    "minecraft:windswept_hills",
+    {
+      "id": "#forge:is_dead",
+      "required": false
+    },
+    {
+      "id": "#c:is_dead",
+      "required": false
+    },
+    {
+      "id": "#c:dead",
+      "required": false
+    }
+  ],
+  "aco": {
+    "metal": [
+      "#0D1838",
+      "#1C3A78",
+      "#3A74C6",
+      "#6CC0EE",
+      "#D8F8FF"
+    ],
+    "veio": [
+      "#2A0F6B",
+      "#6A32D8",
+      "#A878FF",
+      "#E6D6FF"
+    ],
+    "tijolo": [
+      "#10131F",
+      "#1D2338",
+      "#2D3654",
+      "#435078",
+      "#6076A6"
+    ],
+    "brilho": [
+      "#0A2A4A",
+      "#12688A",
+      "#22C8C0",
+      "#7CFFE0",
+      "#E4FFF6"
+    ],
+    "nucleo": "espiral",
+    "golpe": [
+      "Haunts the target: a small implosion drags in whatever is around it",
+      "Assombra o alvo: uma pequena implosão puxa o que estiver em volta"
+    ]
+  },
+  "caverna": {
+    "parede": [
+      "minecraft:soul_soil",
+      "minecraft:bone_block"
+    ],
+    "tesouro": "SILVER",
+    "minerios": [
+      "minecraft:lapis_ore",
+      "minecraft:deepslate_lapis_ore"
+    ],
+    "chance": 300,
+    "trocar_loot": {
+      "minecraft:gold_nugget": "minecraft:phantom_membrane"
+    }
+  }
+}

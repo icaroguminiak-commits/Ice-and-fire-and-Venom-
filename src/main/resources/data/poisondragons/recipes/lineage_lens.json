@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " G ",
+    "GPG",
+    " B "
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:ingots/gold"
+    },
+    "P": {
+      "item": "minecraft:glass_pane"
+    },
+    "B": {
+      "item": "iceandfire:dragonbone"
+    }
+  },
+  "result": {
+    "item": "poisondragons:lineage_lens",
+    "count": 1
+  },
+  "show_notification": true
+}

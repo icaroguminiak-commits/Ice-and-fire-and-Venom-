@@ -1,0 +1,8 @@
+{
+  "feature": "poisondragons:end_dragon_cave",
+  "placement": [
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

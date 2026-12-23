@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:blighted_dirt",
+    "poisondragons:blighted_grass",
+    "poisondragons:blighted_gravel",
+    "poisondragons:blighted_dirt_path",
+    "poisondragons:emerald_pile",
+    "poisondragons:echo_pile",
+    "poisondragons:coal_pile",
+    "poisondragons:ectoplasm_pile",
+    "poisondragons:prismarine_pile",
+    "poisondragons:iron_pile",
+    "poisondragons:pearl_pile"
+  ]
+}

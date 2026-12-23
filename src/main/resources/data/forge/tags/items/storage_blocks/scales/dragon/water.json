@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:dragonscale_mist",
+    "poisondragons:dragonscale_shoal",
+    "poisondragons:dragonscale_lagoon",
+    "poisondragons:dragonscale_tide"
+  ]
+}

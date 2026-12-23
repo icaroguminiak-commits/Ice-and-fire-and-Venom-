@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#poisondragons:has_sculk_dragon_nests",
+  "features": "poisondragons:sculk_dragon_cave",
+  "step": "underground_structures"
+}

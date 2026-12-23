@@ -1,0 +1,14 @@
+{
+  "type": "iceandfire:dragonforge",
+  "dragon_type": "ghost",
+  "cook_time": 1500,
+  "input": {
+    "item": "poisondragons:transcendence_alloy_hollow_blend"
+  },
+  "blood": {
+    "item": "poisondragons:ghost_dragon_heart"
+  },
+  "result": {
+    "item": "poisondragons:transcendence_alloy_hollow_ingot"
+  }
+}

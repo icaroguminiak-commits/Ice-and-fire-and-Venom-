@@ -1,0 +1,53 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="${mod_authors}"
+description='''${mod_description}'''
+
+[[dependencies.${mod_id}]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+# Extensão do Ice and Fire original (Alexthe666). A Community Edition (pacote com.iafenvoy) não é compatível.
+[[dependencies.${mod_id}]]
+    modId="iceandfire"
+    mandatory=true
+    versionRange="[2.1.13,3.0)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="citadel"
+    mandatory=true
+    versionRange="[2.4.1,)"
+    ordering="AFTER"
+    side="BOTH"
+
+# Slot de colar para o Amuleto Farejador; sem ele, o amuleto funciona na segunda mão.
+[[dependencies.${mod_id}]]
+    modId="playeranimator"
+    mandatory=false
+    versionRange="[1.0.2-rc1,)"
+    ordering="AFTER"
+    side="CLIENT"
+[[dependencies.${mod_id}]]
+    modId="curios"
+    mandatory=false
+    versionRange="[5.4,)"
+    ordering="AFTER"
+    side="BOTH"

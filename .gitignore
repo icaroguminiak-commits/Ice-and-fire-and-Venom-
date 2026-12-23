@@ -1,0 +1,11 @@
+build/
+run/
+.gradle/
+.idea/
+*.iml
+bin/
+out/
+__pycache__/
+*.log
+# jars de outros autores: cada pessoa copia os seus (ver README)
+libs/**/*.jar

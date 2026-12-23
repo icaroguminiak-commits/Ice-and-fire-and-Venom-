@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "poisondragons:dragonscale_endstone"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:dragonscales_endstone",
+    "count": 9
+  }
+}

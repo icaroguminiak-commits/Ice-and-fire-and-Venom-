@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=true": {
+      "model": "poisondragons:block/dragonforge_end_input_active"
+    },
+    "active=false": {
+      "model": "poisondragons:block/dragonforge_end_input"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "iceandfire:dragonforge",
+  "dragon_type": "wind",
+  "cook_time": 1500,
+  "input": {
+    "item": "poisondragons:transcendence_alloy_tornado_blend"
+  },
+  "blood": {
+    "item": "poisondragons:wind_dragon_heart"
+  },
+  "result": {
+    "item": "poisondragons:transcendence_alloy_tornado_ingot"
+  }
+}

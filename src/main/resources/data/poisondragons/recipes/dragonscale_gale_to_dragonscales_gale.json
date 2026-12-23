@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "poisondragons:dragonscale_gale"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:dragonscales_gale",
+    "count": 9
+  }
+}

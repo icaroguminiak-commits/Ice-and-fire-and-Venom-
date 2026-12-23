@@ -1,0 +1,30 @@
+{
+  "replace": false,
+  "values": [
+    "poisondragons:dragonsteel_poison_sword",
+    "poisondragons:dragonbone_sword_poison",
+    "poisondragons:dragonbone_sword_sculk",
+    "poisondragons:emerald_sword",
+    "poisondragons:dragonbone_sword_bacteria",
+    "poisondragons:dragonbone_sword_end",
+    "poisondragons:dragonbone_sword_ghost",
+    "poisondragons:dragonbone_sword_water",
+    "poisondragons:dragonbone_sword_wind",
+    "poisondragons:dragonsteel_sculk_sword",
+    "poisondragons:dragonsteel_bacteria_sword",
+    "poisondragons:dragonsteel_end_sword",
+    "poisondragons:dragonsteel_ghost_sword",
+    "poisondragons:dragonsteel_water_sword",
+    "poisondragons:dragonsteel_wind_sword",
+    "poisondragons:transcendence_alloy_magma_sword",
+    "poisondragons:transcendence_alloy_permafrost_sword",
+    "poisondragons:transcendence_alloy_storm_sword",
+    "poisondragons:transcendence_alloy_decay_sword",
+    "poisondragons:transcendence_alloy_ether_sword",
+    "poisondragons:transcendence_alloy_abyssal_sword",
+    "poisondragons:transcendence_alloy_phyrexian_sword",
+    "poisondragons:transcendence_alloy_hollow_sword",
+    "poisondragons:transcendence_alloy_tornado_sword",
+    "poisondragons:transcendence_alloy_void_sword"
+  ]
+}

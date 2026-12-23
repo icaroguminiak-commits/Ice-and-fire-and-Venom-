@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#poisondragons:has_wind_dragon_nests",
+  "features": "poisondragons:wind_dragon_cave",
+  "step": "underground_structures"
+}

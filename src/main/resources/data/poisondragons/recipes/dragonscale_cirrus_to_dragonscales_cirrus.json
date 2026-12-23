@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "poisondragons:dragonscale_cirrus"
+    }
+  ],
+  "result": {
+    "item": "poisondragons:dragonscales_cirrus",
+    "count": 9
+  }
+}

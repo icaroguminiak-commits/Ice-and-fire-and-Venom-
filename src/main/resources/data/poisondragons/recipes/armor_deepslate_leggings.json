@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "###",
+    "# #",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "item": "poisondragons:dragonscales_deepslate"
+    }
+  },
+  "result": {
+    "item": "poisondragons:armor_deepslate_leggings",
+    "count": 1
+  },
+  "show_notification": true
+}
