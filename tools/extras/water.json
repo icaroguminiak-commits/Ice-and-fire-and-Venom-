@@ -160,6 +160,14 @@
     {
       "id": "regions_unexplored:tropical_river",
       "required": false
+    },
+    {
+      "id": "biomeswevegone:basalt_barrera",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:lush_stacks",
+      "required": false
     }
   ],
   "caverna": {

@@ -5,14 +5,18 @@
   "compatibilityLevel": "JAVA_17",
   "refmap": "poisondragons.refmap.json",
   "mixins": [
+    "ChunkGeneratorAccessor",
     "ContainerDragonMixin",
     "TileEntityDragonforgeMixin",
     "DragonTypeMixin",
     "EntityDragonBaseMixin",
     "EntityDragonEggMixin",
+    "EntityManagerAccessor",
+    "EntityStorageAccessor",
     "FlightMoveHelperMixin",
     "ItemDragonEggMixin",
     "NativeBreathMixin",
+    "ServerLevelAccessor",
     "TileEntityEggInIceMixin",
     "WorldGenRegionMixin"
   ],

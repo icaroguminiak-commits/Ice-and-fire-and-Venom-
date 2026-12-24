@@ -33,6 +33,14 @@
       "required": false
     },
     {
+      "id": "alexscaves:primordial_caves",
+      "required": false
+    },
+    {
+      "id": "aether_redux:the_blight",
+      "required": false
+    },
+    {
       "id": "biomeswevegone:bayou",
       "required": false
     },

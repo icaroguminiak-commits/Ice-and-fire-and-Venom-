@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "poisondragons:wyrmseeker_amulet"
+    "poisondragons:wyrmseeker_amulet",
+    "poisondragons:greater_wyrmseeker_amulet"
   ]
 }

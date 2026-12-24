@@ -43,13 +43,15 @@ public final class CuriosCompat {
         }
 
         static void setup() {
-            CuriosApi.registerCurio(PDItems.WYRMSEEKER_AMULET.get(), new ICurioItem() {
+            ICurioItem amulet = new ICurioItem() {
                 /** O clique direito equipa; agachado, ele cala o amuleto. */
                 @Override
                 public boolean canEquipFromUse(SlotContext slot, ItemStack stack) {
                     return !slot.entity().isShiftKeyDown();
                 }
-            });
+            };
+            CuriosApi.registerCurio(PDItems.WYRMSEEKER_AMULET.get(), amulet);
+            CuriosApi.registerCurio(PDItems.GREATER_WYRMSEEKER_AMULET.get(), amulet);
         }
     }
 }

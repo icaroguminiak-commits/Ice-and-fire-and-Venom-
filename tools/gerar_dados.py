@@ -87,6 +87,7 @@ def loot_tables():
         'minecraft:gold_nugget': 'minecraft:sculk',
         'minecraft:emerald': 'minecraft:echo_shard',
     }
+    bau_poleiro('sculk', 'fire', sculk_items)
     for kind in ('female', 'male'):
         dst = 'sculk_dragon_%s_cave' % kind
         table = replace_names(iaf('loot_tables/chest/fire_dragon_%s_cave.json' % kind), sculk_items)
@@ -99,6 +100,24 @@ def loot_tables():
 
 # ------------------------------------------------------------------------------------------------------------ mundo
 NEST_BIOMES = '#%s:has_poison_dragon_nests' % MOD
+
+
+def poleiro(i, biomas, colocacao=None):
+    """O ninho de superfície do dragão i: a feature e onde ela é tentada."""
+    nome = i + '_dragon_roost'
+    write('%s/worldgen/configured_feature/%s.json' % (MOD, nome), {'type': '%s:%s' % (MOD, nome), 'config': {}})
+    write('%s/worldgen/placed_feature/%s.json' % (MOD, nome), {'feature': '%s:%s' % (MOD, nome), 'placement': colocacao or [
+        {'type': 'minecraft:heightmap', 'heightmap': 'WORLD_SURFACE_WG'}, {'type': 'minecraft:biome'}]})
+    write('%s/forge/biome_modifier/add_%s.json' % (MOD, nome), {
+        'type': 'forge:add_features', 'biomes': biomas, 'features': '%s:%s' % (MOD, nome), 'step': 'surface_structures'})
+
+
+def bau_poleiro(i, base, trocar):
+    nome = i + '_dragon_roost'
+    table = replace_names(iaf('loot_tables/chest/%s_dragon_roost.json' % base), trocar)
+    for pool in table.get('pools', []):
+        pool['name'] = nome
+    write('%s/loot_tables/chests/%s.json' % (MOD, nome), table)
 
 
 def opcionais(*ids):
@@ -114,7 +133,7 @@ def worldgen():
         'replace': False,
         'values': ['minecraft:swamp', 'minecraft:mangrove_swamp', '#minecraft:is_jungle']
                   + opcionais('#forge:is_swamp', '#forge:is_lush', '#c:swamp', '#c:is_swamp', '#c:jungle', '#c:is_jungle',
-                              'alexscaves:toxic_caves',
+                              'alexscaves:toxic_caves', 'alexscaves:primordial_caves', 'aether_redux:the_blight',
                               'biomeswevegone:bayou', 'biomeswevegone:cypress_swamplands', 'biomeswevegone:cypress_wetlands',
                               'biomeswevegone:white_mangrove_marshes', 'biomeswevegone:tropical_rainforest',
                               'biomeswevegone:jacaranda_jungle', 'biomeswevegone:fragment_jungle',
@@ -124,23 +143,21 @@ def worldgen():
                               'terralith:jungle_mountains', 'regions_unexplored:bayou', 'regions_unexplored:fen',
                               'regions_unexplored:marsh', 'regions_unexplored:rainforest', 'regions_unexplored:mangrove_swamp')})
 
-    write('%s/worldgen/configured_feature/poison_dragon_roost.json' % MOD, {'type': MOD + ':poison_dragon_roost', 'config': {}})
+    poleiro('poison', NEST_BIOMES)
     write('%s/worldgen/configured_feature/poison_dragon_cave.json' % MOD, {'type': MOD + ':poison_dragon_cave', 'config': {}})
-    write('%s/worldgen/placed_feature/poison_dragon_roost.json' % MOD, {
-        'feature': MOD + ':poison_dragon_roost',
-        'placement': [{'type': 'minecraft:heightmap', 'heightmap': 'WORLD_SURFACE_WG'}, {'type': 'minecraft:biome'}]})
     write('%s/worldgen/placed_feature/poison_dragon_cave.json' % MOD, {
         'feature': MOD + ':poison_dragon_cave', 'placement': [{'type': 'minecraft:biome'}]})
 
     # dragão de sculk: a altura é sorteada no fundo do mundo e o bioma é conferido nesse ponto, porque a Deep Dark só
     # existe lá embaixo (a superfície acima dela é outro bioma)
     write('%s/worldgen/configured_feature/sculk_dragon_cave.json' % MOD, {'type': MOD + ':sculk_dragon_cave', 'config': {}})
-    write('%s/worldgen/placed_feature/sculk_dragon_cave.json' % MOD, {
-        'feature': MOD + ':sculk_dragon_cave',
-        'placement': [{'type': 'minecraft:in_square'},
-                      {'type': 'minecraft:height_range', 'height': {'type': 'minecraft:uniform', 'min_inclusive': {'absolute': -48},
-                                                                    'max_inclusive': {'absolute': -20}}},
-                      {'type': 'minecraft:biome'}]})
+    fundo = [{'type': 'minecraft:in_square'},
+             {'type': 'minecraft:height_range', 'height': {'type': 'minecraft:uniform', 'min_inclusive': {'absolute': -48},
+                                                           'max_inclusive': {'absolute': -20}}},
+             {'type': 'minecraft:biome'}]
+    write('%s/worldgen/placed_feature/sculk_dragon_cave.json' % MOD, {'feature': MOD + ':sculk_dragon_cave', 'placement': fundo})
+    # o ninho de superfície dele nasce por cima da Deep Dark: o mesmo teste no fundo, e a feature sobe até o chão
+    poleiro('sculk', '#%s:has_sculk_dragon_nests' % MOD, fundo)
     # cavernas escuras de outros mods, no mesmo fundo do mundo (-48 a -20); a Cidade Ancestral continua protegida
     write('%s/tags/worldgen/biome/has_sculk_dragon_nests.json' % MOD, {
         'replace': False, 'values': ['minecraft:deep_dark'] + opcionais('#c:deep_dark', '#c:is_deep_dark', 'alexscaves:forlorn_hollows')})
@@ -160,8 +177,7 @@ def worldgen():
     placed['feature'] = MOD + ':poison_lily'
     write('%s/worldgen/placed_feature/poison_lily.json' % MOD, placed)
 
-    for name, feature, step in (('add_poison_dragon_roost', 'poison_dragon_roost', 'surface_structures'),
-                                ('add_poison_dragon_cave', 'poison_dragon_cave', 'underground_structures'),
+    for name, feature, step in (('add_poison_dragon_cave', 'poison_dragon_cave', 'underground_structures'),
                                 ('add_poison_lily', 'poison_lily', 'vegetal_decoration')):
         write('%s/forge/biome_modifier/%s.json' % (MOD, name), {
             'type': 'forge:add_features', 'biomes': NEST_BIOMES, 'features': MOD + ':' + feature, 'step': step})

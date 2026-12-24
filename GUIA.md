@@ -2,7 +2,7 @@
 
 Extensão do **Ice and Fire 2.1.13**. Tudo funciona como nos dragões de fogo, gelo e raio (domar, montar, comandar com o
 cajado, flauta, chifre, cristal de invocação), mais o dragão de veneno, o dragão de sculk, o dragão de água, o dragão de
-bactéria, o dragão fantasma, o dragão dos ventos, o dragão do End, o **Amuleto Farejador**, a amizade com os dragões
+bactéria, o dragão fantasma, o dragão dos ventos, o dragão do End, o **Amuleto Farejador** e o maior, os ninhos, a amizade com os dragões
 domesticados, o ciclo de vantagens entre os dez elementos, a genética de cruzamento (com as **categorias** Alfa, Tau, Gama e Ômega) e a **transcendência** (estágios 6 e 7).
 Autor: **GlitchCat**.
 
@@ -28,6 +28,7 @@ tapete de musgo e com lamelas verdes acesas por baixo do chapéu. Onde nascem os
 - **Onde vive:** pântanos, manguezais e selvas. Poleiros na superfície (clareira contaminada, **pilhas de pepitas de
   esmeralda** com um pouco de ouro, baús) e cavernas no subsolo (paredes de pedra contaminada, minério de esmeralda,
   pilhas de pepitas de esmeralda, baús).
+- **Ninhos de superfície:** todos os sete dragões têm (veja **Ninhos de dragão**).
 - **Morte:** como os outros dragões, fecha os olhos quando morre (também os mutantes com olhos extras). Os lírios venenosos crescem nesses biomas.
 - **Hábitos:** caça ao anoitecer e à noite, e a chuva também o acorda; dorme nos dias secos.
 - **Sopro:** um jato de gás tóxico verde-amarelo. Causa a **Peçonha Dracônica** e contamina o terreno: grama, terra,
@@ -227,6 +228,31 @@ do End nas asas; e coro florescendo na cauda. Quatro variantes:
 Quem está com ele **não consegue se teletransportar** (nem com pérola, nem com fruta do coro) e **se cura pela metade**. Vem do
 sopro, da mordida, das armas do End e de comer a carne do dragão. O conjunto completo de escamas do End é imune.
 
+## Ninhos de dragão
+
+Cada dragão do mod tem **dois ninhos**, como no Ice and Fire:
+
+- **Caverna**, no subsolo: um dragão de **estágio 4 ou 5**, dormindo, com muito tesouro.
+- **Ninho de superfície**: uma clareira a céu aberto com um dragão de **estágio 3**, pilhas de tesouro, baús, pedregulhos, arcos e
+  torres feitos do material dele.
+
+| Dragão | Onde fica o de superfície | Como é |
+|---|---|---|
+| Veneno | pântanos, manguezais, selvas | chão contaminado, torres de pedra contaminada, poças de lama |
+| Sculk | na superfície **por cima da Deep Dark**: achar um é sinal do que há embaixo | sculk e ardósia, sensores, catalisador na ponta das torres |
+| Água | mar aberto (uma **ilhota** que sobe da água), praias e rios | areia e prismarinho, poças de maré, lanternas do mar |
+| Bactéria | campos de cogumelos, florestas escuras | micélio, lama e fungo, cogumelos e cogumelos-luz |
+| Fantasma | taigas antigas, colinas ventosas | terra e areia das almas, ossos, lanternas de almas |
+| Vento | picos, campinas de montanha, savanas de altitude | calcita e diorito, para-raios nas torres, tufos de lã |
+| End | ao lado de estruturas abandonadas, sem encostar nelas | pedra do End, torres de obsidiana, varas do End, flores do coro |
+
+O ninho se apoia no terreno (num pico vira um patamar, no mar uma ilha) e **não nasce em cima de vilas** e outras estruturas. Só aparece
+em **terreno novo**: lugares que o mundo já gerou não mudam. O baú tem o tesouro do dragão, mas sem o sangue, que só há nas cavernas.
+
+Opções, na seção `nests` da configuração: `generateRoosts`, `generateSculkRoosts`, `generateWaterRoosts`, `generateBacteriaRoosts`,
+`generateGhostRoosts`, `generateWindRoosts` e `generateEndRoosts` ligam cada um; `roostChance`, `sculkRoostChance` e os outros dizem 1 em
+quantos chunks do bioma ganha um (maior = mais raro; em `endRoostChance`, 1 em quantas estruturas abandonadas).
+
 ## Amuleto Farejador
 
 Para achar ninhos de dragão **nível 5**. Serve no **slot de colar do Curios** ou na **segunda mão**; o clique direito já o equipa.
@@ -247,6 +273,24 @@ Para achar ninhos de dragão **nível 5**. Serve no **slot de colar do Curios** 
 - Vale para dragão de qualquer espécie, inclusive os do Ice and Fire. Domados e menores que o nível 5 não contam.
 - Só sente ninhos em **terreno que o mundo já gerou**; andando por lugares novos, eles entram na conta conforme aparecem.
 - Opções: `amuletRange` e `amuletGlowRange` (0 desliga o contorno).
+
+### Amuleto Farejador Maior
+
+Procura dragões selvagens de **nível 4 e 5** num raio de **750 blocos**, **mesmo onde ninguém esteve**. O resto é igual ao comum (som, luz,
+contorno, silenciar, colar ou segunda mão). Não queima na lava. Usando os dois, vale o maior.
+
+| | Receita (bancada) |
+|---|---|
+| em cima | fragmento de eco, olho do End, fragmento de eco |
+| no meio | diamante, **Amuleto Farejador**, diamante |
+| embaixo | fragmento de eco, lingote de netherita, fragmento de eco |
+
+- **Terreno já visitado:** ele lê os dragões salvos no mundo, sem carregar os lugares, também em mundos antigos.
+- **Terreno novo:** ele calcula em quais chunks uma caverna pode nascer e gera, em segundo plano e **um por vez**, só o mais próximo. Para
+  assim que já conhece um dragão mais perto do que o próximo palpite. Leva de alguns segundos a um minuto num lugar inteiramente novo; o som
+  começa quando ele acha o primeiro e muda de direção se aparecer outro mais perto.
+- As cavernas do **dragão do End** dependem das estruturas em volta e não entram no cálculo: essas ele só sente depois que o terreno existe.
+- Opções: `greaterAmuletRange` (750) e `greaterAmuletScouts` (falso: só sente em terreno já gerado).
 
 ## Amizade
 
@@ -950,17 +994,24 @@ equivalentes). Além disso, alguns biomas conhecidos estão listados por nome, s
 instalado, nada quebra):
 
 - **Veneno:** pântanos e selvas do Oh The Biomes We've Gone (Bayou, Cypress Swamplands e Wetlands, White Mangrove
-  Marshes, Tropical Rainforest, Jacaranda e Fragment Jungle), Biomes O' Plenty, Terralith e Regions Unexplored; e as
-  **Toxic Caves** do Alex's Caves para as cavernas.
+  Marshes, Tropical Rainforest, Jacaranda e Fragment Jungle), Biomes O' Plenty, Terralith e Regions Unexplored; as
+  **Toxic Caves** e as **Primordial Caves** do Alex's Caves para as cavernas; e o **The Blight** do Aether Redux.
 - **Sculk:** Deep Dark e as **Forlorn Hollows** do Alex's Caves (sempre fora das Cidades Ancestrais).
-- **Água:** oceanos, praias e rios de qualquer mod (Dead Sea, Rainbow Beach e Dacite Shore do BYG, por exemplo) e o
+- **Água:** oceanos, praias e rios de qualquer mod (Dead Sea, Rainbow Beach, Dacite Shore, Basalt Barrera e Lush Stacks do BWG, por exemplo) e o
   **Abyssal Chasm** do Alex's Caves.
 - **Bactéria:** campos de cogumelos e florestas escuras de qualquer mod (tags `forge:is_mushroom`, `forge:is_spooky` e
   as `c:`), o **Fungal Fen** e o **Mycotoxic Undergrowth** do Regions Unexplored, a **Fungal Jungle** do Biomes O' Plenty
-  e a **Weeping Witch Forest** do Oh The Biomes We've Gone.
+  e, do Oh The Biomes We've Gone, a **Weeping Witch Forest** e os bosques e campos floridos (Enchanted Tangle, Sakura Grove, Pumpkin
+  Valley, Overgrowth Woodlands, Zelkova Forest, Temperate Grove, Orchard, Rose Fields, Allium Shrubland, Amaranth Grassland); a **Candy
+  Cavity** do Alex's Caves; The Blight, Gilded Groves e Gilded Grasslands do **Aether Redux**.
 - **Fantasma:** taigas antigas, colinas e florestas ventosas, e os biomas mortos de qualquer mod (tags `forge:is_dead`,
-  `c:is_dead`).
-- **Vento:** picos de qualquer mod (tags `forge:is_peak`, `c:mountain_peak`).
+  `c:is_dead`); as florestas frias e sombrias do Oh The Biomes We've Gone (Black, Forgotten, Coniferous e Frosted Coniferous Forest,
+  Frosted e Maple Taiga, Cika e Ebony Woods, Redwood Thicket, Aspen Boreal, Canadian Shield, Dacite Ridges, Crimson Tundra); Frosted
+  Forests e Glacial Tundra do **Aether Redux**.
+- **Vento:** picos de qualquer mod (tags `forge:is_peak`, `c:mountain_peak`); os vales, desertos, savanas e geleiras do Oh The Biomes We've
+  Gone; as **Magnetic Caves** do Alex's Caves; e as ilhas do **Aether** (todas as Skyroot) com Cloudcaps, Skyfields e Skyroot Shrublands do
+  Aether Redux. Nas ilhas, onde não há fundo, a caverna nasce logo abaixo do chão ou pendurada sob a ilha.
+- **End:** ao lado de estruturas abandonadas, em qualquer bioma do mundo normal.
 
 Para tirar ou pôr biomas, um datapack pode substituir `data/poisondragons/tags/worldgen/biome/has_<dragão>_dragon_nests.json`.
 Perto de quais estruturas o dragão do End faz ninho: `data/poisondragons/tags/worldgen/structure/abandoned.json`.
@@ -1023,11 +1074,11 @@ desligada, volta ao desenho antigo, mais lento, que serve para diagnosticar algu
 `config/poisondragons-common.toml`: dano do sopro, duração da peçonha, se o sopro contamina blocos e deixa nuvens,
 tempo de incubação, dano do sopro e da explosão sônica, duração da Escuridão, se o sopro sônico espalha sculk, dano e
 empurrão do jato de água (`waterBreathDamage`, `waterBreathPush`), se ele endurece lava (`waterBreathQuenchesLava`),
-chance dos ninhos e das cavernas (de veneno, sculk, água, bactéria, fantasma, vento e End; em `endCaveChance`, 1 em quantas estruturas abandonadas tem ninho), dano do jato de corrupção
+chance dos ninhos de superfície e das cavernas (de veneno, sculk, água, bactéria, fantasma, vento e End; em `endCaveChance`, 1 em quantas estruturas abandonadas tem ninho), dano do jato de corrupção
 (`bacteriaBreathDamage`), se ele corrompe blocos (`bacteriaBreathCorrupts`), se a Infecção é contagiosa
 (`infectionSpreads`) e enjoa (`infectionNausea`), dano do ectoplasma (`ghostBreathDamage`) e se o tiro carregado abre cratera
 (`ghostChargeBreaksBlocks`), dano e força do vento (`windBreathDamage`, `windBreathPush`), dano
-e nuvens do sopro do End (`endBreathDamage`, `endBreathClouds`), alcance do amuleto (`amuletRange`, `amuletGlowRange`), chance de um dragão selvagem ter
+e nuvens do sopro do End (`endBreathDamage`, `endBreathClouds`), alcance dos amuletos (`amuletRange`, `amuletGlowRange`, `greaterAmuletRange`, `greaterAmuletScouts`), chance de um dragão selvagem ter
 categoria (`wildRankChance`), a amizade e os carinhos (`friendshipRate`, `friendshipPerks`, `affectionGestures`,
 `affectionGifts`), as manias e os ninhos perto da cama (`dragonQuirks`, `dragonNests`), se o aninhado pode levar você ao ninho (`dragonCarriesOwner`), a adoção (`adoptionMaxFriendship`), o ciclo de vantagens (`elementAdvantage`, `elementWeapons`), chance de mutação (cores e forma do
 corpo), a transcendência (seção `transcendence`: `transcendChance`, `transcendDays`, `stageSevenDays`,

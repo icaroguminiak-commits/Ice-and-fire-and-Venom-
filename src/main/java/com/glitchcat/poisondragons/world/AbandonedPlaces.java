@@ -52,7 +52,7 @@ public final class AbandonedPlaces {
         }
     };
 
-    private record Key(long seed, long chunk, int structure) {
+    private record Key(long seed, long chunk, int structure, int kind) {
     }
 
     private AbandonedPlaces() {
@@ -60,6 +60,11 @@ public final class AbandonedPlaces {
 
     /** Se é neste chunk que alguma estrutura abandonada tem o ninho dela, com a caverna inteira livre de estruturas. */
     public static boolean nestsHere(WorldGenRegion region, ChunkPos here, int oneIn) {
+        return nestsHere(region, here, oneIn, 0);
+    }
+
+    /** {@code kind} separa os sorteios: 0 para a caverna, 1 para o ninho de superfície. */
+    static boolean nestsHere(WorldGenRegion region, ChunkPos here, int oneIn, int kind) {
         Registry<Structure> registry = region.registryAccess().registryOrThrow(Registries.STRUCTURE);
         boolean chosen = false;
         for (int dx = -VIEW; dx <= VIEW && !chosen; dx++) {
@@ -70,14 +75,14 @@ public final class AbandonedPlaces {
                 }
                 for (Map.Entry<Structure, StructureStart> e : chunk.getAllStarts().entrySet()) {
                     if (e.getValue().isValid() && isAbandoned(registry, e.getKey(), e.getValue())
-                            && nestOf(region.getSeed(), registry.getId(e.getKey()), e.getValue(), oneIn) == here.toLong()) {
+                            && nestOf(region.getSeed(), registry.getId(e.getKey()), e.getValue(), oneIn, kind) == here.toLong()) {
                         chosen = true;
                         break;
                     }
                 }
             }
         }
-        return chosen && isClear(region, here);
+        return chosen && isClear(region, here, Integer.MIN_VALUE);
     }
 
     /** As da tag, e as vilas que nasceram abandonadas (as peças delas vêm da pasta dos zumbis). */
@@ -96,14 +101,14 @@ public final class AbandonedPlaces {
     }
 
     /** Chunk do ninho desta estrutura ({@link ChunkPos#toLong}), ou {@link #NO_NEST}. */
-    private static long nestOf(long seed, int structure, StructureStart start, int oneIn) {
+    private static long nestOf(long seed, int structure, StructureStart start, int oneIn, int kind) {
         ChunkPos at = start.getChunkPos();
-        RandomSource random = RandomSource.create(seed ^ at.toLong() * 0x9E3779B97F4A7C15L ^ structure * 0x632BE59BD9B4E019L);
+        RandomSource random = RandomSource.create(kind * 0x5851F42D4C957F2DL ^ seed ^ at.toLong() * 0x9E3779B97F4A7C15L ^ structure * 0x632BE59BD9B4E019L);
         random.nextInt(); // sementes parecidas começam parecidas
         if (random.nextInt(oneIn) != 0) {
             return NO_NEST;
         }
-        Key key = new Key(seed, at.toLong(), structure);
+        Key key = new Key(seed, at.toLong(), structure, kind);
         synchronized (NESTS) {
             Long known = NESTS.get(key);
             if (known != null) {
@@ -139,8 +144,8 @@ public final class AbandonedPlaces {
         return options.isEmpty() ? NO_NEST : options.get(random.nextInt(options.size())).toLong();
     }
 
-    /** Nenhuma peça de estrutura nenhuma no alcance da caverna. Uma que comece longe demais para medir também conta. */
-    private static boolean isClear(WorldGenRegion region, ChunkPos here) {
+    /** Nenhuma peça de estrutura nenhuma no alcance do ninho, das que chegam acima de {@code lowest}. Uma que comece longe demais para medir também conta. */
+    static boolean isClear(WorldGenRegion region, ChunkPos here, int lowest) {
         for (int dx = -2; dx <= 2; dx++) {
             for (int dz = -2; dz <= 2; dz++) {
                 ChunkAccess chunk = region.getChunk(here.x + dx, here.z + dz, ChunkStatus.STRUCTURE_REFERENCES, false);
@@ -158,7 +163,7 @@ public final class AbandonedPlaces {
                             continue;
                         }
                         StructureStart start = origin.getStartForStructure(e.getKey());
-                        if (start != null && start.isValid() && distance(here, boxes(start)) < CAVE_REACH + 2) {
+                        if (start != null && start.isValid() && distance(here, boxes(start).stream().filter(b -> b.maxY() >= lowest).toList()) < CAVE_REACH + 2) {
                             return false;
                         }
                     }

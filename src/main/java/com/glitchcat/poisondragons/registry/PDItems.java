@@ -148,7 +148,9 @@ public final class PDItems {
     /** Termo de Adoção: dar um dragão a outro jogador. */
     public static final RegistryObject<Item> ADOPTION_PAPERS = register("adoption_papers", com.glitchcat.poisondragons.bond.ItemAdoptionPapers::new);
     /** Verificador de DNA: genes alelo por alelo, herança (dominante/recessivo/...), de qual pai veio e a chance. */
-    public static final RegistryObject<Item> WYRMSEEKER_AMULET = register("wyrmseeker_amulet", com.glitchcat.poisondragons.amulet.ItemNestAmulet::new);
+    public static final RegistryObject<Item> WYRMSEEKER_AMULET = register("wyrmseeker_amulet", () -> new com.glitchcat.poisondragons.amulet.ItemNestAmulet(false));
+    /** O maior: estágios 4 e 5, a até 750 blocos, mesmo onde ninguém foi. */
+    public static final RegistryObject<Item> GREATER_WYRMSEEKER_AMULET = register("greater_wyrmseeker_amulet", () -> new com.glitchcat.poisondragons.amulet.ItemNestAmulet(true));
     public static final RegistryObject<Item> DNA_VERIFIER = register("dna_verifier", ItemDnaVerifier::new);
 
     /** Seringa genética: tira um gene ao acaso de um dragão; a cheia o injeta em outro dragão ou num ovo. */

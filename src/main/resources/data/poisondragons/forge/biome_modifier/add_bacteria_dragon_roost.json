@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#poisondragons:has_bacteria_dragon_nests",
+  "features": "poisondragons:bacteria_dragon_roost",
+  "step": "surface_structures"
+}

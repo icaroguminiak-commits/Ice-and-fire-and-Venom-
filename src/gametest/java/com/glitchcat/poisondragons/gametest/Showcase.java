@@ -99,8 +99,10 @@ public final class Showcase {
     /** {@code POISONDRAGONS_VITRINE=mundo}: em vez do mundo plano, um mundo comum, para ver os ninhos nascerem sozinhos. */
     /** Só com o filtro "ruinas": gera um pedaço do mundo comum e confere os ninhos do dragão do End perto das estruturas. */
     private static final boolean RUINS = "ruinas".equals(System.getenv("POISONDRAGONS_VITRINE"));
-    private static final boolean REAL_WORLD = RUINS || "mundo".equals(System.getenv("POISONDRAGONS_VITRINE"));
-    private static final String WORLD = RUINS ? "showcase_ruinas" : REAL_WORLD ? "showcase_mundo4" : "showcase";
+    /** Só com o filtro "ninhos": nasce ninho de todos os dragões em cada bioma do pack, e o amuleto maior acha as cavernas. */
+    private static final boolean NESTS = "ninhos".equals(System.getenv("POISONDRAGONS_VITRINE"));
+    private static final boolean REAL_WORLD = RUINS || NESTS || "mundo".equals(System.getenv("POISONDRAGONS_VITRINE"));
+    private static final String WORLD = RUINS ? "showcase_ruinas" : NESTS ? "showcase_ninhos" + System.currentTimeMillis() / 1000 : REAL_WORLD ? "showcase_mundo4" : "showcase";
     /** O servidor está ocupado gerando terreno: a vitrine espera. */
     private static volatile boolean busy;
     /** Cavernas de sculk achadas no mundo comum. */
@@ -1610,6 +1612,8 @@ public final class Showcase {
             step("ruinas_procura", CameraType.FIRST_PERSON, false, 5, p -> {
                 busy = true;
                 PDConfig.END_CAVE_CHANCE.set(1);
+                PDConfig.END_ROOST.chance().set(1);
+                NestSurvey.listen();
                 p.setGameMode(GameType.SPECTATOR);
                 surveyRuins(p.serverLevel(), 0, new ArrayList<>(), new ArrayList<>());
             }, NONE, NONE_C);
@@ -1623,7 +1627,29 @@ public final class Showcase {
                 }, NONE, NONE_C);
             }
         }
-        if (REAL_WORLD && !RUINS) {
+        if (NESTS) {
+            step("ninhos_procura", CameraType.FIRST_PERSON, false, 5, p -> {
+                busy = true;
+                p.setGameMode(GameType.CREATIVE);
+                p.setInvulnerable(true);
+                p.getAbilities().flying = true;
+                p.onUpdateAbilities();
+                NestSurvey.start(p, caves, () -> busy = false);
+            }, NONE, NONE_C);
+            for (int i = 0; i < 12; i++) {
+                int n = i;
+                step("ninhos_foto" + i, CameraType.FIRST_PERSON, false, 130, p -> {
+                    p.setGameMode(GameType.SPECTATOR);
+                    p.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.NIGHT_VISION, 20000));
+                    if (n < caves.size()) {
+                        ServerLevel level = NestSurvey.LEVELS.get(n);
+                        BlockPos at = caves.get(n);
+                        p.teleportTo(level, at.getX() + 0.5, at.getY() + 20, at.getZ() - 27, 0F, 38F);
+                    }
+                }, NONE, NONE_C);
+            }
+        }
+        if (REAL_WORLD && !RUINS && !NESTS) {
             step("mundo_deepdark", CameraType.FIRST_PERSON, false, 5, p -> {
                 busy = true;
                 surveyDeepDark(p.serverLevel(), 0, 0);
@@ -1991,14 +2017,24 @@ public final class Showcase {
             p.teleportTo(p.serverLevel(), nest.getX() + 0.5, 0, nest.getZ() - 8, 0F, 60F);
         }, NONE, NONE_C);
         step("ninho", null, false, 80, p -> {
-            int old = PDConfig.ROOST_CHANCE.get();
-            PDConfig.ROOST_CHANCE.set(1);
             for (int i = 0; i < 5 && countPiles(p) == 0; i++) {
                 run(p, "place feature poisondragons:poison_dragon_roost " + nest.getX() + " " + nest.getY() + " " + nest.getZ());
             }
-            PDConfig.ROOST_CHANCE.set(old);
             System.out.println("VITRINE ninho: " + countPiles(p) + " pilhas de esmeralda em " + nest);
         }, p -> p.teleportTo(p.serverLevel(), nest.getX() + 0.5, nest.getY() + 12, nest.getZ() - 17, 0F, 38F), NONE_C);
+
+        for (String id : new String[]{"poison", "sculk", "water", "bacteria", "ghost", "wind", "end"}) {
+            step("poleiro_" + id + "_ida", null, false, 30, p -> {
+                camera = null;
+                nest = new BlockPos(9000 + (int) (System.currentTimeMillis() / 1000 % 20000) * 80 + 8, -60, 9008);
+                p.teleportTo(p.serverLevel(), nest.getX() + 0.5, -30, nest.getZ() - 8, 0F, 60F);
+            }, NONE, NONE_C);
+            step("poleiro_" + id, null, false, 60, p -> {
+                run(p, "place feature poisondragons:" + id + "_dragon_roost " + nest.getX() + " " + nest.getY() + " " + nest.getZ());
+                System.out.println("VITRINE poleiro " + id + ": " + p.serverLevel().getEntitiesOfClass(EntityDragonBase.class, p.getBoundingBox().inflate(60)).stream()
+                        .map(d -> d.getType().toShortString() + " estágio " + d.getDragonStage()).toList());
+            }, p -> p.teleportTo(p.serverLevel(), nest.getX() + 0.5, nest.getY() + 15, nest.getZ() - 23, 0F, 35F), NONE_C);
+        }
 
         // Primeiro o chão vazio: mede o jogo sem dragões (e dá tempo de o pacote de shaders carregar)
         shot("medida_vazia", 360, 70, p -> aim(p, 10, 0.5, 0, 16));
@@ -2455,7 +2491,7 @@ public final class Showcase {
         }
         System.out.println("VITRINE ruínas: " + side * side + " chunks, " + own + " estruturas ("
                 + starts.subList(0, own).stream().filter(st -> com.glitchcat.poisondragons.world.AbandonedPlaces.isAbandoned(registry, st.getStructure(), st)).count()
-                + " abandonadas), " + caves.size() + " ninhos, " + blocks.size() + " blocos de ninho, " + inside + " dentro de alguma estrutura");
+                + " abandonadas), " + caves.size() + " ninhos, " + blocks.size() + " blocos de ninho, " + inside + " dentro de alguma estrutura; dragões: " + NestSurvey.tally());
         for (BlockPos cave : caves) {
             String near = "nenhuma";
             double best = Double.MAX_VALUE;

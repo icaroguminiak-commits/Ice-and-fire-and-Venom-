@@ -19,7 +19,6 @@ import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.WorldGenLevel;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
 import org.jetbrains.annotations.NotNull;
@@ -51,13 +50,7 @@ public class WorldGenWaterDragonCave extends WorldGenNestCave {
         }
         this.isMale = random.nextBoolean();
         ChunkPos chunk = level.getChunk(origin).getPos();
-        int floor = 40;
-        for (int x = 0; x < 20; x++) {
-            for (int z = 0; z < 20; z++) {
-                floor = Math.min(floor, level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, origin.getX() + x, origin.getZ() + z));
-            }
-        }
-        floor -= 20 + random.nextInt(30);
+        int floor = nestFloor(level, origin, random);
         if (floor < level.getMinBuildHeight() + 20) {
             return false;
         }

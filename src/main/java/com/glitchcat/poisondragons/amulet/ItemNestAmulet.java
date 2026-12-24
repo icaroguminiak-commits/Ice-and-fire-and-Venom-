@@ -20,18 +20,31 @@ import java.util.List;
 
 /**
  * Amuleto Farejador: no colar do Curios ou na segunda mão, sente os dragões selvagens de estágio 5 ({@link NestAmuletEvents}).
- * Agachado, o clique direito cala ou solta o som.
+ * Agachado, o clique direito cala ou solta o som. O maior sente também os de estágio 4, de muito mais longe ({@link NestScout}).
  */
 public class ItemNestAmulet extends Item {
     private static final String MUTED = "Muted";
 
-    public ItemNestAmulet() {
-        super(new Item.Properties().stacksTo(1).rarity(Rarity.RARE));
+    private final boolean greater;
+
+    public ItemNestAmulet(boolean greater) {
+        super(greater ? new Item.Properties().stacksTo(1).rarity(Rarity.EPIC).fireResistant() : new Item.Properties().stacksTo(1).rarity(Rarity.RARE));
+        this.greater = greater;
     }
 
-    /** O amuleto que a criatura está usando, ou vazio. */
+    public static boolean isGreater(ItemStack stack) {
+        return stack.getItem() instanceof ItemNestAmulet amulet && amulet.greater;
+    }
+
+    /** O amuleto que a criatura está usando, ou vazio. Com os dois, vale o maior. */
     public static ItemStack worn(LivingEntity entity) {
         ItemStack off = entity.getOffhandItem();
+        if (!isGreater(off)) {
+            ItemStack greater = CuriosCompat.find(entity, ItemNestAmulet::isGreater);
+            if (!greater.isEmpty()) {
+                return greater;
+            }
+        }
         return off.getItem() instanceof ItemNestAmulet ? off : CuriosCompat.find(entity, stack -> stack.getItem() instanceof ItemNestAmulet);
     }
 
@@ -61,7 +74,7 @@ public class ItemNestAmulet extends Item {
     @Override
     public void appendHoverText(@NotNull ItemStack stack, @Nullable Level level, @NotNull List<Component> tooltip, @NotNull TooltipFlag flag) {
         for (int i = 0; i < 3; i++) {
-            tooltip.add(Component.translatable("item.poisondragons.wyrmseeker_amulet.desc_" + i).withStyle(ChatFormatting.GRAY));
+            tooltip.add(Component.translatable(this.getDescriptionId() + ".desc_" + i).withStyle(ChatFormatting.GRAY));
         }
         if (isMuted(stack)) {
             tooltip.add(Component.translatable("item.poisondragons.wyrmseeker_amulet.muted").withStyle(ChatFormatting.DARK_GRAY));

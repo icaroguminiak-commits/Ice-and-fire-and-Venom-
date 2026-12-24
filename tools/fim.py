@@ -13,6 +13,7 @@ from arte import Degrade, Ruido, clamp, mapear, nova, tex_iaf  # noqa: E402
 
 MOD = 'poisondragons'
 AMULETO = 'wyrmseeker_amulet'
+MAIOR = 'greater_wyrmseeker_amulet'
 PILHA = 'pearl_pile'
 
 # estruturas abandonadas do jogo; as vilas abandonadas não têm id próprio e são reconhecidas no código (AbandonedPlaces)
@@ -26,11 +27,11 @@ DE_MODS = ['iceandfire:graveyard', 'iceandfire:mausoleum', 'cataclysm:abandoned_
 
 
 def itens():
-    return [AMULETO]
+    return [AMULETO, MAIOR]
 
 
 def contrato():
-    return ['item/' + AMULETO, 'mob_effect/void_touch', 'models/enddragon/ender', 'block/' + PILHA]
+    return ['item/' + AMULETO, 'item/' + MAIOR, 'mob_effect/void_touch', 'models/enddragon/ender', 'block/' + PILHA]
 
 
 def dados(write):
@@ -41,7 +42,10 @@ def dados(write):
     r.shaped(write, AMULETO, [' C ', 'BOB', 'AGA'], {
         'C': 'minecraft:chain', 'B': 'iceandfire:dragonbone', 'O': 'minecraft:compass', 'A': 'minecraft:amethyst_shard',
         'G': {'tag': 'forge:ingots/gold'}}, AMULETO)
-    write('curios/tags/items/necklace.json', {'replace': False, 'values': ['%s:%s' % (MOD, AMULETO)]})
+    r.shaped(write, MAIOR, ['SES', 'DAD', 'SNS'], {
+        'S': 'minecraft:echo_shard', 'E': 'minecraft:ender_eye', 'D': {'tag': 'forge:gems/diamond'}, 'A': AMULETO,
+        'N': {'tag': 'forge:ingots/netherite'}}, MAIOR)
+    write('curios/tags/items/necklace.json', {'replace': False, 'values': ['%s:%s' % (MOD, i) for i in itens()]})
     write('%s/curios/entities/player.json' % MOD, {'entities': ['player'], 'slots': ['necklace']})
     # cada pérola rende duas camadas, e a pilha devolve uma a cada duas
     r.shapeless(write, PILHA, ['minecraft:ender_pearl'], PILHA, 2, category='building')
@@ -59,7 +63,8 @@ def dados(write):
 
 
 def modelos(g):
-    g.item_simples(AMULETO)
+    for i in itens():
+        g.item_simples(i)
 
 
 # ============================================================================ texturas
@@ -180,8 +185,9 @@ def pilha_perolas():
     return img
 
 
-def amuleto():
-    """Um olho de dragão engastado em osso, com duas presas, pendurado numa corrente de ouro."""
+def amuleto(maior=False):
+    """Um olho de dragão engastado em osso, com duas presas, pendurado numa corrente de ouro. O maior é de netherita, com o
+    olho azul do End, presas de diamante e um cristal comprido."""
     linhas = ['....c.dd.c......',
               '..cb......bc....',
               '.cb........bd...',
@@ -200,6 +206,10 @@ def amuleto():
               '......a.........']
     cores = {'a': '#B57BFF', 'b': '#A9690F', 'c': '#E8A91E', 'd': '#FFF0A0', 'o': '#6E6551', 'O': '#A89D80', 'w': '#E4DBC2', 'W': '#FFFBEA',
              'r': '#7A1208', 'R': '#E0480F', 'y': '#FFC93A', 'k': '#140503'}
+    if maior:
+        linhas = linhas[:5] + ['..bd.oOOo.dc....'] + linhas[6:12] + ['.WwOOwwwwOOwW...', '.WW..oOOo..WW...', '..W..oaao..W....', '......aa........']
+        cores = {'a': '#5BE8D8', 'b': '#5A4A66', 'c': '#8D7BA0', 'd': '#D9C8F0', 'o': '#1E1A22', 'O': '#3A333F', 'w': '#6B5F73', 'W': '#8FF5EC',
+                 'r': '#0C2A78', 'R': '#1F7BE0', 'y': '#B8FFF4', 'k': '#07040F'}
     img = nova(16, 16)
     for y, linha in enumerate(linhas):
         for x, c in enumerate(linha):
@@ -213,6 +223,7 @@ def gerar_todos(gravar):
     gravar(icone_vazio(), 'mob_effect/void_touch')
     gravar(pilha_perolas(), 'block/' + PILHA)
     gravar(amuleto(), 'item/' + AMULETO)
+    gravar(amuleto(True), 'item/' + MAIOR)
 
 
 if __name__ == '__main__':

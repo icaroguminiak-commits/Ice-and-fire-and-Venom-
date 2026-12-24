@@ -330,6 +330,8 @@ public class TranscendenceGameTests {
         EntityDragonBase peer = ascended(h, Ascension.STORM, 8.5, 13.5, 6);
         double start = wild.distanceTo(terror);
         Cow prey = cow(h, 13, 3);
+        double[] farthest = {start};
+        h.onEachTick(() -> farthest[0] = Math.max(farthest[0], wild.distanceTo(terror)));
         h.runAfterDelay(45, () -> {
             h.assertTrue(Fear.isAfraid(wild), "o selvagem deveria estar com medo");
             h.assertTrue(!Fear.isAfraid(friend), "o do mesmo dono não tem medo");
@@ -338,7 +340,8 @@ public class TranscendenceGameTests {
             h.assertTrue(wild.getTarget() == null, "com medo, não deveria atacar");
         });
         h.runAfterDelay(110, () -> {
-            h.assertTrue(wild.distanceTo(terror) > start + 1.0D, "não fugiu: " + start + " -> " + wild.distanceTo(terror));
+            // a arena é pequena e o ponto de fuga é sorteado: ele pode dar a volta, então vale o mais longe a que chegou
+            h.assertTrue(farthest[0] > start + 1.0D, "não fugiu: " + start + " -> " + farthest[0]);
             Transcendence.revert(terror);
         });
         h.runAfterDelay(195, () -> {

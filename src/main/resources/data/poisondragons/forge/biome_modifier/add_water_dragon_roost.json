@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#poisondragons:has_water_dragon_nests",
+  "features": "poisondragons:water_dragon_roost",
+  "step": "surface_structures"
+}

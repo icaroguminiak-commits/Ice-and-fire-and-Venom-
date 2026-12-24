@@ -26,6 +26,13 @@ porque o Forge escolhe a versão 2.1.13.
    - Ninhos: poleiro (superfície) e caverna (subsolo) em pântanos/selvas/manguezais, subclasses de
      `WorldGenDragonRoosts` / `WorldGenDragonCave`. As cavernas passam por `WorldGenNestCave`, que as fecha antes do limite
      de 3x3 chunks do gerador; `WorldGenRegionMixin` cala o aviso de "far chunk" para as pontas dos poleiros.
+     Os ninhos de superfície partem de `WorldGenNestRoost` (forma, apoio no terreno, lugar livre de estruturas); o de veneno é
+     `WorldGenPoisonDragonRoosts` e os outros seis, `WorldGenElementRoost`, que só trocam o tema. Dados: `poleiro()` e `bau_poleiro()` em
+     `tools/gerar_dados.py`.
+   - Amuletos (`amulet/`): `NestTracker` anota os dragões de estágio 4+ que aparecem; `NestScout`, do amuleto maior, lê os salvos nos arquivos
+     de entidades e refaz o sorteio das cavernas (semente de decoração + número da feature na etapa) para gerar só o candidato mais
+     próximo. Caverna nova com sorteio próprio precisa entrar em `NestScout.chances()`. Vitrine: `POISONDRAGONS_VITRINE=ninhos` compara a
+     previsão com o que nasce e percorre os biomas dos outros mods.
 2. **Cruzamento com genética procedural** para TODOS os dragões (fogo, gelo, raio e veneno):
    `genetics/DragonGenome` (diploide) → `DragonPhenotype` (cores dorso/ventre/desenho/olhos/chifres, tipo de desenho,
    densidade, tamanho, contraste, contra-sombreamento, albino/melânico/brilho, semente).
@@ -146,7 +153,7 @@ v ∈ {jade, peridot, chartreuse, sulfur}; `poison_dragon_blood`, `poison_dragon
 `dragonarmor_dragonsteel_{poison,sculk,water,bacteria,ghost,wind,end}_{head,neck,body,tail}`, `lineage_lens`, `spawn_egg_poison_dragon`, `dna_verifier`, `gene_syringe`, `gene_sample`,
 `emerald_nugget`, `emerald_{sword,pickaxe,axe,shovel,hoe,bow,helmet,chestplate,leggings,boots}`,
 `mutagenic_meal`, `chimera_stew`, `hydra_feast`, `collar`, `collar_bell`, `collar_pendant`, `collar_totem`, `collar_bulwark`,
-`collar_fury`, `collar_vitality`, `collar_wind`, `wyrmseeker_amulet`, `adoption_papers`,
+`collar_fury`, `collar_vitality`, `collar_wind`, `wyrmseeker_amulet`, `greater_wyrmseeker_amulet`, `adoption_papers`,
 `transcendence_alloy_{magma,permafrost,storm,decay,ether,abyssal,phyrexian,hollow,tornado,void}_{blend,ingot,sword,pickaxe,axe,shovel,hoe,helmet,chestplate,leggings,boots}`,
 + item de cada bloco.
 Dragão de sculk: `dragonscales_<s>`, `dragonegg_<s>`, `armor_<s>_{helmet,chestplate,leggings,boots}` para

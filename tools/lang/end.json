@@ -246,5 +246,21 @@
   "item.poisondragons.wyrmseeker_amulet.unmuted": [
     "Sound on",
     "Som ligado"
+  ],
+  "item.poisondragons.greater_wyrmseeker_amulet": [
+    "Greater Wyrmseeker Amulet",
+    "Amuleto Farejador Maior"
+  ],
+  "item.poisondragons.greater_wyrmseeker_amulet.desc_0": [
+    "Wear it as a necklace or hold it in the off hand",
+    "Use no slot de colar ou na segunda mão"
+  ],
+  "item.poisondragons.greater_wyrmseeker_amulet.desc_1": [
+    "Seeks wild stage 4 and 5 dragons up to 750 blocks away, even where no one has been",
+    "Procura dragões selvagens de nível 4 e 5 a até 750 blocos, mesmo onde ninguém esteve"
+  ],
+  "item.poisondragons.greater_wyrmseeker_amulet.desc_2": [
+    "Chimes toward the nearest one and outlines it up close. Sneak and right-click to mute",
+    "Tine na direção do mais próximo e o contorna de perto. Agachado, clique direito para silenciar"
   ]
 }

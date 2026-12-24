@@ -20,9 +20,18 @@ public final class PDConfig {
     public static final ForgeConfigSpec.BooleanValue BREATH_SPREADS_SCULK;
 
     // Ninhos
-    public static final ForgeConfigSpec.BooleanValue GENERATE_ROOSTS;
+    /** Os ninhos de superfície de um dragão. */
+    public record Roost(ForgeConfigSpec.BooleanValue enabled, ForgeConfigSpec.IntValue chance) {
+    }
+
+    public static final Roost POISON_ROOST;
+    public static final Roost SCULK_ROOST;
+    public static final Roost WATER_ROOST;
+    public static final Roost BACTERIA_ROOST;
+    public static final Roost GHOST_ROOST;
+    public static final Roost WIND_ROOST;
+    public static final Roost END_ROOST;
     public static final ForgeConfigSpec.BooleanValue GENERATE_CAVES;
-    public static final ForgeConfigSpec.IntValue ROOST_CHANCE;
     public static final ForgeConfigSpec.IntValue CAVE_CHANCE;
     public static final ForgeConfigSpec.BooleanValue GENERATE_SCULK_CAVES;
     public static final ForgeConfigSpec.IntValue SCULK_CAVE_CHANCE;
@@ -93,6 +102,8 @@ public final class PDConfig {
     // Dragão de end
     public static final ForgeConfigSpec.IntValue AMULET_RANGE;
     public static final ForgeConfigSpec.IntValue AMULET_GLOW_RANGE;
+    public static final ForgeConfigSpec.IntValue GREATER_AMULET_RANGE;
+    public static final ForgeConfigSpec.BooleanValue GREATER_AMULET_SCOUTS;
     public static final ForgeConfigSpec.DoubleValue END_BREATH_DAMAGE;
     public static final ForgeConfigSpec.BooleanValue END_BREATH_CLOUDS;
     public static final ForgeConfigSpec.BooleanValue GENERATE_END_CAVES;
@@ -238,6 +249,11 @@ public final class PDConfig {
                 .defineInRange("amuletRange", 256, 16, 2048);
         AMULET_GLOW_RANGE = b.comment("A esta distância (blocos) o amuleto contorna o dragão por 5 segundos (0 desliga).")
                 .defineInRange("amuletGlowRange", 40, 0, 128);
+        GREATER_AMULET_RANGE = b.comment("Até quantos blocos o Amuleto Farejador Maior procura dragões selvagens de estágio 4 e 5.")
+                .defineInRange("greaterAmuletRange", 750, 16, 2048);
+        GREATER_AMULET_SCOUTS = b.comment("O Amuleto Farejador Maior também acha cavernas em terreno que ninguém visitou: ele calcula onde podem estar e gera,",
+                        "uma por vez, só o lugar da mais próxima. Falso: só sente dragões de lugares já visitados.")
+                .define("greaterAmuletScouts", true);
         b.pop();
 
         b.push("end_dragon");
@@ -253,12 +269,24 @@ public final class PDConfig {
         b.pop();
 
         b.push("nests");
-        GENERATE_ROOSTS = b.comment("Gerar poleiros de dragão de veneno na superfície (pântanos, selvas, manguezais).")
-                .define("generateRoosts", true);
+        String oneIn = "1 em N chunks candidatos ganha um ninho de superfície (maior = mais raro).";
+        POISON_ROOST = new Roost(b.comment("Gerar ninhos de superfície do dragão de veneno, com um dragão de estágio 3 (pântanos, selvas, manguezais).")
+                .define("generateRoosts", true), b.comment(oneIn).defineInRange("roostChance", 360, 1, 100000));
+        SCULK_ROOST = new Roost(b.comment("O mesmo para o dragão de sculk, na superfície acima da Deep Dark.")
+                .define("generateSculkRoosts", true), b.comment(oneIn).defineInRange("sculkRoostChance", 120, 1, 100000));
+        WATER_ROOST = new Roost(b.comment("O mesmo para o dragão de água: ilhotas no mar, e praias.")
+                .define("generateWaterRoosts", true), b.comment(oneIn).defineInRange("waterRoostChance", 360, 1, 100000));
+        BACTERIA_ROOST = new Roost(b.comment("O mesmo para o dragão de bactéria.")
+                .define("generateBacteriaRoosts", true), b.comment(oneIn).defineInRange("bacteriaRoostChance", 360, 1, 100000));
+        GHOST_ROOST = new Roost(b.comment("O mesmo para o dragão fantasma.")
+                .define("generateGhostRoosts", true), b.comment(oneIn).defineInRange("ghostRoostChance", 360, 1, 100000));
+        WIND_ROOST = new Roost(b.comment("O mesmo para o dragão dos ventos.")
+                .define("generateWindRoosts", true), b.comment(oneIn).defineInRange("windRoostChance", 360, 1, 100000));
+        END_ROOST = new Roost(b.comment("O mesmo para o dragão do End, ao lado de estruturas abandonadas.")
+                .define("generateEndRoosts", true), b.comment("1 em N estruturas abandonadas tem um ninho de superfície por perto (maior = mais raro).")
+                .defineInRange("endRoostChance", 4, 1, 100000));
         GENERATE_CAVES = b.comment("Gerar cavernas de dragão de veneno no subsolo dos mesmos biomas.")
                 .define("generateCaves", true);
-        ROOST_CHANCE = b.comment("1 em N chunks candidatos ganha um poleiro (maior = mais raro).")
-                .defineInRange("roostChance", 360, 1, 100000);
         CAVE_CHANCE = b.comment("1 em N chunks candidatos ganha uma caverna (maior = mais raro).")
                 .defineInRange("caveChance", 260, 1, 100000);
         GENERATE_SCULK_CAVES = b.comment("Gerar cavernas de dragão de sculk na Deep Dark (nunca dentro de uma Cidade Ancestral).")

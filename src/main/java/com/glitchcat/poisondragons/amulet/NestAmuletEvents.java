@@ -62,14 +62,19 @@ public final class NestAmuletEvents {
         if (!(player.level() instanceof ServerLevel level) || player.isSpectator()) {
             return null;
         }
+        ItemStack amulet = ItemNestAmulet.worn(player);
+        boolean greater = ItemNestAmulet.isGreater(amulet);
+        int range = greater ? PDConfig.GREATER_AMULET_RANGE.get() : PDConfig.AMULET_RANGE.get();
+        NestTracker.Found found = amulet.isEmpty() ? null
+                : NestTracker.of(level).nearest(level, player.position(), range, greater ? NestTracker.YOUNGER_STAGE : NestTracker.STAGE);
+        if (greater && PDConfig.GREATER_AMULET_SCOUTS.get()) {
+            NestScout.of(level).look(level, player.position(), range, found == null ? range : found.distance());
+        }
         State state = STATES.computeIfAbsent(player, p -> new State());
         long now = level.getGameTime();
         if (now < state.nextPing) {
             return null;
         }
-        ItemStack amulet = ItemNestAmulet.worn(player);
-        int range = PDConfig.AMULET_RANGE.get();
-        NestTracker.Found found = amulet.isEmpty() ? null : NestTracker.of(level).nearest(level, player.position(), range);
         if (found == null) {
             state.nextPing = now + 20;
             return null;

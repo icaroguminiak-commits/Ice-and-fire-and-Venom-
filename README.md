@@ -9,7 +9,8 @@ personalities, and a transcended form for every species. In-game text is availab
 ## Como o mod funciona
 
 1. **Encontre um dragão.** Cada espécie faz ninho num lugar: o de veneno e o de água em seus biomas, o de sculk na Deep Dark, o do
-   End ao lado de estruturas abandonadas. O **Amuleto Farejador** aponta os maiores.
+   End ao lado de estruturas abandonadas. Na superfície há dragões de estágio 3; nas
+   cavernas, de 4 e 5, que o **Amuleto Farejador** aponta.
 2. **Dome ou choque um ovo.** Cada ovo choca de um jeito, conforme o elemento.
 3. **Crie o laço.** Carinho, comida e viagens juntos sobem a **amizade**. Cada dragão tem temperamento e **manias** próprias:
    saudoso, caseiro, dorminhoco, companheiro, territorialista, tímido, guloso, explorador ou protetor.
@@ -51,7 +52,9 @@ O [GUIA.md](GUIA.md) explica tudo em detalhe: receitas, chances, comandos e opç
   variantes (vazio, pedra do End, púrpura, pérola), a baforada, as nuvens e a bola do Ender Dragon, Toque do Vazio, e ninhos só
   ao lado de estruturas abandonadas do mundo normal, sem encostar nelas.
 - **Amuleto Farejador** (slot de colar do Curios, opcional, ou segunda mão): tine na direção do dragão selvagem de nível 5 mais
-  próximo e o contorna através das paredes quando está perto.
+  próximo e o contorna através das paredes quando está perto. O **maior** procura os de nível 4 e 5 a até 750 blocos, também em
+  terreno que ninguém visitou.
+- **Dois ninhos por dragão**: caverna (estágio 4 ou 5) e ninho de superfície (estágio 3), cada um com o material e o tesouro do elemento.
 - **Categorias genéticas** Alfa, Tau, Gama e Ômega em qualquer dragão: maiores, mais fortes, mais perto de transcender, com aura
   nos olhos, espinhos, asas e cauda próprios; e a mutação **Asas de Titã**, que voa 80% mais rápido.
 - **Manias** herdadas dos pais (há até quem durma enrolado em volta de você e o leve pela gola para o ninho), e o **Termo de Adoção**, para dar um dragão a outro jogador.
@@ -82,7 +85,7 @@ O [GUIA.md](GUIA.md) explica tudo em detalhe: receitas, chances, comandos e opç
 - **Liga da Transcendência**: netherita + aço dracônico + coração de dragão, forjada com o sopro de um dragão transcendido;
   uma por forma, com ferramentas e armadura acima do aço dracônico e da netherita, à prova de fogo.
 - Ninhos em **biomas de outros mods** (Oh The Biomes We've Gone, Biomes O' Plenty, Terralith, Regions Unexplored,
-  Alex's Caves) pelas tags de convenção.
+  Alex's Caves, Aether, Aether Redux) pelas tags de convenção e por nome.
 
 - Autor: GlitchCat
 - Minecraft 1.20.1, Forge 47.4.10, Java 17; depende do Ice and Fire 2.1.13 e do Citadel

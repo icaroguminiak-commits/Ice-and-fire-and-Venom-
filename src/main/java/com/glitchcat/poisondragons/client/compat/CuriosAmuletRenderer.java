@@ -20,6 +20,7 @@ import top.theillusivec4.curios.api.client.ICurioRenderer;
 public final class CuriosAmuletRenderer implements ICurioRenderer {
     public static void register() {
         CuriosRendererRegistry.register(PDItems.WYRMSEEKER_AMULET.get(), CuriosAmuletRenderer::new);
+        CuriosRendererRegistry.register(PDItems.GREATER_WYRMSEEKER_AMULET.get(), CuriosAmuletRenderer::new);
     }
 
     @Override

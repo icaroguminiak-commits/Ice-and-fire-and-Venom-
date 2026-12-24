@@ -1,6 +1,7 @@
 package com.glitchcat.poisondragons.registry;
 
 import com.glitchcat.poisondragons.PoisonDragons;
+import com.glitchcat.poisondragons.world.WorldGenElementRoost;
 import com.glitchcat.poisondragons.world.WorldGenPoisonDragonCave;
 import com.glitchcat.poisondragons.world.WorldGenPoisonDragonRoosts;
 import com.glitchcat.poisondragons.world.WorldGenSculkDragonCave;
@@ -38,6 +39,13 @@ public final class PDFeatures {
             () -> new WorldGenWindDragonCave(NoneFeatureConfiguration.CODEC));
     public static final RegistryObject<Feature<NoneFeatureConfiguration>> END_DRAGON_CAVE = FEATURES.register("end_dragon_cave",
             () -> new WorldGenEndDragonCave(NoneFeatureConfiguration.CODEC));
+
+    public static final RegistryObject<Feature<NoneFeatureConfiguration>> SCULK_DRAGON_ROOST = FEATURES.register("sculk_dragon_roost", WorldGenElementRoost::sculk);
+    public static final RegistryObject<Feature<NoneFeatureConfiguration>> WATER_DRAGON_ROOST = FEATURES.register("water_dragon_roost", WorldGenElementRoost::water);
+    public static final RegistryObject<Feature<NoneFeatureConfiguration>> BACTERIA_DRAGON_ROOST = FEATURES.register("bacteria_dragon_roost", WorldGenElementRoost::bacteria);
+    public static final RegistryObject<Feature<NoneFeatureConfiguration>> GHOST_DRAGON_ROOST = FEATURES.register("ghost_dragon_roost", WorldGenElementRoost::ghost);
+    public static final RegistryObject<Feature<NoneFeatureConfiguration>> WIND_DRAGON_ROOST = FEATURES.register("wind_dragon_roost", WorldGenElementRoost::wind);
+    public static final RegistryObject<Feature<NoneFeatureConfiguration>> END_DRAGON_ROOST = FEATURES.register("end_dragon_roost", WorldGenElementRoost::end);
 
     private PDFeatures() {
     }

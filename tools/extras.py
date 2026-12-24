@@ -218,7 +218,10 @@ def dragao(e, write, iaf, r, tag, armadura, tags_armadura):
             pool['entries'].append({'type': 'item', 'name': m(i + '_dragon_blood'), 'weight': 2})
         write('%s/loot_tables/chests/%s.json' % (MOD, nome), t)
 
+    gerar_dados.bau_poleiro(i, base, e['caverna'].get('trocar_loot', {}))
+
     # mundo
+    gerar_dados.poleiro(i, '#%s:has_%s_dragon_nests' % (MOD, i))
     feature = i + '_dragon_cave'
     write('%s/tags/worldgen/biome/has_%s_dragon_nests.json' % (MOD, i), {'replace': False, 'values': e['biomas']})
     write('%s/worldgen/configured_feature/%s.json' % (MOD, feature), {'type': m(feature), 'config': {}})

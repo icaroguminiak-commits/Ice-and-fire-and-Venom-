@@ -10,7 +10,9 @@ import net.minecraft.util.Mth;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.WorldGenLevel;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
 
 import java.util.HashSet;
@@ -27,6 +29,21 @@ public abstract class WorldGenNestCave extends WorldGenDragonCave {
 
     protected WorldGenNestCave(Codec<NoneFeatureConfiguration> codec) {
         super(codec);
+    }
+
+    /** A altura da caverna, bem abaixo do chão. Numa dimensão de ilhas flutuantes, onde não há fundo, ela fica pendurada sob a ilha. */
+    protected static int nestFloor(WorldGenLevel level, BlockPos origin, RandomSource random) {
+        int floor = 40;
+        for (int x = 0; x < 20; x++) {
+            for (int z = 0; z < 20; z++) {
+                floor = Math.min(floor, level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, origin.getX() + x, origin.getZ() + z));
+            }
+        }
+        floor -= 20 + random.nextInt(30);
+        if (floor < level.getMinBuildHeight() + 20 && level.getMinBuildHeight() >= 0 && level.dimensionType().hasSkyLight()) {
+            return level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, origin.getX() + 8, origin.getZ() + 8) - 20;
+        }
+        return floor;
     }
 
     @Override
