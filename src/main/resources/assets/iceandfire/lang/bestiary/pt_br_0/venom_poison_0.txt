@@ -1,0 +1,39 @@
+<image><venom_poison.png 24 85 0 0 150 122 1>
+<item><poisondragons:emerald_pile 0 196 60 0.625>
+<item><poisondragons:emerald_nugget 0 216 60 0.625>
+<item><poisondragons:poison_lily 0 236 60 0.625>
+<item><poisondragons:blighted_grass 0 256 60 0.625>
+Os moradores me avisaram da
+névoa verde. Quem a sopra é um
+primo do dragão de raio tomado
+pelo próprio pântano: musgo pende
+das asas e cogumelos brotam do
+dorso.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Procure-o em pântanos,
+manguezais e selvas. O ninho é uma
+clareira de chão contaminado, e a
+caverna tem minério de esmeralda.
+No lugar do ouro, ele junta pepitas
+de esmeralda.
+
+
+
+Caça ao anoitecer e à noite, e a
+chuva também o acorda. Nos dias
+secos ele dorme, e essa é a hora
+de chegar perto. Procure lírios
+venenosos: crescem onde ele vive.

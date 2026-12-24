@@ -70,6 +70,7 @@ import net.minecraftforge.fml.common.Mod;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Locale;
 import java.util.function.Consumer;
 import java.util.function.Supplier;
 import com.glitchcat.poisondragons.entity.WaterVariant;
@@ -993,6 +994,50 @@ public final class Showcase {
                     pose(dragon(p, ascendedType(form), v, 14 - v * 9, 25, 52, g), 150F);
                 }
             });
+        }
+        // ---- ilustrações do bestiário: as quatro cores de cada espécie e as dez formas, de perfil, no preto e no branco
+        for (int group = 0; group < 10; group++) {
+            int k = group;
+            String name = "livro_" + (k < 7 ? ModDragon.values()[k].id : "formas" + (k - 7));
+            shot(name, 70, 60, p -> {
+                aim(p, 6, 0.5, 3, 30);
+                for (int i = 0; i < 4; i++) {
+                    EntityDragonBase d;
+                    if (k < 7) {
+                        Ascension form = Ascension.values()[k + 3];
+                        d = dragon(p, ascendedType(form), i, -18 + i * 12, 34, 60, null);
+                    } else if ((k - 7) * 4 + i < Ascension.values().length) {
+                        Ascension form = Ascension.values()[(k - 7) * 4 + i];
+                        DragonGenome g = com.glitchcat.poisondragons.genetics.WildGenomes.create(form.type, 0, net.minecraft.util.RandomSource.create(77));
+                        g.ascendedVariant = 0;
+                        g.ascendedAt = 1L;
+                        g.expressed = true;
+                        g.invalidate();
+                        d = dragon(p, ascendedType(form), 0, -18 + i * 12, 34, 60, g);
+                    } else {
+                        continue;
+                    }
+                    hover(d, 0F);
+                }
+            });
+            step(name + "_preto", null, false, 6, NONE, NONE, () -> Minecraft.getInstance().setScreen(new BookPortraits(false, 2, 2)));
+            step(name + "_white", null, false, 6, NONE, NONE, () -> Minecraft.getInstance().setScreen(new BookPortraits(true, 2, 2)));
+            step(name + "_volta", null, false, 2, NONE, NONE, () -> Minecraft.getInstance().setScreen(null));
+        }
+        // ---- o bestiário do Ice and Fire com os capítulos do mod: índice e todas as páginas
+        for (String lang : new String[]{"en_us", "pt_br"}) {
+            for (int i = 2; i < 5; i++) {
+                int page = i;
+                step("bestiario_" + lang + "_indice_" + i, null, false, 5, NONE, NONE, () -> BookPages.open(null, page, lang));
+            }
+            for (com.glitchcat.poisondragons.registry.PDBestiary chapter : com.glitchcat.poisondragons.registry.PDBestiary.values()) {
+                for (int i = 0; i <= chapter.lastPage; i++) {
+                    int page = i;
+                    step("bestiario_" + lang + "_" + chapter.name().toLowerCase(Locale.ROOT) + "_" + i, null, false, 5, NONE, NONE,
+                            () -> BookPages.open(chapter, page, lang));
+                }
+            }
+            step("bestiario_" + lang + "_volta", null, false, 2, NONE, NONE, BookPages::close);
         }
         shot("vazio_costas", 70, 50, p -> {
             aim(p, 7, 0.5, 2.5, 18);

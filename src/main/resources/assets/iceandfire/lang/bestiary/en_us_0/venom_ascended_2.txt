@@ -1,0 +1,38 @@
+<image><venom_forms_0.png 63 37 170 128 150 122 0.72>
+<image><venom_forms_0.png 332 24 340 128 150 122 0.72>
+
+
+
+
+
+
+
+
+
+
+‌              Ether (sculk)
+
+Ether Corruption, in 5 levels;
+nobody is immune. The charge is a
+black sphere that swallows all. It
+vanishes and reappears.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+‌            Abyssal (water)
+
+The pressure of the deep: slow,
+blind and breathless, even on land.
+The charge is a whirlpool. Heals in
+water and rain.

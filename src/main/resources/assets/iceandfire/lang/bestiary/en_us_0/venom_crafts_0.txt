@@ -1,0 +1,65 @@
+<image><drawings_0.png 13 86 389 1 50 50 1.1>
+<item><poisondragons:dragonscales_jade 0 23 123 0.4>
+<item><poisondragons:dragonscales_jade 0 45 123 0.4>
+<item><poisondragons:dragonscales_jade 0 67 123 0.4>
+<item><poisondragons:dragonscales_jade 0 23 145 0.4>
+<item><poisondragons:dragonscales_jade 0 67 145 0.4>
+<item><poisondragons:armor_jade_helmet 0 65 101 0.5625>
+<image><drawings_0.png 92 86 389 1 50 50 1.1>
+<item><poisondragons:dragonscales_jade 0 131 123 0.4>
+<item><poisondragons:dragonscales_jade 0 175 123 0.4>
+<item><poisondragons:dragonscales_jade 0 131 145 0.4>
+<item><poisondragons:dragonscales_jade 0 153 145 0.4>
+<item><poisondragons:dragonscales_jade 0 175 145 0.4>
+<item><poisondragons:dragonscales_jade 0 131 167 0.4>
+<item><poisondragons:dragonscales_jade 0 153 167 0.4>
+<item><poisondragons:dragonscales_jade 0 175 167 0.4>
+<item><poisondragons:armor_jade_chestplate 0 143 101 0.5625>
+<image><drawings_0.png 189 35 389 1 50 50 1.1>
+<item><poisondragons:dragonscales_jade 0 264 52 0.4>
+<item><poisondragons:dragonscales_jade 0 286 52 0.4>
+<item><poisondragons:dragonscales_jade 0 308 52 0.4>
+<item><poisondragons:dragonscales_jade 0 264 74 0.4>
+<item><poisondragons:dragonscales_jade 0 308 74 0.4>
+<item><poisondragons:dragonscales_jade 0 264 96 0.4>
+<item><poisondragons:dragonscales_jade 0 308 96 0.4>
+<item><poisondragons:armor_jade_leggings 0 237 50 0.5625>
+<image><drawings_0.png 268 35 389 1 50 50 1.1>
+<item><poisondragons:dragonscales_jade 0 373 52 0.4>
+<item><poisondragons:dragonscales_jade 0 417 52 0.4>
+<item><poisondragons:dragonscales_jade 0 373 74 0.4>
+<item><poisondragons:dragonscales_jade 0 417 74 0.4>
+<item><poisondragons:armor_jade_boots 0 315 50 0.5625>
+Scales are worked like any plate.
+Nine make a block, and the block
+gives them back. Every color of
+every dragon has an armor.
+
+Jade Dragon       Jade Dragon
+Scale Helmet        Scale Chestplate
+
+
+
+
+
+
+
+
+
+
+
+
+
+Jade Dragon       Jade Dragon
+Scale Leggings    Scale Boots
+
+
+
+
+
+
+
+The full set halves the harm of
+that dragon or makes you immune
+to its effect. Armor trims fit on it,
+on dragonsteel and on the alloys.

@@ -1,0 +1,68 @@
+<image><drawings_0.png 13 52 389 1 50 50 1.1>
+<item><poisondragons:collar 0 23 98 0.4>
+<item><minecraft:totem_of_undying 0 45 98 0.4>
+<item><poisondragons:collar_totem 0 65 67 0.5625>
+<image><drawings_0.png 92 52 389 1 50 50 1.1>
+<item><poisondragons:collar 0 131 76 0.4>
+<item><minecraft:shield 0 153 76 0.4>
+<item><minecraft:diamond 0 131 98 0.4>
+<item><minecraft:diamond 0 153 98 0.4>
+<item><poisondragons:collar_bulwark 0 143 67 0.5625>
+<image><drawings_0.png 189 35 389 1 50 50 1.1>
+<item><poisondragons:collar 0 264 52 0.4>
+<item><iceandfire:troll_tusk 0 286 52 0.4>
+<item><minecraft:blaze_powder 0 264 74 0.4>
+<item><minecraft:blaze_powder 0 286 74 0.4>
+<item><poisondragons:collar_fury 0 237 50 0.5625>
+<image><drawings_0.png 268 35 389 1 50 50 1.1>
+<item><poisondragons:collar 0 373 52 0.4>
+<item><minecraft:golden_apple 0 395 52 0.4>
+<item><minecraft:glistering_melon_slice 0 373 74 0.4>
+<item><minecraft:glistering_melon_slice 0 395 74 0.4>
+<item><poisondragons:collar_vitality 0 315 50 0.5625>
+<image><drawings_0.png 189 103 389 1 50 50 1.1>
+<item><poisondragons:collar 0 264 146 0.4>
+<item><iceandfire:amphithere_feather 0 286 146 0.4>
+<item><iceandfire:amphithere_feather 0 264 168 0.4>
+<item><minecraft:phantom_membrane 0 286 168 0.4>
+<item><poisondragons:collar_wind 0 237 117 0.5625>
+Estes outros fazem mais:
+
+Colar do Totem    Colar Baluarte
+
+
+
+
+
+
+
+Totem: salva da morte uma vez, e o
+pingente quebra. Baluarte: 8 de
+armadura e 4 de resistência.
+
+
+
+
+
+
+
+Colar da Fúria     Colar da
+‌                       Vitalidade
+
+
+
+
+
+
+
+Colar do Vento
+
+
+
+
+
+
+
+Fúria: 25% mais ataque. Vitalidade:
+25% mais vida. Vento: 15% mais
+rápido.

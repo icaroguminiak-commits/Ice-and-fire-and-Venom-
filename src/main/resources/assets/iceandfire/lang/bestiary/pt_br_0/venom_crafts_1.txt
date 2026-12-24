@@ -1,0 +1,64 @@
+<image><drawings_0.png 13 95 389 1 50 50 1.1>
+<item><minecraft:emerald 0 45 135 0.4>
+<item><minecraft:emerald 0 45 157 0.4>
+<item><minecraft:stick 0 45 179 0.4>
+<item><poisondragons:emerald_sword 0 65 109 0.5625>
+<image><drawings_0.png 92 95 389 1 50 50 1.1>
+<item><minecraft:emerald 0 153 135 0.4>
+<item><minecraft:string 0 175 135 0.4>
+<item><minecraft:emerald 0 131 157 0.4>
+<item><minecraft:string 0 175 157 0.4>
+<item><minecraft:emerald 0 153 179 0.4>
+<item><minecraft:string 0 175 179 0.4>
+<item><poisondragons:emerald_bow 0 143 109 0.5625>
+<image><drawings_0.png 189 35 389 1 50 50 1.1>
+<item><minecraft:emerald 0 264 52 0.4>
+<item><minecraft:emerald 0 286 52 0.4>
+<item><minecraft:emerald 0 308 52 0.4>
+<item><minecraft:stick 0 286 74 0.4>
+<item><minecraft:stick 0 286 96 0.4>
+<item><poisondragons:emerald_pickaxe 0 237 50 0.5625>
+<image><drawings_0.png 268 35 389 1 50 50 1.1>
+<item><minecraft:emerald 0 373 52 0.4>
+<item><minecraft:emerald 0 417 52 0.4>
+<item><minecraft:emerald 0 373 74 0.4>
+<item><minecraft:emerald 0 395 74 0.4>
+<item><minecraft:emerald 0 417 74 0.4>
+<item><minecraft:emerald 0 373 96 0.4>
+<item><minecraft:emerald 0 395 96 0.4>
+<item><minecraft:emerald 0 417 96 0.4>
+<item><poisondragons:emerald_chestplate 0 315 50 0.5625>
+Com os tesouros do dragão de
+veneno aprendi a trabalhar a
+esmeralda. Uma esmeralda dá nove
+pepitas, e duas pepitas fazem uma
+camada de tesouro.
+
+Espada de          Arco de
+Esmeralda          Esmeralda
+
+
+
+
+
+
+
+
+
+
+
+
+Picareta de        Peitoral de
+Esmeralda          Esmeralda
+
+
+
+
+
+
+
+As ferramentas valem as de
+diamante e cavam mais rápido. O
+arco puxa mais depressa. Quem
+veste a armadura completa é
+recebido como Herói da Vila.

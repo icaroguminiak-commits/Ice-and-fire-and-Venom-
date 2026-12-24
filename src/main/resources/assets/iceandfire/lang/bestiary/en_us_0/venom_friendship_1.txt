@@ -1,0 +1,43 @@
+<image><drawings_0.png 189 78 389 1 50 50 1.1>
+<item><minecraft:paper 0 264 111 0.4>
+<item><minecraft:ink_sac 0 286 111 0.4>
+<item><minecraft:gold_nugget 0 264 133 0.4>
+<item><minecraft:string 0 286 133 0.4>
+<item><poisondragons:adoption_papers 0 237 92 0.5625>
+Each dragon has a temper,
+inherited from its parents:
+aggressive, calm, curious, timid,
+sleepy, playful, needy, jealous,
+grumpy or excited.
+
+Stay still near a friend and it may
+come to nuzzle or lick you, bring a
+gift, invite you to play, curl up
+beside you or open a wing over
+you in the rain. A watchful one
+guards your bed at night.
+
+
+
+
+
+
+
+
+A dragon can also be given away.
+Sign the papers by using them on it,
+hand them over, and let the other
+person use them on the same
+dragon.
+
+Adoption Papers
+
+
+
+
+
+
+
+It must be past stage 1 and have
+at most 60% friendship with you.
+Beyond that, it will not leave.

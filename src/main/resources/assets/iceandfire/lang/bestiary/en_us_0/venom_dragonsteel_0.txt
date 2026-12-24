@@ -1,0 +1,61 @@
+<image><drawings_0.png 13 95 389 1 50 50 1.1>
+<item><poisondragons:dragonscale_jade 0 23 135 0.4>
+<item><minecraft:stone_bricks 0 45 135 0.4>
+<item><poisondragons:dragonscale_jade 0 67 135 0.4>
+<item><minecraft:stone_bricks 0 23 157 0.4>
+<item><poisondragons:dragonscale_jade 0 45 157 0.4>
+<item><minecraft:stone_bricks 0 67 157 0.4>
+<item><poisondragons:dragonscale_jade 0 23 179 0.4>
+<item><minecraft:stone_bricks 0 45 179 0.4>
+<item><poisondragons:dragonscale_jade 0 67 179 0.4>
+<item><poisondragons:dragonforge_poison_brick 0 65 109 0.5625>
+<image><drawings_0.png 92 95 389 1 50 50 1.1>
+<item><poisondragons:dragonforge_poison_brick 0 131 135 0.4>
+<item><poisondragons:dragonforge_poison_brick 0 153 135 0.4>
+<item><poisondragons:dragonforge_poison_brick 0 175 135 0.4>
+<item><poisondragons:dragonforge_poison_brick 0 131 157 0.4>
+<item><poisondragons:poison_dragon_heart 0 153 157 0.4>
+<item><poisondragons:dragonforge_poison_brick 0 175 157 0.4>
+<item><poisondragons:dragonforge_poison_brick 0 131 179 0.4>
+<item><poisondragons:dragonforge_poison_brick 0 153 179 0.4>
+<item><poisondragons:dragonforge_poison_brick 0 175 179 0.4>
+<item><poisondragons:dragonforge_poison_core_disabled 0 143 109 0.5625>
+<image><drawings_0.png 189 35 389 1 50 50 1.1>
+<item><poisondragons:dragonforge_poison_brick 0 264 52 0.4>
+<item><minecraft:iron_ingot 0 286 52 0.4>
+<item><poisondragons:dragonforge_poison_brick 0 308 52 0.4>
+<item><minecraft:iron_ingot 0 264 74 0.4>
+<item><minecraft:iron_ingot 0 308 74 0.4>
+<item><poisondragons:dragonforge_poison_brick 0 264 96 0.4>
+<item><minecraft:iron_ingot 0 286 96 0.4>
+<item><poisondragons:dragonforge_poison_brick 0 308 96 0.4>
+<item><poisondragons:dragonforge_poison_input 0 237 50 0.5625>
+Each new dragon has a forge and
+a steel of its own. I draw the
+poison one; for the others, only
+the scales, the heart and the blood
+change.
+
+Poison Dragon     Poison Dragon
+Forge Brick        Forge Core
+
+
+
+
+
+
+
+
+
+
+
+
+Poison Dragon
+Forge Input
+
+
+
+
+
+
+

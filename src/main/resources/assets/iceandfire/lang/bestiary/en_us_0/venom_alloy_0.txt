@@ -1,0 +1,45 @@
+<image><drawings_0.png 13 129 389 1 50 50 1.1>
+<item><minecraft:netherite_ingot 0 23 204 0.4>
+<item><iceandfire:dragonsteel_fire_ingot 0 45 204 0.4>
+<item><poisondragons:transcendence_alloy_magma_blend 0 65 143 0.5625>
+<image><drawings_0.png 92 129 389 1 50 50 1.1>
+<item><minecraft:netherite_ingot 0 131 204 0.4>
+<item><poisondragons:dragonsteel_poison_ingot 0 153 204 0.4>
+<item><poisondragons:transcendence_alloy_decay_blend 0 143 143 0.5625>
+<item><poisondragons:transcendence_alloy_magma_blend 0 171 60 0.625>
+<item><iceandfire:fire_dragon_heart 0 198 60 0.625>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 226 60 0.625>
+The Transcendence Alloy: a metal
+above netherite and dragonsteel,
+with the virtues of both. There is
+one for each form.
+
+First, the blend
+
+Join a netherite ingot and a
+dragonsteel ingot of the element.
+
+Magma Alloy        Decay Alloy
+Blend                Blend
+
+
+
+
+
+
+
+
+Then, the forge
+
+In the dragonforge of the element,
+place the blend and, instead of
+blood, the heart of a dragon of
+that element.
+
+‌        +       =
+
+It melts only while a transcended
+dragon of that form, within 32
+blocks, breathes on the forge. A
+common one lights the fire, but the
+blend will not yield.

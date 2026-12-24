@@ -1,0 +1,40 @@
+<item><minecraft:quartz 0 176 97 0.625>
+<item><minecraft:amethyst_shard 0 196 97 0.625>
+<item><minecraft:copper_ingot 0 216 97 0.625>
+<item><minecraft:gold_ingot 0 236 97 0.625>
+<item><minecraft:diamond 0 256 97 0.625>
+<item><minecraft:netherite_scrap 0 276 97 0.625>
+Couro
+
+Pelagem: recessiva. 1 de armadura,
+e o frio não a congela.
+
+Plumagem: recessiva. 8% mais rápido
+no ar. Pelo e penas juntos fazem
+penugem.
+
+Escamas de sculk: recessivas. 2 de
+armadura, e pulsam.
+
+Cromado: recessivo. Metal
+espelhado, 4 de armadura, um
+pouco mais lento.
+
+Luminoso: uma cópia brilha fraco,
+duas iluminam.
+
+
+Chifres e ossos
+
+Chifres: clássicos, de cabra,
+espinhos, veado, galhada, alce, ou
+antenas como as do Warden.
+
+Ossos cristalizados: recessivos.
+Chifres, espinhos e garras
+crescem em minério, de quartzo e
+carvão a diamante e netherita, a
+melhor armadura de todas.
+
+
+

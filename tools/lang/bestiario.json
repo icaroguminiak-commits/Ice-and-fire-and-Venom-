@@ -1,0 +1,90 @@
+{
+  "bestiary.venom_poison": [
+    "Poison Dragon",
+    "Dragão Venenoso"
+  ],
+  "bestiary.venom_sculk": [
+    "Sculk Dragon",
+    "Dragão de Sculk"
+  ],
+  "bestiary.venom_water": [
+    "Water Dragon",
+    "Dragão de Água"
+  ],
+  "bestiary.venom_bacteria": [
+    "Bacteria Dragon",
+    "Dragão Bactéria"
+  ],
+  "bestiary.venom_ghost": [
+    "Ghost Dragon",
+    "Dragão Fantasma"
+  ],
+  "bestiary.venom_wind": [
+    "Wind Dragon",
+    "Dragão de Vento"
+  ],
+  "bestiary.venom_end": [
+    "End Dragon",
+    "Dragão do End"
+  ],
+  "bestiary.venom_nests": [
+    "Nests & Amulets",
+    "Ninhos"
+  ],
+  "bestiary.venom_elements": [
+    "The Elements",
+    "Os Elementos"
+  ],
+  "bestiary.venom_dragonsteel": [
+    "Dragonsteel",
+    "Aço Dracônico"
+  ],
+  "bestiary.venom_friendship": [
+    "Friendship",
+    "Amizade"
+  ],
+  "bestiary.venom_quirks": [
+    "Dragon Quirks",
+    "Manias"
+  ],
+  "bestiary.venom_collars": [
+    "Dragon Collars",
+    "Colares"
+  ],
+  "bestiary.venom_genetics": [
+    "Dragon Genetics",
+    "Genética"
+  ],
+  "bestiary.venom_mutations": [
+    "Mutations",
+    "Mutações"
+  ],
+  "bestiary.venom_bloodlines": [
+    "Bloodlines",
+    "Categorias"
+  ],
+  "bestiary.venom_gene_tools": [
+    "Gene Crafting",
+    "Oficina de Genes"
+  ],
+  "bestiary.venom_transcendence": [
+    "Transcendence",
+    "Transcendência"
+  ],
+  "bestiary.venom_ascended": [
+    "The Ten Forms",
+    "As Dez Formas"
+  ],
+  "bestiary.venom_alloy": [
+    "The Ten Alloys",
+    "As Dez Ligas"
+  ],
+  "bestiary.venom_crafts": [
+    "Other Crafts",
+    "Ofícios"
+  ],
+  "commands.poisondragons.bestiary": [
+    "The bestiary now has all %s chapters.",
+    "O bestiário agora tem os %s capítulos."
+  ]
+}

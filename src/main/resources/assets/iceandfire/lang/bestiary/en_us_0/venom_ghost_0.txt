@@ -1,0 +1,36 @@
+<image><venom_ghost.png 24 75 0 0 150 122 1>
+<item><poisondragons:ectoplasm_pile 0 196 52 0.625>
+<item><iceandfire:ectoplasm 0 216 52 0.625>
+<item><minecraft:soul_lantern 0 236 52 0.625>
+<item><minecraft:bone_block 0 256 52 0.625>
+Some dragons do not accept that
+they have died. Through the pale
+skin one sees the bones, and
+among them a heart of light. It
+casts no shadow.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+It haunts the ground beneath old
+growth taigas and windswept hills.
+In the roost there is soul sand,
+bone and lanterns, and in place of
+silver, heaps of ectoplasm.
+
+
+
+One arrow in four passes right
+through it. Every two layers of its
+hoard yield one ectoplasm.

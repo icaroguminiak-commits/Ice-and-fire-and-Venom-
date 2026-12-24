@@ -1,0 +1,32 @@
+<image><venom_poison.png 15 89 0 256 246 122 0.72>
+Its breath is a stream of toxic gas.
+Grass, dirt and stone turn blighted
+for a while, plants wither, and a
+cloud may linger on the ground.
+
+
+
+
+
+
+
+
+
+
+Older ones also spit a ball of
+venom that bursts into a large
+cloud.
+
+
+
+Dragon Venom
+
+Do not mistake it for common poison.
+This one can kill, and each level
+eats away 2 points of armor.
+
+A full set of its scales makes the
+wearer immune to poison and venom
+alike. Fire, water, ghosts and wind
+get the better of this dragon;
+bring a blade of one of them.

@@ -6,6 +6,7 @@
   "refmap": "poisondragons.refmap.json",
   "mixins": [
     "ChunkGeneratorAccessor",
+    "BestiaryPagesMixin",
     "ContainerDragonMixin",
     "TileEntityDragonforgeMixin",
     "DragonTypeMixin",
@@ -23,6 +24,7 @@
   "client": [
     "client.BasicEntityModelMixin",
     "client.DragonAnimatorMixin",
+    "client.GuiBestiaryMixin",
     "client.GuiDragonMixin",
     "client.HumanoidArmorLayerMixin",
     "client.HumanoidModelMixin",

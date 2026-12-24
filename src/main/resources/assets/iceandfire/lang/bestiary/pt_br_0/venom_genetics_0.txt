@@ -1,0 +1,45 @@
+<item><iceandfire:fire_stew 0 186 67 0.625>
+<item><iceandfire:frost_stew 0 206 67 0.625>
+<item><iceandfire:lightning_stew 0 226 67 0.625>
+<item><poisondragons:poison_stew 0 246 67 0.625>
+<item><poisondragons:sculk_stew 0 266 67 0.625>
+<item><poisondragons:water_stew 0 186 90 0.625>
+<item><poisondragons:bacteria_stew 0 206 90 0.625>
+<item><poisondragons:ghost_stew 0 226 90 0.625>
+<item><poisondragons:wind_stew 0 246 90 0.625>
+<item><poisondragons:end_stew 0 266 90 0.625>
+Por que dois filhotes do mesmo
+ninho saem diferentes? Anotei por
+anos, e se resume a isto: o dragão
+carrega duas cópias de cada gene,
+uma da mãe e outra do pai. Ele
+passa adiante só uma delas, ao
+acaso.
+
+Vale para toda espécie, inclusive
+fogo, gelo e raio. Os selvagens têm
+a aparência de sempre: a herança
+aparece nos que nascem de
+cruzamento.
+
+
+
+
+
+
+
+Para cruzar:
+
+Pegue um macho e uma fêmea da
+mesma espécie, os dois adultos
+(estágio 4 ou 5), e dê a cada um o
+ensopado da espécie. Eles botam
+um ovo com os genes do filhote.
+
+
+
+
+
+
+O ovo pode ser quebrado e levado:
+os genes continuam nele.

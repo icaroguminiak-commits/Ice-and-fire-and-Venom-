@@ -1,0 +1,60 @@
+<image><drawings_0.png 13 69 389 1 50 50 1.1>
+<item><poisondragons:echo_splinter 0 23 121 0.4>
+<item><poisondragons:echo_splinter 0 45 121 0.4>
+<item><poisondragons:echo_pile 0 65 84 0.5625>
+<image><drawings_0.png 92 69 389 1 50 50 1.1>
+<item><minecraft:prismarine_shard 0 131 121 0.4>
+<item><minecraft:prismarine_shard 0 153 121 0.4>
+<item><poisondragons:prismarine_pile 0 143 84 0.5625>
+<image><drawings_0.png 189 26 389 1 50 50 1.1>
+<item><minecraft:coal 0 264 62 0.4>
+<item><minecraft:coal 0 286 62 0.4>
+<item><poisondragons:coal_pile 0 237 42 0.5625>
+<image><drawings_0.png 268 26 389 1 50 50 1.1>
+<item><iceandfire:ectoplasm 0 395 62 0.4>
+<item><poisondragons:ectoplasm_pile 0 315 42 0.5625>
+<image><drawings_0.png 189 95 389 1 50 50 1.1>
+<item><minecraft:iron_nugget 0 264 135 0.4>
+<item><minecraft:iron_nugget 0 286 135 0.4>
+<item><minecraft:iron_nugget 0 264 157 0.4>
+<item><minecraft:iron_nugget 0 286 157 0.4>
+<item><poisondragons:iron_pile 0 237 109 0.5625>
+<image><drawings_0.png 268 95 389 1 50 50 1.1>
+<item><minecraft:ender_pearl 0 395 157 0.4>
+<item><poisondragons:pearl_pile 0 315 109 0.5625>
+Hoards can be made by hand as
+well, layer upon layer:
+
+Pile of Echo        Prismarine Pile
+Splinters
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Coal Pile            Ectoplasm Pile
+
+
+
+
+
+
+
+Iron Nugget Pile   Ender Pearl Pile
+
+
+
+
+
+
+

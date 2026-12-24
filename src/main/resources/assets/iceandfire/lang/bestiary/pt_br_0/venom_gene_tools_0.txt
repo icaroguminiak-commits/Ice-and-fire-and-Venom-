@@ -1,0 +1,69 @@
+<image><drawings_0.png 13 103 389 1 50 50 1.1>
+<item><minecraft:gold_ingot 0 45 146 0.4>
+<item><minecraft:gold_ingot 0 23 168 0.4>
+<item><minecraft:glass_pane 0 45 168 0.4>
+<item><minecraft:gold_ingot 0 67 168 0.4>
+<item><iceandfire:dragonbone 0 45 190 0.4>
+<item><poisondragons:lineage_lens 0 65 117 0.5625>
+<image><drawings_0.png 92 103 389 1 50 50 1.1>
+<item><minecraft:emerald 0 153 146 0.4>
+<item><minecraft:gold_ingot 0 131 168 0.4>
+<item><poisondragons:lineage_lens 0 153 168 0.4>
+<item><minecraft:gold_ingot 0 175 168 0.4>
+<item><minecraft:book 0 153 190 0.4>
+<item><poisondragons:dna_verifier 0 143 117 0.5625>
+<image><drawings_0.png 189 121 389 1 50 50 1.1>
+<item><minecraft:iron_nugget 0 308 170 0.4>
+<item><minecraft:glass_bottle 0 286 192 0.4>
+<item><minecraft:iron_ingot 0 264 214 0.4>
+<item><poisondragons:gene_syringe 0 237 134 0.5625>
+<image><drawings_0.png 268 121 389 1 50 50 1.1>
+<item><minecraft:glass 0 373 170 0.4>
+<item><poisondragons:gene_syringe 0 395 170 0.4>
+<item><minecraft:glass 0 417 170 0.4>
+<item><minecraft:gold_ingot 0 373 192 0.4>
+<item><minecraft:emerald 0 395 192 0.4>
+<item><minecraft:gold_ingot 0 417 192 0.4>
+<item><minecraft:oak_planks 0 373 214 0.4>
+<item><minecraft:oak_planks 0 395 214 0.4>
+<item><minecraft:oak_planks 0 417 214 0.4>
+<item><poisondragons:gene_bench 0 315 134 0.5625>
+Para ler o sangue são precisos
+instrumentos. A lente mostra cores,
+desenhos e pais. O verificador
+mostra cada gene, as duas cópias
+e as chances dos filhotes de um
+casal: examine um, depois o outro.
+
+Lente de            Verificador de
+Linhagem            DNA
+
+
+
+
+
+
+
+
+
+
+
+Os dois servem também para ovos.
+As mutações vêm pintadas pela
+raridade: branco, verde, azul, roxo
+e dourado.
+
+A seringa tira um gene ao acaso.
+Usada num dragão seu, põe esse
+gene no lugar de uma das duas
+cópias.
+
+Seringa Genética  Bancada
+‌                       Genética
+
+
+
+
+
+
+

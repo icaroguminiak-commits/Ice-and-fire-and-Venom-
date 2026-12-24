@@ -1,0 +1,62 @@
+<item><poisondragons:dragonegg_zephyr 0 42 44 0.625>
+<item><poisondragons:dragonegg_stainless 0 62 44 0.625>
+<item><poisondragons:dragonegg_cirrus 0 82 44 0.625>
+<item><poisondragons:dragonegg_gale 0 102 44 0.625>
+<image><drawings_0.png 13 112 389 1 50 50 1.1>
+<item><minecraft:feather 0 23 158 0.4>
+<item><minecraft:sugar 0 45 158 0.4>
+<item><minecraft:glow_berries 0 23 180 0.4>
+<item><minecraft:bowl 0 45 180 0.4>
+<item><poisondragons:wind_stew 0 65 126 0.5625>
+<item><poisondragons:wind_dragon_blood 0 186 37 0.625>
+<item><poisondragons:wind_dragon_heart 0 206 37 0.625>
+<item><poisondragons:wind_dragon_flesh 0 226 37 0.625>
+<item><poisondragons:dragonscales_zephyr 0 246 37 0.625>
+<item><poisondragons:dragon_skull_wind 0 266 37 0.625>
+<image><drawings_0.png 189 86 389 1 50 50 1.1>
+<item><iceandfire:dragonbone_sword 0 264 145 0.4>
+<item><poisondragons:wind_dragon_blood 0 286 145 0.4>
+<item><poisondragons:dragonbone_sword_wind 0 237 101 0.5625>
+<image><drawings_0.png 268 86 389 1 50 50 1.1>
+<item><poisondragons:wind_dragon_blood 0 373 123 0.4>
+<item><minecraft:ender_pearl 0 395 123 0.4>
+<item><minecraft:diamond 0 373 145 0.4>
+<item><minecraft:feather 0 395 145 0.4>
+<item><poisondragons:summoning_crystal_wind 0 315 101 0.5625>
+The egg hatches on an iron block,
+calcite, white wool or a quartz
+block, in about six minutes.
+
+
+
+A grown pair fed with this stew will
+breed:
+
+Wind Stew
+
+
+
+
+
+
+
+
+
+
+Its scales weigh almost nothing.
+Eating the flesh leaves you
+windswept: do it away from cliffs.
+
+
+
+Wind Dragonbone  Wind Summoning
+Sword                Crystal
+
+
+
+
+
+
+
+The sword leaves its victims
+windswept.

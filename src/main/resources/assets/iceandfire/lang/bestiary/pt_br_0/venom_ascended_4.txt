@@ -1,0 +1,38 @@
+<image><venom_forms_0.png 63 37 340 256 150 122 0.72>
+<image><venom_forms_1.png 332 24 0 0 150 122 0.72>
+
+
+
+
+
+
+
+
+
+
+‌            Tornado (vento)
+
+Um vórtice mais largo. A carga é um
+tornado de 9 blocos que anda
+atrás da presa. Cura-se voando,
+ou acima da altura 160.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+‌               Vazio (End)
+
+Esvazia: mais fraco e lento, até
+você esquecer com quem lutava. A
+carga abre uma poça de
+tentáculos. Cura-se no escuro.

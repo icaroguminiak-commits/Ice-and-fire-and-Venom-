@@ -1,0 +1,30 @@
+Rarity
+
+When a new mutation appears,
+chance first picks how rare it is,
+and only then which one:
+Common: 45%
+Uncommon: 27%
+Rare: 16%
+Epic: 9%
+Legendary: 3%
+
+Eight legs, nine tails, three heads
+and netherite bones are the
+legendary ones.
+
+
+
+
+
+
+Mutations also shape one another:
+fur gives a mane, feathers give a
+crest and a tail fan, chrome turns
+claws to metal, many tails grow
+thinner.
+
+A gene changes in about 1
+crossing in 20. Better food
+improves the odds; see Gene
+Crafting.

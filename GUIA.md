@@ -413,7 +413,7 @@ renascimento e estar a até 44 blocos do dragão. Se não couber no quarto, ele 
 
 Um dragão mandado **sentar** pelo cajado só faz o que alcança sem sair do lugar. Briga, voo e montaria interrompem tudo.
 Opções: `affectionGestures`, `affectionGifts`, `friendshipPerks` e `friendshipRate`. Comandos de teste (op):
-`/poisondragons friendship <dragão> <0 a 100>` e `/poisondragons affection <dragão> <gesto>`.
+`/venomdragons friendship <dragão> <0 a 100>` e `/venomdragons affection <dragão> <gesto>`.
 
 ## Colares de dragão
 
@@ -504,7 +504,7 @@ nem o nome dele. Se o dragão já tiver todas as sombras, a mais velha das outra
 **Quão raro é 1 em 409.600?** Clicando sem parar, uma tentativa por segundo, a média é de quase cinco dias seguidos. É o
 número pedido para o modpack; se quiser outro, mude `transcendChance` no arquivo de configuração (1 = sempre dá certo).
 
-Comandos de teste (op): `/poisondragons age <dragão> <dias>` muda a idade e `/poisondragons transcend <dragão> [true|false]`
+Comandos de teste (op): `/venomdragons age <dragão> <dias>` muda a idade e `/venomdragons transcend <dragão> [true|false]`
 transcende ou desfaz. No Verificador de DNA, a aba Resumo mostra a forma, o estágio e quanto falta para poder tentar.
 
 ## Ovos e filhotes
@@ -572,7 +572,7 @@ Uma escala à parte das mutações, que vale para **qualquer dragão**, os do Ic
   categoria; as comidas lendárias ajudam.
 - Se `transcendChance` for mudado na config, as chances das categorias acompanham na mesma proporção.
 
-Comando de teste (op): `/poisondragons mutate <dragão> rank <alpha|tau|gamma|omega|common>`.
+Comando de teste (op): `/venomdragons mutate <dragão> rank <alpha|tau|gamma|omega|common>`.
 
 ## Mutações
 
@@ -679,7 +679,7 @@ use no ar). A tela segue a dos menus do Minecraft, com três abas como as do inv
 - **Cruzamento:** o verificador **lembra o último dragão examinado**. Examine um e depois o parceiro: a aba mostra a chance
   de cada resultado nos filhotes do casal.
 
-Comando de teste (op): `/poisondragons genes <dragão>` e `/poisondragons mutate <dragão> <gene> <valor>`
+Comando de teste (op): `/venomdragons genes <dragão>` e `/venomdragons mutate <dragão> <gene> <valor>`
 (`wings`, `eyes`, `legs`, `tails`, `forks`, `heads`, `horns`, `horn_size`, `covering`, `chrome`, `luminous`,
 `heterochromia`, `fluorescent_eyes`, `prognathism`, `pattern`, `temperament`, `gradient`, `random`, `wild`). Em
 `covering`: `scales`, `fur`, `feathers`, `down`, `sculk`, `sculk_fur`, `sculk_feathers`.
@@ -938,6 +938,23 @@ bioluminescentes), Phyrexian (porcelana com óleo), Hollow (osso com marcas verm
 - **Espada do End:** cada golpe causa Toque do Vazio; +8 contra fogo, bactéria e vento pelo ciclo.
 - **Aço dracônico do End:** arranca o alvo pelo vazio para um ponto a poucos blocos, onde ele fica com Toque do Vazio.
 - **Carne de dragão do End:** comer causa Toque do Vazio.
+
+## Bestiário
+
+O livro do Ice and Fire ganhou 21 capítulos do mod, escritos e ilustrados no estilo dos originais, em inglês e português:
+
+- **Os sete dragões:** onde vivem, hábitos, sopro, carga, efeito, fraquezas, as quatro cores, onde o ovo choca, o ensopado de cruzar e os espólios.
+- **Criação:** Ninhos (com os amuletos), Os Elementos, Amizade, Manias e Colares.
+- **Genética:** Genética (como cruzar, dominante e recessivo, cores e desenhos), Mutações, Categorias e Oficina de Genes.
+- **Poder:** Transcendência, As Dez Formas e As Dez Ligas (como fazer a Liga da Transcendência).
+- **Ofício:** Aço Dracônico (forjas incluídas) e Ofícios (escamas, esmeralda e pilhas de tesouro). Todas as páginas de receita mostram a grade de fabricação.
+
+Os capítulos se descobrem como os outros: no atril, com manuscritos, que passam a sortear também os do mod. Um bestiário que já existe no seu
+mundo continua valendo, e os capítulos novos aparecem no atril para completar.
+
+O número de cada página foi para o pé da folha: o Ice and Fire o escrevia em cima do texto.
+
+Comando (op): `/venomdragons bestiary` escreve todos os capítulos no bestiário que você segura; sem um na mão, dá um completo.
 
 ## Kit de esmeralda
 

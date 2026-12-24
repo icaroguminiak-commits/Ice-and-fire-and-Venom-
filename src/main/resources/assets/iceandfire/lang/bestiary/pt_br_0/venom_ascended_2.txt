@@ -1,0 +1,38 @@
+<image><venom_forms_0.png 63 37 170 128 150 122 0.72>
+<image><venom_forms_0.png 332 24 340 128 150 122 0.72>
+
+
+
+
+
+
+
+
+
+
+‌              Ether (sculk)
+
+Corrupção Etérea, em 5 níveis;
+ninguém é imune. A carga é uma
+esfera negra que engole tudo. Ele
+some e reaparece.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+‌             Abissal (água)
+
+A pressão do fundo: lento, cego e
+sem ar, mesmo em terra. A carga é
+um redemoinho. Cura-se na água e
+na chuva.

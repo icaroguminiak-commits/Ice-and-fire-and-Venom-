@@ -1,0 +1,39 @@
+<item><minecraft:quartz 0 176 90 0.625>
+<item><minecraft:amethyst_shard 0 196 90 0.625>
+<item><minecraft:copper_ingot 0 216 90 0.625>
+<item><minecraft:gold_ingot 0 236 90 0.625>
+<item><minecraft:diamond 0 256 90 0.625>
+<item><minecraft:netherite_scrap 0 276 90 0.625>
+Hide
+
+Fur: recessive. 1 armor, and no
+cold freezes it.
+
+Feathers: recessive. 8% faster in
+the air. Fur and feathers together
+make down.
+
+Sculk scales: recessive. 2 armor,
+and they pulse.
+
+Chrome: recessive. Mirrored metal,
+4 armor, a little slower.
+
+Luminous: one copy glows faintly,
+two shine.
+
+
+
+Horns and bones
+
+Horns: classic, goat, spikes, deer,
+antlers, moose, or antennae like
+those of the Warden.
+
+Crystal bones: recessive. Horns,
+spikes and claws grow as ore, from
+quartz and coal to diamond and
+netherite, the best armor of all.
+
+
+

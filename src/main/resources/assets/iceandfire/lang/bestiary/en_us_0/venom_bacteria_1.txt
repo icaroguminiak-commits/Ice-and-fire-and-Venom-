@@ -1,0 +1,33 @@
+<image><venom_bacteria.png 15 89 0 256 246 122 0.72>
+Its breath is a narrow beam
+wrapped in a pink double helix.
+Where it lands, dirt turns to
+mycelium and flowers to mushrooms.
+
+
+
+
+
+
+
+
+
+
+The charge flies straight, with the
+same helix, and corrupts the
+ground around.
+
+
+
+Infection
+
+It can kill. It halves all healing,
+sickens you and jumps to any
+creature within 2.5 blocks. Stay
+away from your friends, and from
+your animals.
+
+Being hit again makes it last longer,
+then worse. A full set of its scales
+is immune. Ice, poison, ghosts and
+the End are its weaknesses.

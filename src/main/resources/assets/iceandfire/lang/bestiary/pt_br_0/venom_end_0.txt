@@ -1,0 +1,39 @@
+<image><venom_end.png 24 66 0 0 150 122 1>
+<item><poisondragons:pearl_pile 0 196 60 0.625>
+<item><minecraft:ender_pearl 0 216 60 0.625>
+<item><minecraft:end_crystal 0 236 60 0.625>
+<item><minecraft:end_rod 0 256 60 0.625>
+Um parente do Ender Dragon que
+ficou no nosso mundo. O céu do
+End brilha nas asas, e os chifres
+seguram um cristal no ar.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vive só no mundo normal e só ao
+lado de lugares abandonados:
+minas, fortalezas, templos, portais
+em ruínas, cidades antigas, vilas
+vazias. O ninho nunca encosta na
+ruína.
+
+
+
+Um Cristal do End a até 32 blocos o
+cura: quebre-o primeiro. E metade
+das flechas o atravessa, como num
+enderman, a não ser que ele sofra
+o Toque do Vazio.

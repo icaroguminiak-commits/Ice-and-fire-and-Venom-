@@ -1,0 +1,37 @@
+Domar é só o começo. Todo dragão
+domado, de qualquer espécie,
+guarda uma amizade com o dono, de
+0 a 100%. O filhote que nasce com
+você começa com 25%.
+
+Do que ele gosta:
+Carinho, mão vazia na cabeça: 2%
+Escovar com o pincel: 4%
+Comida: 2%
+Caçar, voar e ficar junto
+
+Do que não gosta:
+Apanhar: perde 8%
+A seringa de genes: perde 5%
+Passar fome
+
+
+
+
+Com 100%, enquanto estiverem a até
+24 blocos um do outro, os dois
+ganham um dom que depende da
+espécie:
+Fogo: 10% de golpe crítico
+Gelo: 5% menos dano
+Raio: 5% mais rápido
+Veneno: 10% de envenenar
+Sculk: 10% mais forte no escuro
+Água: 5% mais cura
+Bactéria: 2,5% de roubo de vida
+Fantasma: 5% de evitar um golpe
+Vento: metade do dano de queda
+End: endermen ignoram seu olhar
+
+Espécies diferentes somam. Duas
+iguais, não.

@@ -1,0 +1,38 @@
+<image><venom_forms_0.png 63 37 0 0 150 122 0.72>
+<image><venom_forms_0.png 332 24 170 0 150 122 0.72>
+
+
+
+
+
+
+
+
+
+
+‌              Magma (fogo)
+
+O sopro queima e derrete a
+armadura. A carga é uma bomba de
+lava. Cura-se no fogo e na lava.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+‌           Permafrost (gelo)
+
+Congela aos poucos, até prender
+você num bloco de gelo. A carga
+rasga uma fileira de espinhos no
+chão. Cura-se na neve.

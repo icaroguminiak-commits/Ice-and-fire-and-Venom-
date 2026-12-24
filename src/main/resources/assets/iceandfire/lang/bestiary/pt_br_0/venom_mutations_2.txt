@@ -1,0 +1,30 @@
+Raridade
+
+Quando surge uma mutação nova, a
+sorte escolhe primeiro a raridade,
+e só depois qual delas:
+Comum: 45%
+Incomum: 27%
+Raro: 16%
+Épico: 9%
+Lendário: 3%
+
+Oito patas, nove caudas, três
+cabeças e ossos de netherita são
+as lendárias.
+
+
+
+
+
+
+As mutações também moldam umas
+às outras: pelo dá juba, penas dão
+crista e leque na cauda, o cromado
+deixa garras de metal, muitas
+caudas ficam mais finas.
+
+Um gene muda em cerca de 1
+cruzamento em 20. Comida melhor
+aumenta a chance; veja Oficina de
+Genes.

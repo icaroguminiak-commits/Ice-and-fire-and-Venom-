@@ -1,0 +1,45 @@
+<image><drawings_0.png 13 129 389 1 50 50 1.1>
+<item><minecraft:netherite_ingot 0 23 204 0.4>
+<item><iceandfire:dragonsteel_fire_ingot 0 45 204 0.4>
+<item><poisondragons:transcendence_alloy_magma_blend 0 65 143 0.5625>
+<image><drawings_0.png 92 129 389 1 50 50 1.1>
+<item><minecraft:netherite_ingot 0 131 204 0.4>
+<item><poisondragons:dragonsteel_poison_ingot 0 153 204 0.4>
+<item><poisondragons:transcendence_alloy_decay_blend 0 143 143 0.5625>
+<item><poisondragons:transcendence_alloy_magma_blend 0 171 60 0.625>
+<item><iceandfire:fire_dragon_heart 0 198 60 0.625>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 226 60 0.625>
+A Liga da Transcendência: um metal
+acima da netherita e do aço
+dracônico, com as virtudes dos
+dois. Há uma para cada forma.
+
+Primeiro, a mescla
+
+Junte um lingote de netherita e um
+de aço dracônico do elemento.
+
+Mescla da Liga     Mescla da Liga
+(Magma)              (Decadência)
+
+
+
+
+
+
+
+
+Depois, a forja
+
+Na forja dracônica do elemento,
+ponha a mescla e, no lugar do
+sangue, o coração de um dragão
+desse elemento.
+
+‌        +       =
+
+Só derrete enquanto um dragão
+transcendido dessa forma, a até
+32 blocos, sopra na forja. Um
+dragão comum acende o fogo, mas
+a mescla não cede.

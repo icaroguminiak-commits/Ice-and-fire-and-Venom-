@@ -1,0 +1,34 @@
+<image><venom_water.png 15 76 0 256 246 122 0.72>
+O sopro é um jato fino de água
+pressurizada. Empurra a vítima,
+apaga o fogo e endurece a lava.
+
+
+
+
+
+
+
+
+
+
+A carga é um disparo que estoura
+no alvo e joga tudo para longe.
+
+
+
+
+
+Encharcado
+
+Você anda e ataca 10% mais
+devagar e não pega fogo, mas o
+raio fere 50% mais. Endermen,
+blazes e todos os que temem a
+água perdem vida.
+
+Um conjunto completo das escamas
+dele deixa você respirar embaixo
+da água e nunca ficar encharcado.
+Gelo, raio e bactéria são as
+fraquezas.

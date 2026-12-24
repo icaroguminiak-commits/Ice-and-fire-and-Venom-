@@ -1,0 +1,63 @@
+<item><poisondragons:dragonegg_void 0 42 44 0.625>
+<item><poisondragons:dragonegg_endstone 0 62 44 0.625>
+<item><poisondragons:dragonegg_purpur 0 82 44 0.625>
+<item><poisondragons:dragonegg_pearl 0 102 44 0.625>
+<image><drawings_0.png 13 112 389 1 50 50 1.1>
+<item><minecraft:chorus_fruit 0 23 158 0.4>
+<item><minecraft:ender_pearl 0 45 158 0.4>
+<item><minecraft:beetroot 0 23 180 0.4>
+<item><minecraft:bowl 0 45 180 0.4>
+<item><poisondragons:end_stew 0 65 126 0.5625>
+<item><poisondragons:end_dragon_blood 0 186 37 0.625>
+<item><poisondragons:end_dragon_heart 0 206 37 0.625>
+<item><poisondragons:end_dragon_flesh 0 226 37 0.625>
+<item><poisondragons:dragonscales_void 0 246 37 0.625>
+<item><poisondragons:dragon_skull_end 0 266 37 0.625>
+<image><drawings_0.png 189 95 389 1 50 50 1.1>
+<item><iceandfire:dragonbone_sword 0 264 157 0.4>
+<item><poisondragons:end_dragon_blood 0 286 157 0.4>
+<item><poisondragons:dragonbone_sword_end 0 237 109 0.5625>
+<image><drawings_0.png 268 95 389 1 50 50 1.1>
+<item><poisondragons:end_dragon_blood 0 373 135 0.4>
+<item><minecraft:ender_pearl 0 395 135 0.4>
+<item><minecraft:diamond 0 373 157 0.4>
+<item><minecraft:ender_eye 0 395 157 0.4>
+<item><poisondragons:summoning_crystal_end 0 315 109 0.5625>
+O ovo choca sobre pedra do End,
+tijolos dela, púrpura ou obsidiana,
+em uns seis minutos.
+
+
+
+Um casal adulto que come este
+ensopado cruza:
+
+Ensopado do End
+
+
+
+
+
+
+
+
+
+
+As escamas são frias até ao lado
+do fogo. Comer a carne traz o
+Toque do Vazio.
+
+
+
+Espada de Osso   Cristal de
+de Dragão do      Invocação do
+End                  End
+
+
+
+
+
+
+
+A espada traz o Toque do Vazio.
+Nenhum enderman escapa dela.

@@ -1,0 +1,52 @@
+<image><drawings_0.png 13 86 389 1 50 50 1.1>
+<item><minecraft:chain 0 45 123 0.4>
+<item><iceandfire:dragonbone 0 23 145 0.4>
+<item><minecraft:compass 0 45 145 0.4>
+<item><iceandfire:dragonbone 0 67 145 0.4>
+<item><minecraft:amethyst_shard 0 23 167 0.4>
+<item><minecraft:gold_ingot 0 45 167 0.4>
+<item><minecraft:amethyst_shard 0 67 167 0.4>
+<item><poisondragons:wyrmseeker_amulet 0 65 101 0.5625>
+<image><drawings_0.png 92 86 389 1 50 50 1.1>
+<item><minecraft:echo_shard 0 131 123 0.4>
+<item><minecraft:ender_eye 0 153 123 0.4>
+<item><minecraft:echo_shard 0 175 123 0.4>
+<item><minecraft:diamond 0 131 145 0.4>
+<item><poisondragons:wyrmseeker_amulet 0 153 145 0.4>
+<item><minecraft:diamond 0 175 145 0.4>
+<item><minecraft:echo_shard 0 131 167 0.4>
+<item><minecraft:netherite_ingot 0 153 167 0.4>
+<item><minecraft:echo_shard 0 175 167 0.4>
+<item><poisondragons:greater_wyrmseeker_amulet 0 143 101 0.5625>
+To find the great ones I made an
+amulet. Wear it as a necklace or
+hold it in the off hand.
+
+Wyrmseeker        Greater
+Amulet               Wyrmseeker
+‌                       Amulet
+
+
+
+
+
+
+
+The first seeks wild stage 5
+dragons within 256 blocks, in lands
+already explored.
+
+
+
+The greater one seeks stages 4
+and 5 within 750 blocks, even where
+nobody has been. In new lands,
+give it from a few seconds to a
+minute.
+
+It chimes from the direction of the
+dragon, faster and higher as you
+get closer, and a violet streak
+points the way. Within 40 blocks the
+dragon glows through walls. Sneak
+and use it to silence it.

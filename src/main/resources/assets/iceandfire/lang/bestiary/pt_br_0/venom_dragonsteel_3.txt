@@ -1,0 +1,40 @@
+<item><poisondragons:dragonsteel_poison_ingot 0 196 67 0.625>
+<item><poisondragons:dragonsteel_sculk_ingot 0 216 67 0.625>
+<item><poisondragons:dragonsteel_water_ingot 0 236 67 0.625>
+<item><poisondragons:dragonsteel_bacteria_ingot 0 256 67 0.625>
+<item><poisondragons:dragonsteel_ghost_ingot 0 206 90 0.625>
+<item><poisondragons:dragonsteel_wind_ingot 0 226 90 0.625>
+<item><poisondragons:dragonsteel_end_ingot 0 246 90 0.625>
+O que cada aço faz:
+
+Veneno: peçonha por 15 segundos.
+
+Sculk: um pulso que ignora
+armadura, e Escuridão.
+
+Água: encharca e empurra em
+dobro; pior para quem teme a água.
+
+Bactéria: uma infecção que se
+espalha.
+
+
+
+
+
+
+
+
+Fantasma: uma pequena implosão
+que junta os inimigos em volta.
+
+Vento: deixa a vítima no Vendaval.
+
+End: arranca a vítima pelo vazio
+para um ponto a poucos blocos.
+
+
+
+
+
+

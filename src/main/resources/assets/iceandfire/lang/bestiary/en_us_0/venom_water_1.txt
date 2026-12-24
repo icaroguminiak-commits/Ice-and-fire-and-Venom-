@@ -1,0 +1,32 @@
+<image><venom_water.png 15 89 0 256 246 122 0.72>
+Its breath is a thin jet of
+pressurized water. It shoves the
+victim, puts out fires and hardens
+lava.
+
+
+
+
+
+
+
+
+
+
+The charge is a shot that bursts
+on impact and hurls everything
+away.
+
+
+
+Soaked
+
+You move and strike 10% slower
+and cannot catch fire, but lightning
+hurts 50% more. Endermen, blazes
+and all that fear water lose health.
+
+A full set of its scales lets you
+breathe underwater and never be
+soaked. Ice, lightning and bacteria
+are its weaknesses.

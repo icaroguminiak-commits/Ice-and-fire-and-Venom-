@@ -1,0 +1,34 @@
+<image><venom_sculk.png 15 76 0 256 246 122 0.72>
+Ele sopra anéis de som. Eles
+ignoram a armadura, escurecem a
+visão e deixam sculk no chão.
+
+
+
+
+
+
+
+
+
+
+A carga é a explosão sônica do
+Warden: atravessa paredes, por 22
+a 46 blocos.
+
+
+
+
+Escuridão
+
+Sopro, mordida e lâmina trazem a
+mesma Escuridão do Warden. O
+próprio dragão não sofre nem com
+ela nem com o som.
+
+Um conjunto completo das escamas
+dele cala os seus passos: nem
+sensores, nem o Warden, nem o
+dragão dormindo ouvem você. Fogo,
+veneno e bactéria são as
+fraquezas.

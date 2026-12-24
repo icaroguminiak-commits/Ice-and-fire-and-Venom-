@@ -1,0 +1,48 @@
+<image><drawings_0.png 13 86 389 1 50 50 1.1>
+<item><minecraft:leather 0 45 123 0.4>
+<item><minecraft:leather 0 23 145 0.4>
+<item><minecraft:leather 0 67 145 0.4>
+<item><minecraft:iron_nugget 0 45 167 0.4>
+<item><poisondragons:collar 0 65 101 0.5625>
+<image><drawings_0.png 92 86 389 1 50 50 1.1>
+<item><poisondragons:collar 0 131 145 0.4>
+<item><minecraft:gold_ingot 0 153 145 0.4>
+<item><minecraft:iron_nugget 0 175 145 0.4>
+<item><poisondragons:collar_bell 0 143 101 0.5625>
+<image><drawings_0.png 189 26 389 1 50 50 1.1>
+<item><poisondragons:collar 0 264 62 0.4>
+<item><minecraft:amethyst_shard 0 286 62 0.4>
+<item><poisondragons:collar_pendant 0 237 42 0.5625>
+In the inventory of a tamed dragon
+there is a slot for a collar. The
+leather can be dyed like armor,
+and if the dragon falls, the collar
+drops.
+
+Dragon Collar      Bell Collar
+
+
+
+
+
+
+
+The bell rings as it walks.
+
+
+
+
+
+Pendant Collar
+
+
+
+
+
+
+
+The pendant takes amethyst,
+emerald, diamond, lapis, quartz,
+sapphire, prismarine crystal or
+redstone. These three are for
+looks alone.

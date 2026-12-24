@@ -1,0 +1,32 @@
+<image><venom_wind.png 15 89 0 256 246 122 0.72>
+O sopro é um vórtice: fere, puxa
+para o centro, faz girar e
+carrega você, junto com os itens
+soltos.
+
+
+
+
+
+
+
+
+
+
+A carga abre um redemoinho que
+suga tudo e joga para cima.
+Cuidado com a queda.
+
+
+
+Vendaval
+
+Você fica leve para o vento e cai
+pior: a queda fere 50% mais. As
+flechas que entram no vórtice são
+desviadas.
+
+Lute debaixo de um teto, se puder.
+O conjunto completo das escamas
+dele é imune. Gelo, água, bactéria e
+End são as fraquezas.

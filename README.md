@@ -1,4 +1,4 @@
-# Ice and Fire: Poison Dragons
+# Ice and Fire: Venom Dragons
 
 Mod de código aberto para Minecraft 1.20.1 (Forge) que estende o **Ice and Fire** de Alexthe666: sete dragões novos, genética de
 verdade no cruzamento, amizade e personalidade, e uma evolução final para cada espécie.
@@ -102,7 +102,7 @@ export JAVA_HOME="/c/Program Files/Eclipse Adoptium/jdk-17.0.20.101-hotspot"
 ./gradlew --offline build
 ```
 
-O jar sai em `build/libs/poisondragons-1.0.0.jar`. O Ice and Fire e o Citadel usados na compilação ficam em `libs/`,
+O jar sai em `build/libs/venomdragons-1.0.0.jar`. O Ice and Fire e o Citadel usados na compilação ficam em `libs/`,
 desofuscados pelo ForgeGradle.
 
 Esses jars são de outros autores e **não vêm no repositório**. Antes de compilar pela primeira vez, baixe cada um da página
@@ -146,6 +146,8 @@ execução a partir do genoma.
 | `tools/colares.py` | comidas lendárias, colares (itens, modelo no dragão e ícone do slot) e receitas (idem) |
 | `tools/ligas.py` | Liga da Transcendência: itens, armadura vestida, receitas da forja (idem) |
 | `tools/ossos.py` | textura dos ossos cristalizados, a partir dos minérios do jogo |
+| `tools/bestiario.py` | capítulos do bestiário (textos em `tools/bestiario_textos.py`, receitas lidas dos JSON); rode antes do `lang.py` |
+| `tools/bestiario_arte.py` | ilustrações do bestiário, a partir das fotos da vitrine `livro_` |
 | `tools/extras.py` | dragões e kits descritos em `tools/extras/*.json` |
 | `tools/gerar_modelos.py` | modelos de itens e blocos e blockstates |
 | `tools/validar_assets.py` | confere modelos, texturas e JSONs |

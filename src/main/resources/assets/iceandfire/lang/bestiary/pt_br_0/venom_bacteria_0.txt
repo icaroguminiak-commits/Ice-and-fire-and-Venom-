@@ -1,0 +1,38 @@
+<image><venom_bacteria.png 24 75 0 0 150 122 1>
+<item><poisondragons:coal_pile 0 196 52 0.625>
+<item><minecraft:coal 0 216 52 0.625>
+<item><minecraft:mycelium 0 236 52 0.625>
+<item><minecraft:fermented_spider_eye 0 256 52 0.625>
+O dragão mais bonito que já vi, e o
+que menos quero tocar. As algemas
+partidas nas patas contam que
+alguém o criou, e que ele foi
+embora.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Faz ninho sob campos de
+cogumelos e florestas escuras,
+entre lama compactada e blocos de
+fungo. A cama não é de ouro, e sim
+de carvão.
+
+
+
+Esguio, com um colar de pétalas e
+cílios compridos, move-se com mais
+graça que qualquer outro. Os
+furos nas asas não são feridas:
+elas ainda estão crescendo.

@@ -1,0 +1,36 @@
+<image><venom_ghost.png 24 66 0 0 150 122 1>
+<item><poisondragons:ectoplasm_pile 0 196 52 0.625>
+<item><iceandfire:ectoplasm 0 216 52 0.625>
+<item><minecraft:soul_lantern 0 236 52 0.625>
+<item><minecraft:bone_block 0 256 52 0.625>
+Alguns dragões não aceitam que
+morreram. Pela pele pálida se veem
+os ossos e, entre eles, um coração
+de luz. Não faz sombra.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Assombra o subsolo das taigas
+antigas e das colinas ventosas. No
+ninho há areia das almas, ossos e
+lanternas e, no lugar da prata,
+montes de ectoplasma.
+
+
+
+Uma em cada quatro flechas passa
+direto por ele. Cada duas camadas
+do tesouro rendem um ectoplasma.

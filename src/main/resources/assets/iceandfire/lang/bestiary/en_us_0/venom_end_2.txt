@@ -1,0 +1,44 @@
+<image><venom_end.png 76 38 0 0 150 122 0.66>
+<image><venom_end.png 76 181 170 0 150 122 0.66>
+<image><venom_end.png 369 24 0 128 150 122 0.66>
+<image><venom_end.png 369 167 170 128 150 122 0.66>
+
+
+
+
+
+
+
+
+
+‌                   Void
+
+
+
+
+
+
+
+
+
+‌                End Stone
+
+
+
+
+
+
+
+
+
+‌                 Purpur
+
+
+
+
+
+
+
+
+
+‌              Ender Pearl

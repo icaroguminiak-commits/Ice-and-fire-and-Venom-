@@ -18,6 +18,11 @@ import com.glitchcat.poisondragons.genetics.HornShape;
 import com.glitchcat.poisondragons.genetics.PatternType;
 import com.glitchcat.poisondragons.genetics.Temperament;
 import com.glitchcat.poisondragons.genetics.WildGenomes;
+import com.github.alexthe666.iceandfire.enums.EnumBestiaryPages;
+import com.github.alexthe666.iceandfire.item.IafItemRegistry;
+import com.github.alexthe666.iceandfire.item.ItemBestiary;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.item.ItemStack;
 import com.mojang.brigadier.arguments.BoolArgumentType;
 import com.mojang.brigadier.arguments.FloatArgumentType;
 import com.mojang.brigadier.arguments.IntegerArgumentType;
@@ -43,14 +48,16 @@ import java.util.function.Consumer;
 import java.util.function.Function;
 
 /**
- * Comandos de teste (op): {@code /poisondragons genes <dragão>} mostra o genoma no chat;
- * {@code /poisondragons mutate <dragão> <gene> <valor>} troca os dois alelos de um gene (asas, olhos, patas, caudas,
+ * Comandos de teste (op): {@code /venomdragons genes <dragão>} mostra o genoma no chat;
+ * {@code /venomdragons mutate <dragão> <gene> <valor>} troca os dois alelos de um gene (asas, olhos, patas, caudas,
  * bifurcações, cabeças, chifres, ossos, revestimento, cromado, luminoso, heterocromia, olhos fluorescentes, prognatismo, desenho,
  * temperamento, degradê), {@code random} sorteia um mutante
  * e {@code wild} volta à forma selvagem. Serve para ver as mutações sem precisar cruzar gerações.
  */
 @Mod.EventBusSubscriber(modid = PoisonDragons.MOD_ID)
 public final class PDCommands {
+    /** O nome do comando: o do mod, e não o id interno (que fica "poisondragons" para não quebrar os mundos já criados). */
+    public static final String NAME = "venomdragons";
     private static final SimpleCommandExceptionType NOT_DRAGON = new SimpleCommandExceptionType(Component.translatable("commands.poisondragons.not_dragon"));
     private static final SimpleCommandExceptionType BAD_VALUE = new SimpleCommandExceptionType(Component.translatable("commands.poisondragons.bad_value"));
     private static final SimpleCommandExceptionType NOT_TAMED = new SimpleCommandExceptionType(Component.translatable("commands.poisondragons.not_tamed"));
@@ -171,7 +178,7 @@ public final class PDCommands {
         target.then(Commands.literal("wild").executes(c -> edit(c, PDCommands::wildMorph)));
         mutate.then(target);
 
-        event.getDispatcher().register(Commands.literal(PoisonDragons.MOD_ID)
+        event.getDispatcher().register(Commands.literal(NAME)
                 .requires(s -> s.hasPermission(2))
                 .then(Commands.literal("genes").then(Commands.argument("dragon", EntityArgument.entity()).executes(PDCommands::show)))
                 .then(mutate)
@@ -180,6 +187,7 @@ public final class PDCommands {
                 .then(Commands.literal("transcend").then(Commands.argument("dragon", EntityArgument.entity())
                         .executes(c -> transcend(c, true))
                         .then(Commands.argument("on", BoolArgumentType.bool()).executes(c -> transcend(c, BoolArgumentType.getBool(c, "on"))))))
+                .then(Commands.literal("bestiary").executes(PDCommands::bestiary))
                 .then(Commands.literal("age").then(Commands.argument("dragon", EntityArgument.entity())
                         .then(Commands.argument("days", IntegerArgumentType.integer(1, 100000)).executes(PDCommands::age))))
                 .then(Commands.literal("affection").then(Commands.argument("dragon", EntityArgument.entity())
@@ -187,6 +195,20 @@ public final class PDCommands {
                                 .suggests((c, b) -> SharedSuggestionProvider.suggest(Arrays.stream(Gesture.values())
                                         .filter(g -> g != Gesture.NONE && g != Gesture.CARRY && g != Gesture.HAUL).map(g -> g.id), b))
                                 .executes(PDCommands::affection)))));
+    }
+
+    /** Escreve todas as páginas no bestiário que o jogador segura; sem um na mão, dá um completo. */
+    private static int bestiary(CommandContext<CommandSourceStack> c) throws CommandSyntaxException {
+        ServerPlayer player = c.getSource().getPlayerOrException();
+        ItemStack held = player.getMainHandItem();
+        boolean mine = held.getItem() instanceof ItemBestiary;
+        ItemStack book = mine ? held : new ItemStack(IafItemRegistry.BESTIARY.get());
+        book.getOrCreateTag().putIntArray("Pages", EnumBestiaryPages.ALL_INDEXES);
+        if (!mine) {
+            player.getInventory().placeItemBackInInventory(book);
+        }
+        c.getSource().sendSuccess(() -> Component.translatable("commands.poisondragons.bestiary", EnumBestiaryPages.ALL_PAGES.size()), true);
+        return EnumBestiaryPages.ALL_PAGES.size();
     }
 
     /** Ajusta a amizade de um dragão domesticado. */

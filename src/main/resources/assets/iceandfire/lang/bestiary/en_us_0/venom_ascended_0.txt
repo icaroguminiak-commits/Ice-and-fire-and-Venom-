@@ -1,0 +1,38 @@
+<image><venom_forms_0.png 63 37 0 0 150 122 0.72>
+<image><venom_forms_0.png 332 24 170 0 150 122 0.72>
+
+
+
+
+
+
+
+
+
+
+‌              Magma (fire)
+
+Molten breath that burns and melts
+armor. The charge is a bomb of
+lava. Heals in fire and lava.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+‌            Permafrost (ice)
+
+It freezes little by little, until you
+stand in a block of ice. The charge
+tears a row of spikes from the
+ground. Heals in snowy lands.

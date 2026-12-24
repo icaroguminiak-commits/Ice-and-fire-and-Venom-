@@ -1,0 +1,63 @@
+<item><poisondragons:dragonegg_crimson 0 42 52 0.625>
+<item><poisondragons:dragonegg_pallid 0 62 52 0.625>
+<item><poisondragons:dragonegg_necrotic 0 82 52 0.625>
+<item><poisondragons:dragonegg_septic 0 102 52 0.625>
+<image><drawings_0.png 13 129 389 1 50 50 1.1>
+<item><minecraft:rotten_flesh 0 23 182 0.4>
+<item><minecraft:red_mushroom 0 45 182 0.4>
+<item><minecraft:brown_mushroom 0 23 204 0.4>
+<item><minecraft:bowl 0 45 204 0.4>
+<item><poisondragons:bacteria_stew 0 65 143 0.5625>
+<item><poisondragons:bacteria_dragon_blood 0 186 37 0.625>
+<item><poisondragons:bacteria_dragon_heart 0 206 37 0.625>
+<item><poisondragons:bacteria_dragon_flesh 0 226 37 0.625>
+<item><poisondragons:dragonscales_crimson 0 246 37 0.625>
+<item><poisondragons:dragon_skull_bacteria 0 266 37 0.625>
+<image><drawings_0.png 189 95 389 1 50 50 1.1>
+<item><iceandfire:dragonbone_sword 0 264 157 0.4>
+<item><poisondragons:bacteria_dragon_blood 0 286 157 0.4>
+<item><poisondragons:dragonbone_sword_bacteria 0 237 109 0.5625>
+<image><drawings_0.png 268 95 389 1 50 50 1.1>
+<item><poisondragons:bacteria_dragon_blood 0 373 135 0.4>
+<item><minecraft:ender_pearl 0 395 135 0.4>
+<item><minecraft:diamond 0 373 157 0.4>
+<item><minecraft:fermented_spider_eye 0 395 157 0.4>
+<item><poisondragons:summoning_crystal_bacteria 0 315 109 0.5625>
+O ovo choca sobre micélio, bloco de
+fungo do Nether, lama, terra
+enraizada ou bloco de cogumelo
+vermelho, em uns seis minutos.
+
+
+
+Um casal adulto que come este
+ensopado cruza:
+
+Ensopado de
+Bactéria
+
+
+
+
+
+
+
+
+Mexa em tudo de luvas. Comer a
+carne infecta, como qualquer um
+poderia ter me avisado.
+
+
+
+Espada de Osso   Cristal de
+de Dragão de      Invocação de
+Bactéria            Bactéria
+
+
+
+
+
+
+
+A espada infecta a cada golpe, e a
+infecção se espalha.

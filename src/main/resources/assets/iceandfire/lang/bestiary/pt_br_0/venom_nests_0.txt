@@ -1,0 +1,40 @@
+<item><poisondragons:emerald_pile 0 168 67 0.625>
+<item><poisondragons:echo_pile 0 188 67 0.625>
+<item><poisondragons:prismarine_pile 0 207 67 0.625>
+<item><poisondragons:coal_pile 0 226 67 0.625>
+<item><poisondragons:ectoplasm_pile 0 246 67 0.625>
+<item><poisondragons:iron_pile 0 265 67 0.625>
+<item><poisondragons:pearl_pile 0 285 67 0.625>
+Cada dragão dessas novas
+espécies faz dois tipos de ninho,
+como os de fogo e de gelo.
+
+Na superfície, o ninho aberto: uma
+clareira com um dragão de estágio
+3, montes de tesouro, baús e
+torres do material dele.
+
+No subsolo, a caverna: um dragão
+de estágio 4 ou 5, dormindo, e muito
+mais tesouro. Só nos baús de lá
+encontrei sangue.
+
+
+
+
+
+
+
+Veneno: pântanos, selvas
+Sculk: sobre a Deep Dark
+Água: mares, praias, rios
+Bactéria: cogumelos, mata escura
+Fantasma: taigas, colinas ventosas
+Vento: picos, planaltos
+End: ao lado de ruínas
+
+
+
+Os ninhos só aparecem em terras
+que ninguém pisou. Por onde já
+passei, nada novo vai nascer.

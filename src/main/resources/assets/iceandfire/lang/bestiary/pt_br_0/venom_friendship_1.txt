@@ -1,0 +1,43 @@
+<image><drawings_0.png 189 69 389 1 50 50 1.1>
+<item><minecraft:paper 0 264 99 0.4>
+<item><minecraft:ink_sac 0 286 99 0.4>
+<item><minecraft:gold_nugget 0 264 121 0.4>
+<item><minecraft:string 0 286 121 0.4>
+<item><poisondragons:adoption_papers 0 237 84 0.5625>
+Cada dragão tem um temperamento,
+herdado dos pais: agressivo, calmo,
+curioso, tímido, sonolento,
+brincalhão, carente, ciumento,
+rabugento ou animado.
+
+Fique parado perto de um amigo e
+ele pode vir se esfregar, lamber,
+trazer um presente, chamar para
+brincar, deitar ao seu lado ou
+abrir a asa sobre você na chuva.
+O vigilante guarda a sua cama à
+noite.
+
+
+
+
+
+
+
+Um dragão também pode ser dado.
+Assine o termo usando-o nele,
+entregue o papel e deixe a outra
+pessoa usá-lo no mesmo dragão.
+
+Termo de Adoção
+
+
+
+
+
+
+
+Ele precisa ter passado do estágio
+1 e ter no máximo 60% de amizade
+com você. Mais do que isso, ele não
+vai.

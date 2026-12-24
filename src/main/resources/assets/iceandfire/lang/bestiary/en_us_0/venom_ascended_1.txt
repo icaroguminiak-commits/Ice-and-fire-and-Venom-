@@ -1,0 +1,38 @@
+<image><venom_forms_0.png 63 37 340 0 150 122 0.72>
+<image><venom_forms_0.png 332 24 0 128 150 122 0.72>
+
+
+
+
+
+
+
+
+
+
+‌            Storm (lightning)
+
+A gale whose lightning leaps
+between 4 victims. The charge
+leaves a thundercloud. Heals
+under storms.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+‌             Decay (poison)
+
+It rots: each level takes 7% of
+your greatest health. The charge
+is a spore. Heals beside those who
+rot.

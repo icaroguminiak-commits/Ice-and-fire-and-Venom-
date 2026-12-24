@@ -1,0 +1,38 @@
+<image><venom_wind.png 24 75 0 0 150 122 1>
+<item><poisondragons:iron_pile 0 196 52 0.625>
+<item><minecraft:iron_nugget 0 216 52 0.625>
+<item><minecraft:raw_iron 0 236 52 0.625>
+<item><minecraft:lightning_rod 0 256 52 0.625>
+White and silver, clad in fur rather
+than scales, with two long ribbons
+of mane trailing behind the head. Up
+there I mistook it for a cloud.
+Twice.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+It nests high: peaks, mountain
+meadows and highland savannas.
+Lightning rods crown the towers of
+its roost. In place of silver it
+keeps iron that chimes like chain.
+
+
+
+Each layer of its hoard yields two
+nuggets and, now and then, raw
+iron. Four nuggets make two layers,
+if you wish to build a hoard of
+your own.

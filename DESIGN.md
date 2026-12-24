@@ -1,4 +1,4 @@
-# Ice and Fire: Poison Dragons — arquitetura e contratos
+# Ice and Fire: Venom Dragons — arquitetura e contratos
 
 Mod Forge 1.20.1 (47.4.10, Java 17, mappings oficiais) que estende o **Ice and Fire 2.1.13** (Alexthe666, pacote
 `com.github.alexthe666.iceandfire`). A Community Edition (`com.iafenvoy`) NÃO é suportada — no modpack ela é ignorada
@@ -267,3 +267,13 @@ Chaves do Ice and Fire reaproveitadas (ex.: `dragon.armor_head`) não precisam s
   `DragonSkinner.Bones` guarda as matrizes do dragão no quadro: a passada do sol e a da câmera usam as mesmas.
 - `EntityVoidShade.riseFrom`: a sombra de um jogador leva o perfil dele (`LIKENESS`); `ShadeSkin` acha a skin e escurece uma cópia.
 - Pack de verdade: `build -Pvitrine` e a vitrine numa cópia da instância (80 mods, 22/12/2026: nenhum erro do mod).
+
+## Nome e bestiário (24/12/2026)
+
+- O mod se chama **Venom Dragons** (comando `/venomdragons`, jar `venomdragons-*.jar`); o id interno segue `poisondragons`, porque itens,
+  blocos, dragões e configs dos mundos existentes são guardados por ele.
+- `BestiaryPagesMixin` acrescenta os capítulos de `registry/PDBestiary` ao enum `EnumBestiaryPages` do Ice and Fire. O livro guarda números de
+  ordem: **capítulo novo só no fim da lista**, nenhum sai nem muda de lugar.
+- `GuiBestiaryMixin` põe o número da página no pé da folha (o original soma a margem da janela duas vezes e o escreve sobre o texto).
+- `tools/bestiario.py` pagina os textos de `tools/bestiario_textos.py` e reescreve o enum; ilustrações em `tools/bestiario_arte.py`.
+  Confira com `POISONDRAGONS_VITRINE=bestiario_en_us` (ou `bestiario_pt_br`).

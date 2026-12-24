@@ -1,0 +1,38 @@
+<image><venom_forms_0.png 63 37 340 256 150 122 0.72>
+<image><venom_forms_1.png 332 24 0 0 150 122 0.72>
+
+
+
+
+
+
+
+
+
+
+‌             Tornado (wind)
+
+A wider vortex. The charge is a
+tornado 9 blocks tall that walks
+after its prey. Heals in flight, or
+above height 160.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+‌                Void (End)
+
+It hollows you: weaker and slower
+until you forget whom you fought.
+The charge opens a pool of
+tentacles. Heals in the dark.

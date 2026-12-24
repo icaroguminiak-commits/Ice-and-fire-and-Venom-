@@ -1,0 +1,49 @@
+<image><drawings_0.png 13 86 389 1 50 50 1.1>
+<item><minecraft:leather 0 45 123 0.4>
+<item><minecraft:leather 0 23 145 0.4>
+<item><minecraft:leather 0 67 145 0.4>
+<item><minecraft:iron_nugget 0 45 167 0.4>
+<item><poisondragons:collar 0 65 101 0.5625>
+<image><drawings_0.png 92 86 389 1 50 50 1.1>
+<item><poisondragons:collar 0 131 145 0.4>
+<item><minecraft:gold_ingot 0 153 145 0.4>
+<item><minecraft:iron_nugget 0 175 145 0.4>
+<item><poisondragons:collar_bell 0 143 101 0.5625>
+<image><drawings_0.png 189 35 389 1 50 50 1.1>
+<item><poisondragons:collar 0 264 74 0.4>
+<item><minecraft:amethyst_shard 0 286 74 0.4>
+<item><poisondragons:collar_pendant 0 237 50 0.5625>
+No inventário de um dragão domado
+há um lugar para um colar. O couro
+se tinge como armadura e, se o
+dragão cair, o colar cai junto.
+
+Coleira de          Coleira com
+Dragão              Sininho
+
+
+
+
+
+
+
+O sininho toca quando ele anda.
+
+
+
+
+
+Coleira com
+Pingente
+
+
+
+
+
+
+
+O pingente aceita ametista,
+esmeralda, diamante, lápis-lazúli,
+quartzo, safira, cristal de
+prismarinho ou redstone. Estes
+três são só para enfeitar.

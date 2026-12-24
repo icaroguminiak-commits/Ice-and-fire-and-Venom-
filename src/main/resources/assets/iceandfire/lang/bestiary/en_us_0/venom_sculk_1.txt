@@ -1,0 +1,33 @@
+<image><venom_sculk.png 15 76 0 256 246 122 0.72>
+It breathes rings of sound. They
+ignore armor, darken your sight
+and leave sculk on the ground.
+
+
+
+
+
+
+
+
+
+
+Its charge is the sonic boom of the
+Warden, straight through walls, for
+22 to 46 blocks.
+
+
+
+
+Darkness
+
+Breath, bite and blade all bring the
+same Darkness the Warden does.
+The dragon itself suffers neither
+darkness nor sound.
+
+A full set of its scales silences
+your steps: sensors, the Warden
+and the sleeping dragon will not
+hear you. Fire, poison and bacteria
+are its weaknesses.

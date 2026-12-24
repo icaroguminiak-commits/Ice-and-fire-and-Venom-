@@ -1,0 +1,32 @@
+<image><venom_wind.png 15 89 0 256 246 122 0.72>
+Its breath is a vortex: it wounds,
+drags you to its center, spins you
+and carries you off, along with
+loose items.
+
+
+
+
+
+
+
+
+
+
+The charge opens a whirlwind that
+sucks everything in and tosses it
+up. Mind the fall.
+
+
+
+Windswept
+
+You weigh less to the wind and land
+worse: falls hurt 50% more. Arrows
+that enter the vortex are turned
+aside.
+
+Fight it under a roof if you can. A
+full set of its scales is immune. Ice,
+water, bacteria and the End are its
+weaknesses.

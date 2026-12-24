@@ -1,0 +1,30 @@
+<image><venom_end.png 15 89 0 256 246 122 0.72>
+Its breath is that of the Ender
+Dragon. It ignores armor and
+leaves clouds that keep hurting.
+Use a glass bottle on them.
+
+
+
+
+
+
+
+
+
+
+The charge is the very fireball of
+the Ender Dragon.
+
+
+
+
+Void Touch
+
+Who bears it cannot teleport,
+neither by pearl nor by chorus
+fruit, and heals only half.
+
+A full set of its scales is immune.
+Sculk, water and ghosts are its
+weaknesses.

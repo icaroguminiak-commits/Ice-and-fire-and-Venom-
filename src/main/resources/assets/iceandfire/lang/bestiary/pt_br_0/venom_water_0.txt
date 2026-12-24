@@ -1,0 +1,39 @@
+<image><venom_water.png 24 75 0 0 150 122 1>
+<item><poisondragons:prismarine_pile 0 196 60 0.625>
+<item><minecraft:prismarine_shard 0 216 60 0.625>
+<item><minecraft:prismarine_crystals 0 236 60 0.625>
+<item><minecraft:sea_lantern 0 256 60 0.625>
+Achei que era um recife, até o
+recife abrir os olhos. Parente do
+dragão de gelo, tem chifres de
+coral, brânquias de axolote e uma
+barbicha de algas.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+As cavernas ficam sob o leito de
+oceanos, praias e rios, com
+paredes de prismarinho. No mar
+aberto o ninho é uma ilhota. Ele
+junta prismarinho onde outros
+guardam prata.
+
+
+
+Respira na água, nenhuma corrente
+o leva e nada bem mais rápido que
+um dragão de gelo, mesmo montado.
+Só sai da água para perseguir uma
+presa.

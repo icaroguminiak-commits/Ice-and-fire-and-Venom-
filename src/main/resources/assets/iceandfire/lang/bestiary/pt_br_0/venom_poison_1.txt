@@ -1,0 +1,33 @@
+<image><venom_poison.png 15 102 0 256 246 122 0.72>
+O sopro é um jato de gás tóxico.
+Grama, terra e pedra ficam
+contaminadas por um tempo, as
+plantas murcham, e às vezes uma
+nuvem fica no chão.
+
+
+
+
+
+
+
+
+
+
+Os mais velhos também cospem uma
+bola de peçonha, que estoura numa
+nuvem grande.
+
+
+Peçonha Dracônica
+
+Não confunda com o veneno comum.
+Esta pode matar, e cada nível
+corrói 2 pontos de armadura.
+
+Um conjunto completo das escamas
+dele deixa quem o veste imune a
+veneno e peçonha. Fogo, água,
+fantasma e vento levam vantagem
+sobre este dragão; leve uma lâmina
+de um deles.

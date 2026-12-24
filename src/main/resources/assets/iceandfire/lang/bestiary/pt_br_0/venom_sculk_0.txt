@@ -1,0 +1,38 @@
+<image><venom_sculk.png 24 75 0 0 150 122 1>
+<item><poisondragons:echo_pile 0 196 52 0.625>
+<item><poisondragons:echo_splinter 0 216 52 0.625>
+<item><minecraft:sculk_catalyst 0 236 52 0.625>
+<item><minecraft:sculk_sensor 0 256 52 0.625>
+Na Deep Dark aprendi a andar
+sobre lã. Esta fera tem o porte de
+um dragão de fogo e a pele da
+própria escuridão, com pontos que
+batem como um coração.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+As cavernas ficam na Deep Dark,
+nunca dentro de uma Cidade
+Ancestral. Um ninho de sculk na
+superfície é sinal do que há lá
+embaixo. Ele junta lascas de eco.
+
+
+
+A hora não importa: ele dorme até
+ouvir você, a até 18 blocos. O
+primeiro barulho só faz as antenas
+estalarem. O segundo o acorda, já
+com você na mira. Ande agachado.

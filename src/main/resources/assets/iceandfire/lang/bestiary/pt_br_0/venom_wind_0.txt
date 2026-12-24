@@ -1,0 +1,38 @@
+<image><venom_wind.png 24 75 0 0 150 122 1>
+<item><poisondragons:iron_pile 0 196 52 0.625>
+<item><minecraft:iron_nugget 0 216 52 0.625>
+<item><minecraft:raw_iron 0 236 52 0.625>
+<item><minecraft:lightning_rod 0 256 52 0.625>
+Branco e prateado, coberto de
+pelo em vez de escamas, com duas
+fitas de juba atrás da cabeça. Lá
+em cima, achei que era uma nuvem.
+Duas vezes.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Faz ninho no alto: picos, campinas
+de montanha e savanas de altitude.
+Para-raios coroam as torres do
+ninho. No lugar da prata, guarda
+ferro que tilinta como corrente.
+
+
+
+Cada camada do tesouro rende
+duas pepitas e, às vezes, ferro
+bruto. Quatro pepitas fazem duas
+camadas, se quiser montar um
+tesouro seu.

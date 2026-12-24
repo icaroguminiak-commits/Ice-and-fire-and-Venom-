@@ -1,0 +1,34 @@
+<image><venom_bacteria.png 15 89 0 256 246 122 0.72>
+O sopro é um feixe estreito dentro
+de uma espiral dupla rosa. Onde
+bate, terra vira micélio e flores
+viram cogumelos.
+
+
+
+
+
+
+
+
+
+
+A carga voa reta, com a mesma
+espiral, e corrompe o chão em
+volta.
+
+
+
+Infecção
+
+Pode matar. Corta a cura pela
+metade, enjoa e pula para
+qualquer criatura a até 2,5 blocos.
+Fique longe dos amigos, e dos seus
+animais.
+
+Levar outro jato faz durar mais e
+depois piorar. O conjunto completo
+das escamas dele é imune. Gelo,
+veneno, fantasma e End são as
+fraquezas.

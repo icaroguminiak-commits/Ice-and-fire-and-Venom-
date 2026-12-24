@@ -22,7 +22,7 @@ import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import org.slf4j.Logger;
 
 /**
- * Ice and Fire: Poison Dragons.
+ * Ice and Fire: Venom Dragons.
  * <p>
  * Extensão do Ice and Fire (2.1.13) que adiciona o dragão de veneno (verde-claro ao amarelo), o sistema de cruzamento
  * com genética e texturas procedurais (escamas, manchas e desenhos) para todos os dragões, e o equipamento de veneno.

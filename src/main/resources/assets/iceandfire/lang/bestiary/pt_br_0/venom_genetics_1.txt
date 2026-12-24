@@ -1,0 +1,35 @@
+<image><venom_poison.png 85 151 0 0 150 122 0.62>
+<image><venom_poison.png 398 30 170 128 150 122 0.62>
+Cores
+
+Dorso, ventre, desenho, olhos e
+chifres têm cada um o seu gene, e
+o filhote mostra a mistura das duas
+cópias. Um verde e um amarelo dão
+verde-limão.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Não há dois couros iguais, pois
+cada um é pintado a partir dos
+genes. Ainda não vi um par de
+gêmeos.

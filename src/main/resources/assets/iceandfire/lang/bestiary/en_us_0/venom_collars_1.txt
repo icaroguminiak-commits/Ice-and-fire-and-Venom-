@@ -1,0 +1,66 @@
+<image><drawings_0.png 13 52 389 1 50 50 1.1>
+<item><poisondragons:collar 0 23 98 0.4>
+<item><minecraft:totem_of_undying 0 45 98 0.4>
+<item><poisondragons:collar_totem 0 65 67 0.5625>
+<image><drawings_0.png 92 52 389 1 50 50 1.1>
+<item><poisondragons:collar 0 131 76 0.4>
+<item><minecraft:shield 0 153 76 0.4>
+<item><minecraft:diamond 0 131 98 0.4>
+<item><minecraft:diamond 0 153 98 0.4>
+<item><poisondragons:collar_bulwark 0 143 67 0.5625>
+<image><drawings_0.png 189 26 389 1 50 50 1.1>
+<item><poisondragons:collar 0 264 40 0.4>
+<item><iceandfire:troll_tusk 0 286 40 0.4>
+<item><minecraft:blaze_powder 0 264 62 0.4>
+<item><minecraft:blaze_powder 0 286 62 0.4>
+<item><poisondragons:collar_fury 0 237 42 0.5625>
+<image><drawings_0.png 268 26 389 1 50 50 1.1>
+<item><poisondragons:collar 0 373 40 0.4>
+<item><minecraft:golden_apple 0 395 40 0.4>
+<item><minecraft:glistering_melon_slice 0 373 62 0.4>
+<item><minecraft:glistering_melon_slice 0 395 62 0.4>
+<item><poisondragons:collar_vitality 0 315 42 0.5625>
+<image><drawings_0.png 189 95 389 1 50 50 1.1>
+<item><poisondragons:collar 0 264 135 0.4>
+<item><iceandfire:amphithere_feather 0 286 135 0.4>
+<item><iceandfire:amphithere_feather 0 264 157 0.4>
+<item><minecraft:phantom_membrane 0 286 157 0.4>
+<item><poisondragons:collar_wind 0 237 109 0.5625>
+These others do more:
+
+Totem Collar        Bulwark Collar
+
+
+
+
+
+
+
+Totem: saves it from death once,
+and the pendant breaks. Bulwark: 8
+armor and 4 toughness.
+
+
+
+
+
+
+
+Fury Collar        Vitality Collar
+
+
+
+
+
+
+
+Wind Collar
+
+
+
+
+
+
+
+Fury: 25% more attack. Vitality: 25%
+more health. Wind: 15% faster.

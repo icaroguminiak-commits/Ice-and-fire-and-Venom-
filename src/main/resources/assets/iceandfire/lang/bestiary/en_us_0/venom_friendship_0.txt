@@ -1,0 +1,36 @@
+Taming is not the end of it. Every
+tamed dragon, of any kind, keeps a
+friendship with its owner, from 0 to
+100%. A hatchling born to you
+starts at 25%.
+
+What it likes:
+Petting, bare hand on the head: 2%
+Brushing: 4%
+Food: 2%
+Hunting, flying and time together
+
+What it does not:
+Being hit: loses 8%
+The gene syringe: loses 5%
+Hunger
+
+
+
+
+At 100%, while you are within 24
+blocks of each other, both gain a
+gift that depends on the kind:
+Fire: 10% critical hits
+Ice: 5% less damage
+Lightning: 5% faster
+Poison: 10% to poison
+Sculk: 10% stronger in the dark
+Water: 5% more healing
+Bacteria: 2.5% life steal
+Ghost: 5% to avoid a blow
+Wind: half fall damage
+End: endermen ignore your gaze
+
+Different kinds add up. Two of the
+same do not.

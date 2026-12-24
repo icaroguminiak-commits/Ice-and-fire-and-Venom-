@@ -1,0 +1,67 @@
+<image><drawings_0.png 13 103 389 1 50 50 1.1>
+<item><poisondragons:dragonscales_jade 0 23 146 0.4>
+<item><poisondragons:dragonscales_jade 0 45 146 0.4>
+<item><poisondragons:dragonscales_jade 0 67 146 0.4>
+<item><poisondragons:dragonscales_jade 0 23 168 0.4>
+<item><poisondragons:dragonscales_jade 0 67 168 0.4>
+<item><poisondragons:armor_jade_helmet 0 65 117 0.5625>
+<image><drawings_0.png 92 103 389 1 50 50 1.1>
+<item><poisondragons:dragonscales_jade 0 131 146 0.4>
+<item><poisondragons:dragonscales_jade 0 175 146 0.4>
+<item><poisondragons:dragonscales_jade 0 131 168 0.4>
+<item><poisondragons:dragonscales_jade 0 153 168 0.4>
+<item><poisondragons:dragonscales_jade 0 175 168 0.4>
+<item><poisondragons:dragonscales_jade 0 131 190 0.4>
+<item><poisondragons:dragonscales_jade 0 153 190 0.4>
+<item><poisondragons:dragonscales_jade 0 175 190 0.4>
+<item><poisondragons:armor_jade_chestplate 0 143 117 0.5625>
+<image><drawings_0.png 189 43 389 1 50 50 1.1>
+<item><poisondragons:dragonscales_jade 0 264 64 0.4>
+<item><poisondragons:dragonscales_jade 0 286 64 0.4>
+<item><poisondragons:dragonscales_jade 0 308 64 0.4>
+<item><poisondragons:dragonscales_jade 0 264 86 0.4>
+<item><poisondragons:dragonscales_jade 0 308 86 0.4>
+<item><poisondragons:dragonscales_jade 0 264 108 0.4>
+<item><poisondragons:dragonscales_jade 0 308 108 0.4>
+<item><poisondragons:armor_jade_leggings 0 237 59 0.5625>
+<image><drawings_0.png 268 43 389 1 50 50 1.1>
+<item><poisondragons:dragonscales_jade 0 373 64 0.4>
+<item><poisondragons:dragonscales_jade 0 417 64 0.4>
+<item><poisondragons:dragonscales_jade 0 373 86 0.4>
+<item><poisondragons:dragonscales_jade 0 417 86 0.4>
+<item><poisondragons:armor_jade_boots 0 315 59 0.5625>
+As escamas se trabalham como
+qualquer chapa. Nove fazem um
+bloco, e o bloco as devolve. Cada
+cor de cada dragão tem a sua
+armadura.
+
+Elmo de Escamas  Peitoral de
+de Dragão Jade   Escamas de
+‌                       Dragão Jade
+
+
+
+
+
+
+
+
+
+
+
+Calças de           Botas de
+Escamas de        Escamas de
+Dragão Jade       Dragão Jade
+
+
+
+
+
+
+
+O conjunto completo corta o dano
+daquele dragão ou deixa você
+imune ao efeito dele. Os
+acabamentos servem nela, no aço e
+nas ligas.

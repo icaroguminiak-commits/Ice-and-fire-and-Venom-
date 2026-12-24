@@ -1,0 +1,39 @@
+<image><venom_end.png 24 75 0 0 150 122 1>
+<item><poisondragons:pearl_pile 0 196 60 0.625>
+<item><minecraft:ender_pearl 0 216 60 0.625>
+<item><minecraft:end_crystal 0 236 60 0.625>
+<item><minecraft:end_rod 0 256 60 0.625>
+A relative of the Ender Dragon
+that stayed behind in our world.
+The sky of the End shines in its
+wings, and its horns hold a crystal
+in the air.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+It lives only in the Overworld and
+only beside abandoned places:
+mineshafts, strongholds, temples,
+ruined portals, ancient cities, empty
+villages. The nest never touches
+the ruin.
+
+
+
+An End Crystal within 32 blocks
+heals it: break it first. And half of
+all arrows pass through it, as with
+an enderman, unless it suffers
+Void Touch.

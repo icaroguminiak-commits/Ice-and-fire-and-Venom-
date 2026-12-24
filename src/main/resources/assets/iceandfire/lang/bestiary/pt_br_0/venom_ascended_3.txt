@@ -1,0 +1,38 @@
+<image><venom_forms_0.png 63 37 0 256 150 122 0.72>
+<image><venom_forms_0.png 332 24 170 256 150 122 0.72>
+
+
+
+
+
+
+
+
+
+
+‌         Phyrexian (bactéria)
+
+Óleo preto: cada acerto é uma
+marca e, com dez, a vítima perde
+metade da vida e o dragão se cura.
+A carga deixa poças de óleo.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+‌           Hollow (fantasma)
+
+Um sopro que atravessa todos na
+linha. A carga, o Cero, acerta na
+hora. Nunca para de se curar e se
+desvia num piscar.

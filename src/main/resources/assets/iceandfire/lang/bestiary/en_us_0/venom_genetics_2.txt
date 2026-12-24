@@ -1,0 +1,31 @@
+Dominant and recessive
+
+Many traits do not blend. A
+dominant one shows with a single
+copy. A recessive one needs both:
+with one copy the dragon is a
+carrier, and nothing is seen.
+
+Cross two carriers and about 1
+hatchling in 4 will show the trait.
+This is how a treasure sleeps in a
+line for generations.
+
+
+
+
+
+
+
+
+An example
+
+N hides the albino gene, a.
+Na x Na gives:
+NN: normal, 1 in 4
+Na: carrier, 2 in 4
+aa: albino, 1 in 4
+
+Two albinos give only albinos. An
+albino and a pure normal give only
+carriers.

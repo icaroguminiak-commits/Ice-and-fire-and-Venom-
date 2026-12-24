@@ -1,0 +1,63 @@
+<block><iceandfire:dragon_bone_block 0 69 48 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 77 52 0.65>
+<block><iceandfire:dragon_bone_block 0 85 56 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 61 52 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 69 56 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 77 60 0.65>
+<block><iceandfire:dragon_bone_block 0 53 56 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 61 60 0.65>
+<block><iceandfire:dragon_bone_block 0 69 64 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 69 84 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 77 88 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 85 92 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 61 88 0.65>
+<block><poisondragons:dragonforge_poison_core_disabled 0 69 92 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 77 96 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 53 92 0.65>
+<block><poisondragons:dragonforge_poison_input 0 61 96 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 69 100 0.65>
+<block><iceandfire:dragon_bone_block 0 69 121 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 77 125 0.65>
+<block><iceandfire:dragon_bone_block 0 85 129 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 61 125 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 69 129 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 77 133 0.65>
+<block><iceandfire:dragon_bone_block 0 53 129 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 61 133 0.65>
+<block><iceandfire:dragon_bone_block 0 69 137 0.65>
+<item><minecraft:iron_ingot 0 171 60 0.625>
+<item><poisondragons:poison_dragon_blood 0 198 60 0.625>
+<item><poisondragons:dragonsteel_poison_ingot 0 226 60 0.625>
+Build it in three layers: dragon
+bone blocks at the corners above
+and below, the core in the middle,
+and the opening on one side.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Place iron and dragon blood inside.
+Then a dragon of the same element,
+tamed or chained nearby, must
+breathe into the opening. Each
+forge takes only the blood of its
+own kind.
+
+‌        +       =
+
+With ingots and wither bone, one
+makes tools as with any metal. With
+blocks, armor for the dragon
+itself.

@@ -1,0 +1,61 @@
+<item><poisondragons:transcendence_alloy_magma_ingot 0 32 105 0.625>
+<item><poisondragons:transcendence_alloy_permafrost_ingot 0 52 105 0.625>
+<item><poisondragons:transcendence_alloy_storm_ingot 0 72 105 0.625>
+<item><poisondragons:transcendence_alloy_decay_ingot 0 92 105 0.625>
+<item><poisondragons:transcendence_alloy_ether_ingot 0 112 105 0.625>
+<item><poisondragons:transcendence_alloy_abyssal_ingot 0 32 128 0.625>
+<item><poisondragons:transcendence_alloy_phyrexian_ingot 0 52 128 0.625>
+<item><poisondragons:transcendence_alloy_hollow_ingot 0 72 128 0.625>
+<item><poisondragons:transcendence_alloy_tornado_ingot 0 92 128 0.625>
+<item><poisondragons:transcendence_alloy_void_ingot 0 112 128 0.625>
+<image><drawings_0.png 189 60 389 1 50 50 1.1>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 286 87 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 286 109 0.4>
+<item><iceandfire:witherbone 0 286 131 0.4>
+<item><poisondragons:transcendence_alloy_magma_sword 0 237 75 0.5625>
+<image><drawings_0.png 268 60 389 1 50 50 1.1>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 373 87 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 417 87 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 373 109 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 395 109 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 417 109 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 373 131 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 395 131 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 417 131 0.4>
+<item><poisondragons:transcendence_alloy_magma_chestplate 0 315 75 0.5625>
+Which forge for which form
+Magma: fire
+Permafrost: ice
+Storm: lightning
+Decay: poison
+Ether: sculk
+Abyssal: water
+Phyrexian: bacteria
+Hollow: ghost
+Tornado: wind
+Void: End
+
+
+
+
+
+
+
+
+
+Tools and armor are made as with
+dragonsteel:
+
+Magma Alloy        Magma Alloy
+Sword                Chestplate
+
+
+
+
+
+
+
+The sword deals 30 damage and
+lasts 9,600 blows. The armor
+resists shoves, and neither fire
+nor lava destroys any of it.
