@@ -41,10 +41,16 @@ final class NestSurvey {
     static void start(ServerPlayer p, List<BlockPos> photos, Runnable done) {
         List<Runnable> work = new ArrayList<>();
         ServerLevel level = p.serverLevel();
-        for (int i = 0; i < 5; i++) {
+        for (int i = 0; i < 8; i++) {
             BlockPos at = new BlockPos(6000 + i * 9000, 160, -7000);
+            if (i == 5) {
+                work.add(() -> rarity(6000, 100000)); // cavernas raras: o amuleto tem de procurar longe
+            }
             work.add(() -> p.teleportTo(level, at.getX(), at.getY(), at.getZ(), 0F, 0F));
             work.add(() -> {
+                System.out.println("VITRINE chances das cavernas: " + PDConfig.CAVE_CHANCE.get() + " " + PDConfig.SCULK_CAVE_CHANCE.get() + " " + PDConfig.WATER_CAVE_CHANCE.get()
+                        + " " + PDConfig.BACTERIA_CAVE_CHANCE.get() + " " + PDConfig.GHOST_CAVE_CHANCE.get() + " " + PDConfig.WIND_CAVE_CHANCE.get()
+                        + "; Ice and Fire " + IafConfig.generateDragonDenChance + "; distância entre ninhos " + IafConfig.dangerousWorldGenSeparationLimit);
                 long from = System.nanoTime();
                 long[] cost = {0, 0, 0};
                 search = () -> seek(p, level, from, cost);
@@ -115,7 +121,7 @@ final class NestSurvey {
         cost[2]++;
         NestTracker.Found found = NestTracker.of(level).nearest(level, p.position(), 750, NestTracker.YOUNGER_STAGE);
         double seconds = (System.nanoTime() - from) / 1.0E9;
-        if (found != null || seconds > 60) {
+        if (found != null || seconds > 90) {
             System.out.printf("VITRINE faro em %s: %s em %.1f s; custo por olhada: média %.2f ms, pior %.2f ms, %d olhadas%n", p.blockPosition().toShortString(),
                     found == null ? "nada" : "dragão a " + (int) found.distance() + " blocos em " + BlockPos.containing(found.at()).toShortString() + (found.dragon() == null ? "" : " " + found.dragon().getType().toShortString() + " " + found.dragon().getDragonStage()), seconds, cost[0] / 1.0E6 / cost[2], cost[1] / 1.0E6, cost[2]);
             return true;
