@@ -1,8 +1,27 @@
-<image><venom_sculk.png 76 38 0 0 150 122 0.66>
-<image><venom_sculk.png 76 181 170 0 150 122 0.66>
-<image><venom_sculk.png 369 24 0 128 150 122 0.66>
-<image><venom_sculk.png 369 167 170 128 150 122 0.66>
+<image><venom_sculk.png 448 65 0 0 150 122 0.56>
+<image><venom_sculk.png 448 216 170 0 150 122 0.56>
+próprio dragão parece não sofrer
+nem com o escuro nem com o som.
 
+Voltei com o conjunto completo das
+escamas dele. Os meus passos não
+faziam barulho. Sensores, o Warden
+e a fera dormindo me ignoraram. Se
+houver luta, é de fogo, veneno e
+bactéria que ele tem medo.
+
+
+
+
+
+
+
+
+
+
+
+Estes eu desenhei de memória, de
+volta à luz.
 
 
 
@@ -20,25 +39,4 @@
 
 
 
-
 ‌                 Warden
-
-
-
-
-
-
-
-
-
-‌                    Eco
-
-
-
-
-
-
-
-
-
-‌           Ardósia Profunda

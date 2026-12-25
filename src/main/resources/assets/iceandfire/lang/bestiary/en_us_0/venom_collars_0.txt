@@ -1,23 +1,24 @@
-<image><drawings_0.png 13 86 389 1 50 50 1.1>
-<item><minecraft:leather 0 45 123 0.4>
-<item><minecraft:leather 0 23 145 0.4>
-<item><minecraft:leather 0 67 145 0.4>
-<item><minecraft:iron_nugget 0 45 167 0.4>
-<item><poisondragons:collar 0 65 101 0.5625>
-<image><drawings_0.png 92 86 389 1 50 50 1.1>
-<item><poisondragons:collar 0 131 145 0.4>
-<item><minecraft:gold_ingot 0 153 145 0.4>
-<item><minecraft:iron_nugget 0 175 145 0.4>
-<item><poisondragons:collar_bell 0 143 101 0.5625>
-<image><drawings_0.png 189 26 389 1 50 50 1.1>
-<item><poisondragons:collar 0 264 62 0.4>
-<item><minecraft:amethyst_shard 0 286 62 0.4>
-<item><poisondragons:collar_pendant 0 237 42 0.5625>
-In the inventory of a tamed dragon
-there is a slot for a collar. The
-leather can be dyed like armor,
-and if the dragon falls, the collar
-drops.
+<image><drawings_0.png 13 95 389 1 50 50 1.1>
+<item><minecraft:leather 0 45 135 0.4>
+<item><minecraft:leather 0 23 157 0.4>
+<item><minecraft:leather 0 67 157 0.4>
+<item><minecraft:iron_nugget 0 45 179 0.4>
+<item><poisondragons:collar 0 65 109 0.5625>
+<image><drawings_0.png 92 95 389 1 50 50 1.1>
+<item><poisondragons:collar 0 131 157 0.4>
+<item><minecraft:gold_ingot 0 153 157 0.4>
+<item><minecraft:iron_nugget 0 175 157 0.4>
+<item><poisondragons:collar_bell 0 143 109 0.5625>
+<image><drawings_0.png 189 69 389 1 50 50 1.1>
+<item><poisondragons:collar 0 264 121 0.4>
+<item><minecraft:amethyst_shard 0 286 121 0.4>
+<item><poisondragons:collar_pendant 0 237 84 0.5625>
+After losing sight of my dragon
+among three others of the same
+color, I made it a collar. There is a
+place for one in the inventory of
+any tamed dragon. The leather
+takes dye as armor does.
 
 Dragon Collar      Bell Collar
 
@@ -27,11 +28,15 @@ Dragon Collar      Bell Collar
 
 
 
-The bell rings as it walks.
+The bell was a mistake, as I now
+hear it in my dreams. For feast
+days I hang a stone from the
+leather. Amethyst was my first,
 
-
-
-
+though emerald, diamond, lapis,
+quartz, sapphire, redstone and
+crystals of prismarine look just as
+fine.
 
 Pendant Collar
 
@@ -41,8 +46,10 @@ Pendant Collar
 
 
 
-The pendant takes amethyst,
-emerald, diamond, lapis, quartz,
-sapphire, prismarine crystal or
-redstone. These three are for
-looks alone.
+Later I wondered whether a collar
+could do more than look well. The
+one with a totem broke on the day
+my dragon should have died, and
+the dragon lived. The bulwark I
+made from a shield; it turns away a
+good many blows.

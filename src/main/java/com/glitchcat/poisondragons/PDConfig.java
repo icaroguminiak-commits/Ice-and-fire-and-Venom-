@@ -74,6 +74,8 @@ public final class PDConfig {
     public static final ForgeConfigSpec.IntValue GHOST_CAVE_CHANCE;
 
     public static final ForgeConfigSpec.IntValue TRANSCEND_CHANCE;
+    public static final ForgeConfigSpec.DoubleValue TRANSCEND_GROWTH_PERCENT;
+    public static final ForgeConfigSpec.IntValue TRANSCEND_GROWTH_EVERY;
     public static final ForgeConfigSpec.IntValue TRANSCEND_DAYS;
     public static final ForgeConfigSpec.IntValue STAGE_SEVEN_DAYS;
     public static final ForgeConfigSpec.IntValue TRANSCEND_COOLDOWN;
@@ -211,6 +213,10 @@ public final class PDConfig {
         b.push("transcendence");
         TRANSCEND_CHANCE = b.comment("Transcender: cada tentativa de um dragão comum dá certo 1 vez em N (padrão 409600; no padrão, Alfa 309600, Tau 300300, Gama 200300 e Ômega 100055, que acompanham este valor). 1 = sempre dá certo.")
                 .defineInRange("transcendChance", 409600, 1, Integer.MAX_VALUE);
+        TRANSCEND_GROWTH_PERCENT = b.comment("Quanto a chance de um dragão cresce, em % sobre a que ele já tem, a cada transcendGrowthEvery falhas dele (0 desliga).")
+                .defineInRange("transcendGrowthPercent", 10.5D, 0.0D, 1000.0D);
+        TRANSCEND_GROWTH_EVERY = b.comment("De quantas em quantas falhas a chance cresce.")
+                .defineInRange("transcendGrowthEvery", 10, 1, 1000000);
         TRANSCEND_DAYS = b.comment("Idade mínima, em dias, para um dragão de estágio 5 tentar transcender (e chegar ao estágio 6).")
                 .defineInRange("transcendDays", 700, 0, 1000000);
         STAGE_SEVEN_DAYS = b.comment("Idade, em dias, em que um dragão transcendido chega ao estágio 7.")

@@ -1,29 +1,22 @@
-<image><drawings_0.png 13 95 389 1 50 50 1.1>
-<item><iceandfire:dragon_meal 0 23 135 0.4>
-<item><iceandfire:ambrosia 0 45 135 0.4>
-<item><iceandfire:pixie_dust 0 23 157 0.4>
-<item><iceandfire:cockatrice_eye 0 45 157 0.4>
-<item><poisondragons:mutagenic_meal 0 65 109 0.5625>
-<image><drawings_0.png 92 95 389 1 50 50 1.1>
-<item><poisondragons:mutagenic_meal 0 131 135 0.4>
-<item><iceandfire:siren_tear 0 153 135 0.4>
-<item><iceandfire:sea_serpent_fang 0 175 135 0.4>
-<item><iceandfire:hippocampus_fin 0 131 157 0.4>
-<item><minecraft:bowl 0 153 157 0.4>
-<item><poisondragons:chimera_stew 0 143 109 0.5625>
-<image><drawings_0.png 189 69 389 1 50 50 1.1>
-<item><poisondragons:chimera_stew 0 264 99 0.4>
-<item><iceandfire:hydra_heart 0 286 99 0.4>
-<item><iceandfire:cyclops_eye 0 264 121 0.4>
-<item><iceandfire:deathworm_egg_giant 0 286 121 0.4>
-<item><poisondragons:hydra_feast 0 237 84 0.5625>
-Legendary meals
-
-Fed to an adult of yours, they
-make its next brood mutate more.
-Between two parents, the stronger
-meal counts.
-
+<image><drawings_0.png 13 35 389 1 50 50 1.1>
+<item><iceandfire:dragon_meal 0 23 52 0.4>
+<item><iceandfire:ambrosia 0 45 52 0.4>
+<item><iceandfire:pixie_dust 0 23 74 0.4>
+<item><iceandfire:cockatrice_eye 0 45 74 0.4>
+<item><poisondragons:mutagenic_meal 0 65 50 0.5625>
+<image><drawings_0.png 92 35 389 1 50 50 1.1>
+<item><poisondragons:mutagenic_meal 0 131 52 0.4>
+<item><iceandfire:siren_tear 0 153 52 0.4>
+<item><iceandfire:sea_serpent_fang 0 175 52 0.4>
+<item><iceandfire:hippocampus_fin 0 131 74 0.4>
+<item><minecraft:bowl 0 153 74 0.4>
+<item><poisondragons:chimera_stew 0 143 50 0.5625>
+<image><drawings_0.png 189 26 389 1 50 50 1.1>
+<item><poisondragons:chimera_stew 0 264 40 0.4>
+<item><iceandfire:hydra_heart 0 286 40 0.4>
+<item><iceandfire:cyclops_eye 0 264 62 0.4>
+<item><iceandfire:deathworm_egg_giant 0 286 62 0.4>
+<item><poisondragons:hydra_feast 0 237 42 0.5625>
 Mutagenic Meal     Chimera Stew
 
 
@@ -32,16 +25,18 @@ Mutagenic Meal     Chimera Stew
 
 
 
+With the mutagenic meal I counted
+twice the mutations. With the chimera
+stew it was three times, and the
+rare ones came twice as often.
 
-
-
-
-
-Mutagenic Meal: twice the mutations.
-
-Chimera Stew: three times, and twice
-as many of the rare ones.
-
+The feast of the hydra I have
+served only once, for reasons
+that will be clear to anyone who
+has met a hydra. There were four
+times as many mutations, and the
+epic and legendary among them
+were four times as frequent.
 Hydra Feast
 
 
@@ -50,6 +45,3 @@ Hydra Feast
 
 
 
-Hydra Feast: four times, and epic
-and legendary ones four times as
-likely.

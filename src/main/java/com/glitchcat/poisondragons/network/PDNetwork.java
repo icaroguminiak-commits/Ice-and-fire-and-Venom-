@@ -9,7 +9,7 @@ import java.util.Optional;
 
 /** Canal de rede do mod. Novos pacotes: registrar em {@link #register()} com o próximo id. */
 public final class PDNetwork {
-    private static final String VERSION = "4";
+    private static final String VERSION = "5";
     public static final SimpleChannel CHANNEL = NetworkRegistry.newSimpleChannel(PoisonDragons.id("main"),
             () -> VERSION, VERSION::equals, VERSION::equals);
     private static int nextId = 0;

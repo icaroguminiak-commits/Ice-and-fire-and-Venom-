@@ -65,7 +65,7 @@ O [GUIA.md](GUIA.md) explica tudo em detalhe: receitas, chances, comandos e opç
   a cabeça, lamber, trazer presentes, montar guarda na sua cama, deitar junto, brincar, abrigar da chuva.
 - **Seringa de genes**: tira um gene ao acaso de um dragão (3 vezes; a quarta mata) e aplica em outro; em ovos, na
   **bancada genética**, que mostra em % quanto o ovo ainda aguenta.
-- **Transcendência**: dragões de estágio 5 com 700 dias podem tentar (1 em 409.600) virar a forma transcendida da espécie, em uma de quatro colorações (a que ele já tinha decide qual)
+- **Transcendência**: dragões de estágio 5 com 700 dias podem tentar (1 em 409.600, e a cada 10 falhas a chance cresce 10,5%) virar a forma transcendida da espécie, em uma de quatro colorações (a que ele já tinha decide qual)
   — Magma, Permafrost, Tempestade, Decadência, Ether, Abissal, Phyrexian, Hollow, Tornado ou Vazio —, com estágios 6 e 7, corpo, sopro e
   poderes próprios; no 7, +75% em tudo e os dragões menores fogem.
 - **Dragão de veneno com veias de peçonha** que pulsam, musgo nas asas e cogumelos crescendo pelo corpo.

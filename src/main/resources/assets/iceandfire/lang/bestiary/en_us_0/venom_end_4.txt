@@ -1,0 +1,19 @@
+<image><drawings_0.png 13 43 389 1 50 50 1.1>
+<item><iceandfire:dragonbone_sword 0 23 86 0.4>
+<item><poisondragons:end_dragon_blood 0 45 86 0.4>
+<item><poisondragons:dragonbone_sword_end 0 65 59 0.5625>
+<image><drawings_0.png 92 43 389 1 50 50 1.1>
+<item><poisondragons:end_dragon_blood 0 131 64 0.4>
+<item><minecraft:ender_pearl 0 153 64 0.4>
+<item><minecraft:diamond 0 131 86 0.4>
+<item><minecraft:ender_eye 0 153 86 0.4>
+<item><poisondragons:summoning_crystal_end 0 143 59 0.5625>
+End Dragonbone  End Summoning
+Sword                Crystal
+
+
+
+
+
+
+

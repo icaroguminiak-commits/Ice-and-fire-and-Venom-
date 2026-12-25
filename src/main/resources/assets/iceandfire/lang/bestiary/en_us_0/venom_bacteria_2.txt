@@ -1,8 +1,27 @@
-<image><venom_bacteria.png 76 38 0 0 150 122 0.66>
-<image><venom_bacteria.png 76 181 170 0 150 122 0.66>
-<image><venom_bacteria.png 369 24 0 128 150 122 0.66>
-<image><venom_bacteria.png 369 167 170 128 150 122 0.66>
+<image><venom_bacteria.png 448 65 0 0 150 122 0.56>
+<image><venom_bacteria.png 448 216 170 0 150 122 0.56>
+blocks. If you catch it, stay away
+from those you love.
 
+A second hit made mine last longer,
+and those after it made it worse. A
+full suit of its scales kept me clean
+from then on. Against it I would use
+ice, poison, ghosts or the End.
+
+
+
+
+
+
+
+
+
+
+
+
+I drew these through a window. A
+closed one.
 
 
 
@@ -20,25 +39,4 @@
 
 
 
-
 ‌                   Blush
-
-
-
-
-
-
-
-
-
-‌                  Orchid
-
-
-
-
-
-
-
-
-
-‌                   Rose

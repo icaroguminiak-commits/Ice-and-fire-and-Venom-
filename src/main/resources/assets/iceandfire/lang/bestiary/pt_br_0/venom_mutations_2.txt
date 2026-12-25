@@ -1,30 +1,40 @@
-Raridade
+<item><minecraft:quartz 0 22 22 0.625>
+<item><minecraft:amethyst_shard 0 42 22 0.625>
+<item><minecraft:copper_ingot 0 62 22 0.625>
+<item><minecraft:gold_ingot 0 82 22 0.625>
+<item><minecraft:diamond 0 102 22 0.625>
+<item><minecraft:netherite_scrap 0 122 22 0.625>
 
-Quando surge uma mutação nova, a
-sorte escolhe primeiro a raridade,
-e só depois qual delas:
-Comum: 45%
-Incomum: 27%
-Raro: 16%
-Épico: 9%
-Lendário: 3%
+
+
+Netherita vi uma vez só, de muito
+longe, e não existe armadura
+natural melhor. Este traço também
+é recessivo.
+
+As mutações se metem umas com as
+outras. O pelo traz uma juba; as
+penas, uma crista e um leque na
+ponta da cauda. O cromado faz
+garras de metal, e quanto mais
+caudas, mais fina é cada uma.
+
+Já me perguntaram com que
+frequência isso acontece. Pelos
+meus registros, um gene muda em
+cerca de um cruzamento a cada
+
+vinte. De cada cem mudanças, 45
+eram das comuns, 27 incomuns, 16
+raras, 9 épicas, e só 3 mereciam
+ser chamadas de lendárias.
 
 Oito patas, nove caudas, três
 cabeças e ossos de netherita são
-as lendárias.
+as lendárias. Se eu for lembrado
+por alguma coisa, gostaria que
+fosse por ter criado uma delas.
 
-
-
-
-
-
-As mutações também moldam umas
-às outras: pelo dá juba, penas dão
-crista e leque na cauda, o cromado
-deixa garras de metal, muitas
-caudas ficam mais finas.
-
-Um gene muda em cerca de 1
-cruzamento em 20. Comida melhor
-aumenta a chance; veja Oficina de
-Genes.
+Uma comida melhor parece
+aumentar as chances. Falo disso
+onde descrevo a minha oficina.

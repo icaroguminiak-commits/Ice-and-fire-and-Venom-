@@ -1,26 +1,25 @@
-<image><drawings_0.png 13 86 389 1 50 50 1.1>
-<item><minecraft:chain 0 45 123 0.4>
-<item><iceandfire:dragonbone 0 23 145 0.4>
-<item><minecraft:compass 0 45 145 0.4>
-<item><iceandfire:dragonbone 0 67 145 0.4>
-<item><minecraft:amethyst_shard 0 23 167 0.4>
-<item><minecraft:gold_ingot 0 45 167 0.4>
-<item><minecraft:amethyst_shard 0 67 167 0.4>
-<item><poisondragons:wyrmseeker_amulet 0 65 101 0.5625>
-<image><drawings_0.png 92 86 389 1 50 50 1.1>
-<item><minecraft:echo_shard 0 131 123 0.4>
-<item><minecraft:ender_eye 0 153 123 0.4>
-<item><minecraft:echo_shard 0 175 123 0.4>
-<item><minecraft:diamond 0 131 145 0.4>
-<item><poisondragons:wyrmseeker_amulet 0 153 145 0.4>
-<item><minecraft:diamond 0 175 145 0.4>
-<item><minecraft:echo_shard 0 131 167 0.4>
-<item><minecraft:netherite_ingot 0 153 167 0.4>
-<item><minecraft:echo_shard 0 175 167 0.4>
-<item><poisondragons:greater_wyrmseeker_amulet 0 143 101 0.5625>
-To find the great ones I made an
-amulet. Wear it as a necklace or
-hold it in the off hand.
+<image><drawings_0.png 13 78 389 1 50 50 1.1>
+<item><minecraft:chain 0 45 111 0.4>
+<item><iceandfire:dragonbone 0 23 133 0.4>
+<item><minecraft:compass 0 45 133 0.4>
+<item><iceandfire:dragonbone 0 67 133 0.4>
+<item><minecraft:amethyst_shard 0 23 155 0.4>
+<item><minecraft:gold_ingot 0 45 155 0.4>
+<item><minecraft:amethyst_shard 0 67 155 0.4>
+<item><poisondragons:wyrmseeker_amulet 0 65 92 0.5625>
+<image><drawings_0.png 92 78 389 1 50 50 1.1>
+<item><minecraft:echo_shard 0 131 111 0.4>
+<item><minecraft:ender_eye 0 153 111 0.4>
+<item><minecraft:echo_shard 0 175 111 0.4>
+<item><minecraft:diamond 0 131 133 0.4>
+<item><poisondragons:wyrmseeker_amulet 0 153 133 0.4>
+<item><minecraft:diamond 0 175 133 0.4>
+<item><minecraft:echo_shard 0 131 155 0.4>
+<item><minecraft:netherite_ingot 0 153 155 0.4>
+<item><minecraft:echo_shard 0 175 155 0.4>
+<item><poisondragons:greater_wyrmseeker_amulet 0 143 92 0.5625>
+great ones. It works as a necklace
+or in the off hand.
 
 Wyrmseeker        Greater
 Amulet               Wyrmseeker
@@ -32,21 +31,25 @@ Amulet               Wyrmseeker
 
 
 
-The first seeks wild stage 5
-dragons within 256 blocks, in lands
-already explored.
+The first I made feels wild dragons
+of the fifth stage within 256 blocks,
+though only where someone has
+already been. The greater one
+took me another year. It feels the
+fourth stage too, as far as 750
 
+blocks, even in lands nobody has
+seen. There it may need up to a
+minute to answer.
 
+Close your eyes and listen: it
+chimes from the side where the
+dragon lies, faster and higher as
+one gets near. With open eyes, a
+violet streak shows the way.
 
-The greater one seeks stages 4
-and 5 within 750 blocks, even where
-nobody has been. In new lands,
-give it from a few seconds to a
-minute.
-
-It chimes from the direction of the
-dragon, faster and higher as you
-get closer, and a violet streak
-points the way. Within 40 blocks the
-dragon glows through walls. Sneak
-and use it to silence it.
+Within 40 blocks I could see the
+beast glow through the stone. Know
+that it cannot hear the chime, but
+your own nerves can. Sneaking
+while using the amulet silences it.

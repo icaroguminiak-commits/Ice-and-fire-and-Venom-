@@ -1,8 +1,27 @@
-<image><venom_water.png 76 38 0 0 150 122 0.66>
-<image><venom_water.png 76 181 170 0 150 122 0.66>
-<image><venom_water.png 369 24 0 128 150 122 0.66>
-<image><venom_water.png 369 167 170 128 150 122 0.66>
+<image><venom_water.png 448 65 0 0 150 122 0.56>
+<image><venom_water.png 448 216 170 0 150 122 0.56>
+again. Endermen, blazes and all who
+fear water are wounded by it.
 
+In a full suit of its scales I spent
+a whole day on the sea floor,
+breathing as I do now, and never
+felt soaked. Ice, lightning and
+bacteria are its weaknesses.
+
+
+
+
+
+
+
+
+
+
+
+
+Salt has spoiled some of these
+drawings.
 
 
 
@@ -20,25 +39,4 @@
 
 
 
-
 ‌                   Shoal
-
-
-
-
-
-
-
-
-
-‌                 Lagoon
-
-
-
-
-
-
-
-
-
-‌                   Tide

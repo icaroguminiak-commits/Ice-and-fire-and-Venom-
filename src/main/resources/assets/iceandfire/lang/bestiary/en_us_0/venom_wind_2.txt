@@ -1,8 +1,9 @@
-<image><venom_wind.png 76 38 0 0 150 122 0.66>
-<image><venom_wind.png 76 181 170 0 150 122 0.66>
-<image><venom_wind.png 369 24 0 128 150 122 0.66>
-<image><venom_wind.png 369 167 170 128 150 122 0.66>
-
+<image><venom_wind.png 103 81 0 0 150 122 0.56>
+<image><venom_wind.png 103 233 170 0 150 122 0.56>
+<image><venom_wind.png 448 31 0 128 150 122 0.56>
+<image><venom_wind.png 448 183 170 128 150 122 0.56>
+Drawn quickly, as they never stay
+still.
 
 
 
@@ -20,7 +21,6 @@
 
 
 
-
 ‌                Stainless
 
 
@@ -30,9 +30,7 @@
 
 
 
-
 ‌                  Cirrus
-
 
 
 

@@ -1,0 +1,25 @@
+<image><drawings_0.png 13 69 389 1 50 50 1.1>
+<item><minecraft:paper 0 23 99 0.4>
+<item><minecraft:ink_sac 0 45 99 0.4>
+<item><minecraft:gold_nugget 0 23 121 0.4>
+<item><minecraft:string 0 45 121 0.4>
+<item><poisondragons:adoption_papers 0 65 84 0.5625>
+termo no próprio dragão e o
+entreguei ao meu amigo, que depois
+o usou no mesmo dragão.
+
+Termo de Adoção
+
+
+
+
+
+
+
+Não funciona com um filhote de
+primeiro estágio. Nem com um que
+goste demais de você: passando de
+60 partes em cem de amizade, o meu
+se sentou e se recusou a ir.
+Rasguei o papel e não tentei de
+novo.

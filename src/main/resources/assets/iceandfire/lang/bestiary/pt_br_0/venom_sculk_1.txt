@@ -1,7 +1,25 @@
-<image><venom_sculk.png 15 76 0 256 246 122 0.72>
-Ele sopra anéis de som. Eles
-ignoram a armadura, escurecem a
-visão e deixam sculk no chão.
+<item><poisondragons:echo_pile 0 42 22 0.625>
+<item><poisondragons:echo_splinter 0 62 22 0.625>
+<item><minecraft:sculk_catalyst 0 82 22 0.625>
+<item><minecraft:sculk_sensor 0 102 22 0.625>
+<image><venom_sculk.png 284 24 0 256 246 122 0.72>
+
+
+
+Dia e noite não significam nada
+para ele. Dorme até ouvir algo, e
+ouve a até 18 blocos. No meu
+primeiro passo descuidado, só as
+antenas estalaram. No segundo ele
+já estava acordado, olhando para
+mim. Ande agachado!
+
+Ele não sopra chamas, e sim anéis
+de som. A minha armadura não
+serviu de nada contra eles.
+Escureceram a minha visão e
+deixaram manchas de sculk onde
+bateram.
 
 
 
@@ -12,23 +30,16 @@ visão e deixam sculk no chão.
 
 
 
-A carga é a explosão sônica do
-Warden: atravessa paredes, por 22
-a 46 blocos.
 
 
 
+Eu me escondi atrás de uma
+parede, o que foi tolice. O grito
+dele é o do Warden e atravessa a
+pedra, por 22 blocos num jovem e
+46 no mais velho.
 
-Escuridão
-
-Sopro, mordida e lâmina trazem a
-mesma Escuridão do Warden. O
-próprio dragão não sofre nem com
-ela nem com o som.
-
-Um conjunto completo das escamas
-dele cala os seus passos: nem
-sensores, nem o Warden, nem o
-dragão dormindo ouvem você. Fogo,
-veneno e bactéria são as
-fraquezas.
+Seja pelo sopro, pela mordida ou
+por uma lâmina feita dos ossos
+dele, cai sobre a vítima a mesma
+Escuridão que o Warden traz. O

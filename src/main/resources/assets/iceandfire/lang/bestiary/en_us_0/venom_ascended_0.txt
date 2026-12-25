@@ -1,5 +1,8 @@
-<image><venom_forms_0.png 63 37 0 0 150 122 0.72>
-<image><venom_forms_0.png 332 24 170 0 150 122 0.72>
+<image><venom_forms_0.png 63 89 0 0 150 122 0.72>
+Ten kinds of dragon, ten forms. I
+have now seen each of them, and I
+draw them here so that nobody has
+to come as close as I did.
 
 
 
@@ -10,29 +13,14 @@
 
 
 
-‌              Magma (fire)
-
-Molten breath that burns and melts
-armor. The charge is a bomb of
-lava. Heals in fire and lava.
+‌                  Magma
 
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-‌            Permafrost (ice)
-
-It freezes little by little, until you
-stand in a block of ice. The charge
-tears a row of spikes from the
-ground. Heals in snowy lands.
+Magma was the old fire dragon of
+whom I spoke. Its breath burns and
+melts the armor off your back, and
+it spits bombs of lava. It bathed in
+lava and fire, and came out healed.

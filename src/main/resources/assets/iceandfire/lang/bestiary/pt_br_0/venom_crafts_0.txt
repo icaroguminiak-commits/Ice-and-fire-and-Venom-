@@ -1,20 +1,20 @@
-<image><drawings_0.png 13 103 389 1 50 50 1.1>
-<item><poisondragons:dragonscales_jade 0 23 146 0.4>
-<item><poisondragons:dragonscales_jade 0 45 146 0.4>
-<item><poisondragons:dragonscales_jade 0 67 146 0.4>
-<item><poisondragons:dragonscales_jade 0 23 168 0.4>
-<item><poisondragons:dragonscales_jade 0 67 168 0.4>
-<item><poisondragons:armor_jade_helmet 0 65 117 0.5625>
-<image><drawings_0.png 92 103 389 1 50 50 1.1>
-<item><poisondragons:dragonscales_jade 0 131 146 0.4>
-<item><poisondragons:dragonscales_jade 0 175 146 0.4>
-<item><poisondragons:dragonscales_jade 0 131 168 0.4>
-<item><poisondragons:dragonscales_jade 0 153 168 0.4>
-<item><poisondragons:dragonscales_jade 0 175 168 0.4>
-<item><poisondragons:dragonscales_jade 0 131 190 0.4>
-<item><poisondragons:dragonscales_jade 0 153 190 0.4>
-<item><poisondragons:dragonscales_jade 0 175 190 0.4>
-<item><poisondragons:armor_jade_chestplate 0 143 117 0.5625>
+<image><drawings_0.png 13 129 389 1 50 50 1.1>
+<item><poisondragons:dragonscales_jade 0 23 182 0.4>
+<item><poisondragons:dragonscales_jade 0 45 182 0.4>
+<item><poisondragons:dragonscales_jade 0 67 182 0.4>
+<item><poisondragons:dragonscales_jade 0 23 204 0.4>
+<item><poisondragons:dragonscales_jade 0 67 204 0.4>
+<item><poisondragons:armor_jade_helmet 0 65 143 0.5625>
+<image><drawings_0.png 92 129 389 1 50 50 1.1>
+<item><poisondragons:dragonscales_jade 0 131 182 0.4>
+<item><poisondragons:dragonscales_jade 0 175 182 0.4>
+<item><poisondragons:dragonscales_jade 0 131 204 0.4>
+<item><poisondragons:dragonscales_jade 0 153 204 0.4>
+<item><poisondragons:dragonscales_jade 0 175 204 0.4>
+<item><poisondragons:dragonscales_jade 0 131 226 0.4>
+<item><poisondragons:dragonscales_jade 0 153 226 0.4>
+<item><poisondragons:dragonscales_jade 0 175 226 0.4>
+<item><poisondragons:armor_jade_chestplate 0 143 143 0.5625>
 <image><drawings_0.png 189 43 389 1 50 50 1.1>
 <item><poisondragons:dragonscales_jade 0 264 64 0.4>
 <item><poisondragons:dragonscales_jade 0 286 64 0.4>
@@ -30,18 +30,18 @@
 <item><poisondragons:dragonscales_jade 0 373 86 0.4>
 <item><poisondragons:dragonscales_jade 0 417 86 0.4>
 <item><poisondragons:armor_jade_boots 0 315 59 0.5625>
-As escamas se trabalham como
-qualquer chapa. Nove fazem um
-bloco, e o bloco as devolve. Cada
-cor de cada dragão tem a sua
+Encerro com alguns assuntos
+menores da oficina. As escamas
+destes dragões se trabalham como
+quaisquer outras. Nove delas
+fazem um bloco, que as devolve
+quando preciso, e cada cor de
+cada dragão tem a sua própria
 armadura.
 
 Elmo de Escamas  Peitoral de
 de Dragão Jade   Escamas de
 ‌                       Dragão Jade
-
-
-
 
 
 
@@ -60,8 +60,13 @@ Dragão Jade       Dragão Jade
 
 
 
-O conjunto completo corta o dano
-daquele dragão ou deixa você
-imune ao efeito dele. Os
-acabamentos servem nela, no aço e
-nas ligas.
+Vestindo o conjunto inteiro, ou
+fiquei imune ao que aquele dragão
+faz, ou sofri só a metade. Os
+acabamentos podem ser postos
+nela, e também no aço dracônico e
+nas ligas. Vaidade não é pecado na
+minha idade.
+
+O dragão de veneno me ensinou a
+dar valor à esmeralda. Parti uma

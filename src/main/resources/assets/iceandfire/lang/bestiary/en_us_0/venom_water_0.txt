@@ -1,13 +1,11 @@
-<image><venom_water.png 24 75 0 0 150 122 1>
-<item><poisondragons:prismarine_pile 0 196 60 0.625>
-<item><minecraft:prismarine_shard 0 216 60 0.625>
-<item><minecraft:prismarine_crystals 0 236 60 0.625>
-<item><minecraft:sea_lantern 0 256 60 0.625>
-I took it for a reef until the reef
-opened its eyes. Kin to the ice
-dragon, it carries coral for horns,
-the gills of an axolotl and a beard
-of kelp.
+<image><venom_water.png 218 19 0 0 150 122 1>
+I had moored my boat to a reef for
+the night. In the morning, the reef
+opened its eyes. The beast has the
+body of an ice dragon, but its
+horns are coral, it has the gills of
+an axolotl, and it wears a beard of
+kelp.
 
 
 
@@ -23,17 +21,22 @@ of kelp.
 
 
 
-Its caves lie under the bed of
-oceans, beaches and rivers, walled
-with prismarine. On open sea the
-roost is a small island. It hoards
-prismarine where others keep
+
+
+
+
+
+
+
+
+
+
+
+
+Its caves lie beneath the bed of
+oceans, beaches and rivers, and
+their walls are of prismarine. Out
+at sea I also saw nests on small
+islands no map of mine had shown.
+It keeps prismarine as others keep
 silver.
-
-
-
-It breathes water, no current can
-move it, and it swims far faster
-than an ice dragon, even with a
-rider. It leaves the water only to
-chase prey.

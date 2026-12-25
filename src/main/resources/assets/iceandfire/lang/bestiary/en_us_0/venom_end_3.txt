@@ -1,36 +1,37 @@
-<item><poisondragons:dragonegg_void 0 42 44 0.625>
-<item><poisondragons:dragonegg_endstone 0 62 44 0.625>
-<item><poisondragons:dragonegg_purpur 0 82 44 0.625>
-<item><poisondragons:dragonegg_pearl 0 102 44 0.625>
-<image><drawings_0.png 13 112 389 1 50 50 1.1>
-<item><minecraft:chorus_fruit 0 23 158 0.4>
-<item><minecraft:ender_pearl 0 45 158 0.4>
-<item><minecraft:beetroot 0 23 180 0.4>
-<item><minecraft:bowl 0 45 180 0.4>
-<item><poisondragons:end_stew 0 65 126 0.5625>
-<item><poisondragons:end_dragon_blood 0 186 37 0.625>
-<item><poisondragons:end_dragon_heart 0 206 37 0.625>
-<item><poisondragons:end_dragon_flesh 0 226 37 0.625>
-<item><poisondragons:dragonscales_void 0 246 37 0.625>
-<item><poisondragons:dragon_skull_end 0 266 37 0.625>
-<image><drawings_0.png 189 86 389 1 50 50 1.1>
-<item><iceandfire:dragonbone_sword 0 264 145 0.4>
-<item><poisondragons:end_dragon_blood 0 286 145 0.4>
-<item><poisondragons:dragonbone_sword_end 0 237 101 0.5625>
-<image><drawings_0.png 268 86 389 1 50 50 1.1>
-<item><poisondragons:end_dragon_blood 0 373 123 0.4>
-<item><minecraft:ender_pearl 0 395 123 0.4>
-<item><minecraft:diamond 0 373 145 0.4>
-<item><minecraft:ender_eye 0 395 145 0.4>
-<item><poisondragons:summoning_crystal_end 0 315 101 0.5625>
-The egg hatches on end stone, end
-stone bricks, purpur or obsidian, in
-about six minutes.
+<item><poisondragons:dragonegg_void 0 42 67 0.625>
+<item><poisondragons:dragonegg_endstone 0 62 67 0.625>
+<item><poisondragons:dragonegg_purpur 0 82 67 0.625>
+<item><poisondragons:dragonegg_pearl 0 102 67 0.625>
+<image><drawings_0.png 189 26 389 1 50 50 1.1>
+<item><minecraft:chorus_fruit 0 264 40 0.4>
+<item><minecraft:ender_pearl 0 286 40 0.4>
+<item><minecraft:beetroot 0 264 62 0.4>
+<item><minecraft:bowl 0 286 62 0.4>
+<item><poisondragons:end_stew 0 237 42 0.5625>
+<item><poisondragons:end_dragon_blood 0 186 105 0.625>
+<item><poisondragons:end_dragon_heart 0 206 105 0.625>
+<item><poisondragons:end_dragon_flesh 0 226 105 0.625>
+<item><poisondragons:dragonscales_void 0 246 105 0.625>
+<item><poisondragons:dragon_skull_end 0 266 105 0.625>
+I had brought some end stone from
+an old journey and used it as a
+shelf. The egg I left there hatched
+in six minutes. Bricks of the same
+stone, purpur and obsidian give the
+same result.
 
 
 
-A grown pair fed with this stew will
-breed:
+The pair would vanish every time I
+came near with food. For this stew
+they stayed.
+
+
+
+
+
+
+
 
 End Stew
 
@@ -40,23 +41,14 @@ End Stew
 
 
 
+The scales stayed cold in my
+hands, even by the fire. The flesh
+carries the Void Touch, and tastes
+of nothing whatsoever.
 
 
 
-Its scales are cold even beside a
-fire. Eating the flesh brings the
-Void Touch.
-
-
-
-End Dragonbone  End Summoning
-Sword                Crystal
-
-
-
-
-
-
-
-The sword brings the Void Touch.
-No enderman escapes it.
+The sword passes the Void Touch
+on to its victims. Since I began to
+carry it, no enderman has escaped
+me.

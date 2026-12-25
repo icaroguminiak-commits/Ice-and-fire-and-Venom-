@@ -1,29 +1,22 @@
-<image><drawings_0.png 13 103 389 1 50 50 1.1>
-<item><iceandfire:dragon_meal 0 23 146 0.4>
-<item><iceandfire:ambrosia 0 45 146 0.4>
-<item><iceandfire:pixie_dust 0 23 168 0.4>
-<item><iceandfire:cockatrice_eye 0 45 168 0.4>
-<item><poisondragons:mutagenic_meal 0 65 117 0.5625>
-<image><drawings_0.png 92 103 389 1 50 50 1.1>
-<item><poisondragons:mutagenic_meal 0 131 146 0.4>
-<item><iceandfire:siren_tear 0 153 146 0.4>
-<item><iceandfire:sea_serpent_fang 0 175 146 0.4>
-<item><iceandfire:hippocampus_fin 0 131 168 0.4>
-<item><minecraft:bowl 0 153 168 0.4>
-<item><poisondragons:chimera_stew 0 143 117 0.5625>
-<image><drawings_0.png 189 86 389 1 50 50 1.1>
-<item><poisondragons:chimera_stew 0 264 123 0.4>
-<item><iceandfire:hydra_heart 0 286 123 0.4>
-<item><iceandfire:cyclops_eye 0 264 145 0.4>
-<item><iceandfire:deathworm_egg_giant 0 286 145 0.4>
-<item><poisondragons:hydra_feast 0 237 101 0.5625>
-Comidas lendárias
-
-Dadas a um adulto seu, fazem a
-próxima ninhada mudar mais. Entre
-os dois pais, vale a comida mais
-forte.
-
+<image><drawings_0.png 13 43 389 1 50 50 1.1>
+<item><iceandfire:dragon_meal 0 23 64 0.4>
+<item><iceandfire:ambrosia 0 45 64 0.4>
+<item><iceandfire:pixie_dust 0 23 86 0.4>
+<item><iceandfire:cockatrice_eye 0 45 86 0.4>
+<item><poisondragons:mutagenic_meal 0 65 59 0.5625>
+<image><drawings_0.png 92 43 389 1 50 50 1.1>
+<item><poisondragons:mutagenic_meal 0 131 64 0.4>
+<item><iceandfire:siren_tear 0 153 64 0.4>
+<item><iceandfire:sea_serpent_fang 0 175 64 0.4>
+<item><iceandfire:hippocampus_fin 0 131 86 0.4>
+<item><minecraft:bowl 0 153 86 0.4>
+<item><poisondragons:chimera_stew 0 143 59 0.5625>
+<image><drawings_0.png 189 60 389 1 50 50 1.1>
+<item><poisondragons:chimera_stew 0 264 87 0.4>
+<item><iceandfire:hydra_heart 0 286 87 0.4>
+<item><iceandfire:cyclops_eye 0 264 109 0.4>
+<item><iceandfire:deathworm_egg_giant 0 286 109 0.4>
+<item><poisondragons:hydra_feast 0 237 75 0.5625>
 Ração                Ensopado
 Mutagênica          Quimera
 
@@ -33,15 +26,19 @@ Mutagênica          Quimera
 
 
 
+Com a ração mutagênica contei o
+dobro de mutações. Com o
+ensopado quimera foi o triplo, e as
+raras vieram duas vezes mais.
 
+O banquete da hidra eu servi uma
+vez só, por motivos claros para
+quem já encontrou uma hidra.
+Houve quatro vezes mais mutações,
+e entre elas as épicas e lendárias
 
-
-
-Ração Mutagênica: o dobro de
-mutações.
-
-Ensopado Quimera: o triplo, e o
-dobro das raras.
+foram quatro vezes mais
+frequentes.
 
 Banquete da
 Hidra
@@ -52,6 +49,3 @@ Hidra
 
 
 
-Banquete da Hidra: quatro vezes, e
-as épicas e lendárias quatro
-vezes mais prováveis.

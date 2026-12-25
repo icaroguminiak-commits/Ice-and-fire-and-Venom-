@@ -1,13 +1,11 @@
-<image><venom_sculk.png 24 75 0 0 150 122 1>
-<item><poisondragons:echo_pile 0 196 52 0.625>
-<item><poisondragons:echo_splinter 0 216 52 0.625>
-<item><minecraft:sculk_catalyst 0 236 52 0.625>
-<item><minecraft:sculk_sensor 0 256 52 0.625>
-In the Deep Dark I learned to walk
-on wool. This beast has the build of
-a fire dragon and the skin of the
-dark itself, with spots that beat like
-a heart.
+<image><venom_sculk.png 218 19 0 0 150 122 1>
+I am writing this by a very small
+candle. In the Deep Dark, where I
+believed only the Warden lived,
+there sleeps a dragon as large as
+a fire dragon. Its skin is made of
+the dark itself, with spots that beat
+like a heart.
 
 
 
@@ -23,17 +21,21 @@ a heart.
 
 
 
-Its caves are in the Deep Dark,
-never inside an Ancient City. A
-sculk roost on the surface is a
-sign of what lies far below. It
+
+
+
+
+
+
+
+
+
+
+
+
+I found its caves all over the Deep
+Dark, but never inside an Ancient
+City. On the surface there are
+smaller nests of sculk, and I
+learned to dig below them. It
 hoards splinters of echo shards.
-
-
-
-The hour means nothing to it: it
-sleeps until it hears you, from up
-to 18 blocks. The first noise only
-makes its antennae click. The
-second wakes it, with you as its
-target. Sneak.

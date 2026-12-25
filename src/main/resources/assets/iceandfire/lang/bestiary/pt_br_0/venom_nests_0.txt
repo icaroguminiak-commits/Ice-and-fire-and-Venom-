@@ -1,40 +1,47 @@
-<item><poisondragons:emerald_pile 0 168 67 0.625>
-<item><poisondragons:echo_pile 0 188 67 0.625>
-<item><poisondragons:prismarine_pile 0 207 67 0.625>
-<item><poisondragons:coal_pile 0 226 67 0.625>
-<item><poisondragons:ectoplasm_pile 0 246 67 0.625>
-<item><poisondragons:iron_pile 0 265 67 0.625>
-<item><poisondragons:pearl_pile 0 285 67 0.625>
-Cada dragão dessas novas
-espécies faz dois tipos de ninho,
-como os de fogo e de gelo.
+<item><poisondragons:emerald_pile 0 168 90 0.625>
+<item><poisondragons:echo_pile 0 188 90 0.625>
+<item><poisondragons:prismarine_pile 0 207 90 0.625>
+<item><poisondragons:coal_pile 0 226 90 0.625>
+<item><poisondragons:ectoplasm_pile 0 246 90 0.625>
+<item><poisondragons:iron_pile 0 265 90 0.625>
+<item><poisondragons:pearl_pile 0 285 90 0.625>
+Depois de tantas viagens, comecei a
+ver uma ordem nas casas destes
+dragões. Cada espécie faz dois
+tipos de ninho, como os dragões de
+fogo e de gelo.
 
-Na superfície, o ninho aberto: uma
-clareira com um dragão de estágio
-3, montes de tesouro, baús e
-torres do material dele.
+O primeiro fica a céu aberto: uma
+clareira com um dragão jovem, de
+terceiro estágio, algum tesouro,
+baús e torres feitas do que o
+elemento dele prefere.
 
-No subsolo, a caverna: um dragão
-de estágio 4 ou 5, dormindo, e muito
-mais tesouro. Só nos baús de lá
-encontrei sangue.
-
-
-
-
-
-
-
-Veneno: pântanos, selvas
-Sculk: sobre a Deep Dark
-Água: mares, praias, rios
-Bactéria: cogumelos, mata escura
-Fantasma: taigas, colinas ventosas
-Vento: picos, planaltos
-End: ao lado de ruínas
+O segundo é uma caverna, e lá
+dorme um de quarto ou quinto
+estágio, sobre muito mais tesouro.
+Só naqueles baús encontrei
+sangue de dragão.
 
 
 
-Os ninhos só aparecem em terras
-que ninguém pisou. Por onde já
-passei, nada novo vai nascer.
+Para quem vier depois de mim: o de
+veneno fica em pântanos e selvas,
+o de água em mares, praias e rios,
+o de vento em picos e planaltos. O
+de bactéria prefere campos de
+cogumelos e matas escuras. O
+fantasma assombra taigas antigas
+e colinas ventosas. Os ninhos de
+sculk ficam sobre a Deep Dark, e
+os do End ao lado de ruínas.
+
+
+
+Voltei a vales antigos esperando
+ninhos novos e não achei nenhum.
+Eles só existem em terras onde
+ninguém pisou ainda.
+
+Eu me cansei de andar sem rumo e
+fiz um amuleto que sente os

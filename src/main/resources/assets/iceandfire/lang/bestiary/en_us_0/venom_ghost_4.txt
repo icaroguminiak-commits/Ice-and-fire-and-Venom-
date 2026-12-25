@@ -1,0 +1,20 @@
+<image><drawings_0.png 13 52 389 1 50 50 1.1>
+<item><iceandfire:dragonbone_sword 0 23 98 0.4>
+<item><poisondragons:ghost_dragon_blood 0 45 98 0.4>
+<item><poisondragons:dragonbone_sword_ghost 0 65 67 0.5625>
+<image><drawings_0.png 92 52 389 1 50 50 1.1>
+<item><poisondragons:ghost_dragon_blood 0 131 76 0.4>
+<item><minecraft:ender_pearl 0 153 76 0.4>
+<item><minecraft:diamond 0 131 98 0.4>
+<item><minecraft:phantom_membrane 0 153 98 0.4>
+<item><poisondragons:summoning_crystal_ghost 0 143 67 0.5625>
+Ghost                Ghost Summoning
+Dragonbone        Crystal
+Sword
+
+
+
+
+
+
+

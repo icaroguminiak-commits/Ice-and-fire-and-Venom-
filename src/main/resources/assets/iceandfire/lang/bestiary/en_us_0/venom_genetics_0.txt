@@ -1,45 +1,48 @@
-<item><iceandfire:fire_stew 0 186 67 0.625>
-<item><iceandfire:frost_stew 0 206 67 0.625>
-<item><iceandfire:lightning_stew 0 226 67 0.625>
-<item><poisondragons:poison_stew 0 246 67 0.625>
-<item><poisondragons:sculk_stew 0 266 67 0.625>
-<item><poisondragons:water_stew 0 186 90 0.625>
-<item><poisondragons:bacteria_stew 0 206 90 0.625>
-<item><poisondragons:ghost_stew 0 226 90 0.625>
-<item><poisondragons:wind_stew 0 246 90 0.625>
-<item><poisondragons:end_stew 0 266 90 0.625>
-Why do two hatchlings of the same
-nest differ? I kept notes for
-years, and it comes down to this: a
-dragon carries two copies of each
-gene, one from the mother and one
-from the father. It passes on only
-one of them, at random.
+<item><iceandfire:fire_stew 0 186 60 0.625>
+<item><iceandfire:frost_stew 0 206 60 0.625>
+<item><iceandfire:lightning_stew 0 226 60 0.625>
+<item><poisondragons:poison_stew 0 246 60 0.625>
+<item><poisondragons:sculk_stew 0 266 60 0.625>
+<item><poisondragons:water_stew 0 186 82 0.625>
+<item><poisondragons:bacteria_stew 0 206 82 0.625>
+<item><poisondragons:ghost_stew 0 226 82 0.625>
+<item><poisondragons:wind_stew 0 246 82 0.625>
+<item><poisondragons:end_stew 0 266 82 0.625>
+Two hatchlings of the same nest
+were born to me on the same night,
+and they looked nothing alike. This
+question has cost me many years
+and a great deal of paper.
 
-This holds for every kind, fire, ice
-and lightning included. Wild ones
-look as they always did: the
-inheritance shows in those that are
-bred.
+What I came to believe is this: a
+dragon carries everything twice,
+once from its mother and once
+from its father. To its young it
+gives only one of the two, and
+chance decides which.
 
-
-
-
-
-
-
-To breed:
-
-Take a male and a female of the
-same kind, both adults (stage 4 or
-5), and feed each the stew of their
-kind. They will lay an egg carrying
-the genes of the hatchling.
-
+I tested it with every kind I could
+keep, fire, ice and lightning among
+them, and it holds for all. In those
+three the wild ones look as they
+always did. It is only in the young
+born under our roofs that the
+inheritance comes to light.
+To have young, I bring together a
+male and a female of the same kind,
+both fully grown, that is, of the
+fourth or fifth stage. Each must
+eat the stew of its kind. The egg
+follows shortly after.
 
 
 
 
 
-An egg can be broken and carried:
-the genes stay in it.
+
+I feared that moving the egg would
+spoil it. It does not. I have broken
+one loose, carried it across an
+ocean and set it down again, and
+the hatchling was the one its
+parents had made.

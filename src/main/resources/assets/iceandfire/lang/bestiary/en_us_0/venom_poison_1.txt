@@ -1,8 +1,24 @@
-<image><venom_poison.png 15 89 0 256 246 122 0.72>
+<item><poisondragons:emerald_pile 0 42 22 0.625>
+<item><poisondragons:emerald_nugget 0 62 22 0.625>
+<item><poisondragons:poison_lily 0 82 22 0.625>
+<item><poisondragons:blighted_grass 0 102 22 0.625>
+<image><venom_poison.png 284 24 0 256 246 122 0.72>
+
+
+
+I watched one for a week. It hunted
+from dusk until dawn and slept
+through the day, except when it
+rained. I now travel on dry
+mornings and look for poison lilies,
+as they only grow near its home.
+
 Its breath is a stream of toxic gas.
-Grass, dirt and stone turn blighted
-for a while, plants wither, and a
-cloud may linger on the ground.
+I saw grass, dirt and even stone
+turn blighted under it, and every
+plant wither. The ground
+recovered after a while, though a
+cloud often stayed behind.
 
 
 
@@ -13,20 +29,17 @@ cloud may linger on the ground.
 
 
 
-Older ones also spit a ball of
-venom that bursts into a large
-cloud.
 
 
 
-Dragon Venom
 
-Do not mistake it for common poison.
-This one can kill, and each level
-eats away 2 points of armor.
+The older ones can also spit a ball
+of venom, which bursts into a much
+larger cloud. I lost a good horse
+to one.
 
-A full set of its scales makes the
-wearer immune to poison and venom
-alike. Fire, water, ghosts and wind
-get the better of this dragon;
-bring a blade of one of them.
+I took it for common poison and
+waited for it to pass. That was
+nearly my last mistake. This is
+Dragon Venom, and unlike the
+poison of spiders it does kill. It

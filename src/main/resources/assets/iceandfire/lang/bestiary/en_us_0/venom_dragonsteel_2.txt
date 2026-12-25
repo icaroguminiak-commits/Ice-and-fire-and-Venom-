@@ -1,60 +1,61 @@
-<image><drawings_0.png 13 52 389 1 50 50 1.1>
-<item><poisondragons:dragonsteel_poison_ingot 0 45 76 0.4>
-<item><poisondragons:dragonsteel_poison_ingot 0 45 98 0.4>
-<item><iceandfire:witherbone 0 45 120 0.4>
-<item><poisondragons:dragonsteel_poison_sword 0 65 67 0.5625>
-<image><drawings_0.png 92 52 389 1 50 50 1.1>
-<item><poisondragons:dragonsteel_poison_ingot 0 131 76 0.4>
-<item><poisondragons:dragonsteel_poison_ingot 0 175 76 0.4>
-<item><poisondragons:dragonsteel_poison_ingot 0 131 98 0.4>
-<item><poisondragons:dragonsteel_poison_ingot 0 153 98 0.4>
-<item><poisondragons:dragonsteel_poison_ingot 0 175 98 0.4>
-<item><poisondragons:dragonsteel_poison_ingot 0 131 120 0.4>
-<item><poisondragons:dragonsteel_poison_ingot 0 153 120 0.4>
-<item><poisondragons:dragonsteel_poison_ingot 0 175 120 0.4>
-<item><poisondragons:dragonsteel_poison_chestplate 0 143 67 0.5625>
-<image><drawings_0.png 189 52 389 1 50 50 1.1>
-<item><poisondragons:dragonsteel_poison_block 0 286 98 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 308 98 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 264 120 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 286 120 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 308 120 0.4>
-<item><poisondragons:dragonarmor_dragonsteel_poison_head 0 237 67 0.5625>
-<image><drawings_0.png 268 52 389 1 50 50 1.1>
-<item><poisondragons:dragonsteel_poison_block 0 373 76 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 395 76 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 417 76 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 373 98 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 395 98 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 417 98 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 395 120 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 417 120 0.4>
-<item><poisondragons:dragonarmor_dragonsteel_poison_body 0 315 67 0.5625>
-Poison               Poison
-Dragonsteel        Dragonsteel
-Sword                Chestplate
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<image><drawings_0.png 13 95 389 1 50 50 1.1>
+<item><poisondragons:dragonsteel_poison_block 0 45 157 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 67 157 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 23 179 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 45 179 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 67 179 0.4>
+<item><poisondragons:dragonarmor_dragonsteel_poison_head 0 65 109 0.5625>
+<image><drawings_0.png 92 95 389 1 50 50 1.1>
+<item><poisondragons:dragonsteel_poison_block 0 131 135 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 153 135 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 175 135 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 131 157 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 153 157 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 175 157 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 153 179 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 175 179 0.4>
+<item><poisondragons:dragonarmor_dragonsteel_poison_body 0 143 109 0.5625>
+<item><poisondragons:dragonsteel_poison_ingot 0 196 120 0.625>
+<item><poisondragons:dragonsteel_sculk_ingot 0 216 120 0.625>
+<item><poisondragons:dragonsteel_water_ingot 0 236 120 0.625>
+<item><poisondragons:dragonsteel_bacteria_ingot 0 256 120 0.625>
+<item><poisondragons:dragonsteel_ghost_ingot 0 206 143 0.625>
+<item><poisondragons:dragonsteel_wind_ingot 0 226 143 0.625>
+<item><poisondragons:dragonsteel_end_ingot 0 246 143 0.625>
+Whole blocks can be hammered into
+armor for the dragon. Mine was
+very proud of it.
 
 Poison               Poison
 Dragonsteel        Dragonsteel
 Dragon Armor      Dragon Armor
 (Head)               (Body)
 
+
+
+
+
+
+
+Each steel keeps the nature of the
+beast. The one of poison leaves
+venom in the wound for a quarter
+of a minute. That of sculk lets out
+
+a pulse which ignores armor and
+brings Darkness. Water soaks and
+shoves with twice the force, and it
+is worse for those who fear it.
+
+With bacteria, the infection passes
+from one enemy to the next. The
+ghost steel makes a small implosion
+that gathers everyone around the
+victim. Wind leaves them Windswept.
+And with the steel of the End I
+once struck a zombie and found it
+some blocks away, as surprised as
+I was.
 
 
 

@@ -1,13 +1,11 @@
-<image><venom_bacteria.png 24 75 0 0 150 122 1>
-<item><poisondragons:coal_pile 0 196 44 0.625>
-<item><minecraft:coal 0 216 44 0.625>
-<item><minecraft:mycelium 0 236 44 0.625>
-<item><minecraft:fermented_spider_eye 0 256 44 0.625>
-The most beautiful dragon I have
-met, and the one I least wish to
-touch. The broken shackles on its
-legs tell me that someone made it,
-and that it left.
+<image><venom_bacteria.png 218 19 0 0 150 122 1>
+This is the most beautiful dragon I
+have met, and the one I least wish
+to touch. There were broken
+shackles on its legs. Someone made
+this creature, and it seems to me
+that it did not ask for leave when it
+left.
 
 
 
@@ -23,15 +21,20 @@ and that it left.
 
 
 
-It nests beneath mushroom fields
-and dark forests, among packed
-mud and wart blocks. Its bed is not
-of gold but of coal.
 
 
 
-Slender, with a collar of petals and
-long lashes, it moves with more
-grace than any other. The holes in
-its wings are not wounds: they are
-still growing.
+
+
+
+
+
+
+
+
+
+I came upon its nests beneath
+mushroom fields and dark forests,
+among packed mud and wart blocks.
+I expected gold under it, and found
+a bed of coal.

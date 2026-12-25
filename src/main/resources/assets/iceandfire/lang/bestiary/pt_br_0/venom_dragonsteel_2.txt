@@ -1,60 +1,62 @@
-<image><drawings_0.png 13 52 389 1 50 50 1.1>
-<item><poisondragons:dragonsteel_poison_ingot 0 45 76 0.4>
-<item><poisondragons:dragonsteel_poison_ingot 0 45 98 0.4>
-<item><iceandfire:witherbone 0 45 120 0.4>
-<item><poisondragons:dragonsteel_poison_sword 0 65 67 0.5625>
-<image><drawings_0.png 92 52 389 1 50 50 1.1>
-<item><poisondragons:dragonsteel_poison_ingot 0 131 76 0.4>
-<item><poisondragons:dragonsteel_poison_ingot 0 175 76 0.4>
-<item><poisondragons:dragonsteel_poison_ingot 0 131 98 0.4>
-<item><poisondragons:dragonsteel_poison_ingot 0 153 98 0.4>
-<item><poisondragons:dragonsteel_poison_ingot 0 175 98 0.4>
-<item><poisondragons:dragonsteel_poison_ingot 0 131 120 0.4>
-<item><poisondragons:dragonsteel_poison_ingot 0 153 120 0.4>
-<item><poisondragons:dragonsteel_poison_ingot 0 175 120 0.4>
-<item><poisondragons:dragonsteel_poison_chestplate 0 143 67 0.5625>
-<image><drawings_0.png 189 52 389 1 50 50 1.1>
-<item><poisondragons:dragonsteel_poison_block 0 286 98 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 308 98 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 264 120 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 286 120 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 308 120 0.4>
-<item><poisondragons:dragonarmor_dragonsteel_poison_head 0 237 67 0.5625>
-<image><drawings_0.png 268 52 389 1 50 50 1.1>
-<item><poisondragons:dragonsteel_poison_block 0 373 76 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 395 76 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 417 76 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 373 98 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 395 98 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 417 98 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 395 120 0.4>
-<item><poisondragons:dragonsteel_poison_block 0 417 120 0.4>
-<item><poisondragons:dragonarmor_dragonsteel_poison_body 0 315 67 0.5625>
-Espada de Aço    Peitoral de Aço
-Dracônico de      Dracônico de
-Veneno              Veneno
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<image><drawings_0.png 13 103 389 1 50 50 1.1>
+<item><poisondragons:dragonsteel_poison_block 0 45 168 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 67 168 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 23 190 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 45 190 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 67 190 0.4>
+<item><poisondragons:dragonarmor_dragonsteel_poison_head 0 65 117 0.5625>
+<image><drawings_0.png 92 103 389 1 50 50 1.1>
+<item><poisondragons:dragonsteel_poison_block 0 131 146 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 153 146 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 175 146 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 131 168 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 153 168 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 175 168 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 153 190 0.4>
+<item><poisondragons:dragonsteel_poison_block 0 175 190 0.4>
+<item><poisondragons:dragonarmor_dragonsteel_poison_body 0 143 117 0.5625>
+<item><poisondragons:dragonsteel_poison_ingot 0 196 128 0.625>
+<item><poisondragons:dragonsteel_sculk_ingot 0 216 128 0.625>
+<item><poisondragons:dragonsteel_water_ingot 0 236 128 0.625>
+<item><poisondragons:dragonsteel_bacteria_ingot 0 256 128 0.625>
+<item><poisondragons:dragonsteel_ghost_ingot 0 206 150 0.625>
+<item><poisondragons:dragonsteel_wind_ingot 0 226 150 0.625>
+<item><poisondragons:dragonsteel_end_ingot 0 246 150 0.625>
+Blocos inteiros podem ser
+martelados até virar armadura
+para o dragão. O meu ficou muito
+orgulhoso da dele.
 
 Armadura de       Armadura de
 Dragão de Aço    Dragão de Aço
 Dracônico de      Dracônico de
 Veneno (Cabeça)  Veneno (Corpo)
 
+
+
+
+
+
+
+Cada aço guarda a natureza da
+fera. O de veneno deixa peçonha
+na ferida por um quarto de minuto.
+
+O de sculk solta um pulso que
+ignora armadura e traz Escuridão.
+O de água encharca e empurra com
+o dobro da força, e é pior para
+quem a teme.
+
+Com o de bactéria, a infecção
+passa de um inimigo ao outro. O aço
+fantasma faz uma pequena implosão
+que junta todos em volta da vítima.
+O de vento os deixa no Vendaval. E
+com o do End acertei uma vez um
+zumbi e o encontrei a alguns
+blocos dali, tão surpreso quanto
+eu.
 
 
 

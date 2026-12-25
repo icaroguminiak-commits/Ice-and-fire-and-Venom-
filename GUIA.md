@@ -440,8 +440,9 @@ O totem não segura o que passa por cima de tudo (o `/kill`, o vazio).
 ## Transcender
 
 Um dragão seu de **estágio 5 com 700 dias ou mais** ganha o botão **Transcender** acima da tela dele (a do inventário).
-Cada clique é uma tentativa: a chance é de **1 em 409.600**, (maior para as **categorias**, ver **Categorias genéticas**), com um segundo de descanso entre duas. Se falhar, nada acontece
-com ele, e a tela mostra quantas vezes já tentou. Se conseguir, o dragão muda para a forma transcendida da espécie e passa a
+Cada clique é uma tentativa: a chance começa em **1 em 409.600** (maior para as **categorias**, ver **Categorias genéticas**), com um segundo de descanso entre duas. Se falhar, nada acontece
+com ele, e a tela mostra quantas vezes já tentou. **A cada 10 falhas do mesmo dragão, a chance dele cresce 10,5%** sobre a que já tinha; a dica do botão
+mostra a chance de agora. Se conseguir, o dragão muda para a forma transcendida da espécie e passa a
 ter dois estágios a mais:
 
 | Estágio | Idade | O que muda |
@@ -501,8 +502,21 @@ nem o nome dele. Se o dragão já tiver todas as sombras, a mais velha das outra
 - O que o sopro faz com blocos pode ser desligado (`ascendedBreathChangesBlocks`) e respeita `mobGriefing`. O magma
   deixa crosta de basalto e blocos de magma, nunca lava solta. O tornado arranca plantas, folhas e neve e apaga o fogo.
 
-**Quão raro é 1 em 409.600?** Clicando sem parar, uma tentativa por segundo, a média é de quase cinco dias seguidos. É o
-número pedido para o modpack; se quiser outro, mude `transcendChance` no arquivo de configuração (1 = sempre dá certo).
+**Quanto demora?** O crescimento é composto: quase não se sente no começo e dispara depois. A conta é de cada dragão, fica no
+save (e na trombeta) e não passa para outro. As falhas de antes desta versão também contam.
+
+| Falhas | Chance de um dragão comum |
+|---|---|
+| 0 | 1 em 409.600 |
+| 10 | 1 em 370.679 |
+| 100 | 1 em 150.917 |
+| 500 | 1 em 2.781 |
+| 800 | 1 em 139 |
+| 1.300 | certeza |
+
+Metade dos dragões comuns consegue até a tentativa 802, e 9 em cada 10 até a 921; com um clique por segundo, são uns 13 a 15 minutos.
+Um Ômega fica em torno de 660. Para mudar: `transcendChance` (a chance inicial; 1 = sempre dá certo), `transcendGrowthPercent` (10,5;
+0 desliga o crescimento) e `transcendGrowthEvery` (de quantas em quantas falhas, 10).
 
 Comandos de teste (op): `/venomdragons age <dragão> <dias>` muda a idade e `/venomdragons transcend <dragão> [true|false]`
 transcende ou desfaz. No Verificador de DNA, a aba Resumo mostra a forma, o estágio e quanto falta para poder tentar.
@@ -554,7 +568,7 @@ cores da genética. Os ovos de gelo guardam a genética mesmo congelados.
 
 Uma escala à parte das mutações, que vale para **qualquer dragão**, os do Ice and Fire inclusive:
 
-| Categoria | Tamanho | Todos os atributos | Chance de transcender | Marca no corpo |
+| Categoria | Tamanho | Todos os atributos | Chance inicial de transcender | Marca no corpo |
 |---|---|---|---|---|
 | Comum | — | — | 1 em 409.600 | — |
 | **Alfa (α)** | +5% | +5,5% | 1 em 309.600 | aura vermelha espectral saindo dos olhos |
@@ -1098,7 +1112,7 @@ chance dos ninhos de superfície e das cavernas (de veneno, sculk, água, bacté
 e nuvens do sopro do End (`endBreathDamage`, `endBreathClouds`), alcance dos amuletos (`amuletRange`, `amuletGlowRange`, `greaterAmuletRange`, `greaterAmuletScouts`), chance de um dragão selvagem ter
 categoria (`wildRankChance`), a amizade e os carinhos (`friendshipRate`, `friendshipPerks`, `affectionGestures`,
 `affectionGifts`), as manias e os ninhos perto da cama (`dragonQuirks`, `dragonNests`), se o aninhado pode levar você ao ninho (`dragonCarriesOwner`), a adoção (`adoptionMaxFriendship`), o ciclo de vantagens (`elementAdvantage`, `elementWeapons`), chance de mutação (cores e forma do
-corpo), a transcendência (seção `transcendence`: `transcendChance`, `transcendDays`, `stageSevenDays`,
+corpo), a transcendência (seção `transcendence`: `transcendChance`, `transcendGrowthPercent`, `transcendGrowthEvery`, `transcendDays`, `stageSevenDays`,
 `transcendCooldownTicks`, `stageSevenBonus`, `stageSevenFear`, `ascendedBreathDamage`, `ascendedBreathChangesBlocks`, `alloyNeedsTranscendedBreath`, `voidShades`), os pesos das raridades das mutações (`mutationRarityWeights`, de comum a lendário), se a genética vale para os dragões nativos, a chance de
 portadores e de desenhos na natureza, se as mutações mudam os atributos e se o dragão luminoso ilumina com o Dynamic
 Lights. No cliente, `config/poisondragons-client.toml` tem `fastDragons` (ver **Desempenho**), `swordEffects`, `swordAura` e `gearSheen` (ver **Efeitos das armas e armaduras**).

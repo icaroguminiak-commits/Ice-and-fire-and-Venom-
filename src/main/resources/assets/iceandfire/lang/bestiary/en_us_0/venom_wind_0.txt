@@ -1,13 +1,13 @@
 <image><venom_wind.png 24 75 0 0 150 122 1>
-<item><poisondragons:iron_pile 0 196 52 0.625>
-<item><minecraft:iron_nugget 0 216 52 0.625>
-<item><minecraft:raw_iron 0 236 52 0.625>
-<item><minecraft:lightning_rod 0 256 52 0.625>
-White and silver, clad in fur rather
-than scales, with two long ribbons
-of mane trailing behind the head. Up
-there I mistook it for a cloud.
-Twice.
+<item><poisondragons:iron_pile 0 196 60 0.625>
+<item><minecraft:iron_nugget 0 216 60 0.625>
+<item><minecraft:raw_iron 0 236 60 0.625>
+<item><minecraft:lightning_rod 0 256 60 0.625>
+Twice I drew a cloud, and twice the
+cloud flew away. The wind dragon is
+white and silver, clad in fur rather
+than scales, and two long ribbons
+of mane trail behind its head.
 
 
 
@@ -23,16 +23,23 @@ Twice.
 
 
 
-It nests high: peaks, mountain
-meadows and highland savannas.
-Lightning rods crown the towers of
-its roost. In place of silver it
-keeps iron that chimes like chain.
+One must climb to find it: it nests on
+peaks, in mountain meadows and in
+highland savannas. Lightning rods
+crown the towers of its nest. In
+place of silver it gathers iron,
+which chimes when the wind passes.
 
 
 
-Each layer of its hoard yields two
-nuggets and, now and then, raw
-iron. Four nuggets make two layers,
-if you wish to build a hoard of
-your own.
+From each layer of that hoard I
+took two nuggets and, on lucky
+days, raw iron. With four nuggets I
+can lay two layers again. I did so
+at home, only to hear it chime.
+
+It breathes a vortex. I was
+wounded, dragged to the middle,
+spun around and carried off,
+together with everything I had
+dropped.

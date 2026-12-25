@@ -1,23 +1,33 @@
-<image><drawings_0.png 13 129 389 1 50 50 1.1>
-<item><minecraft:netherite_ingot 0 23 204 0.4>
-<item><iceandfire:dragonsteel_fire_ingot 0 45 204 0.4>
-<item><poisondragons:transcendence_alloy_magma_blend 0 65 143 0.5625>
-<image><drawings_0.png 92 129 389 1 50 50 1.1>
-<item><minecraft:netherite_ingot 0 131 204 0.4>
-<item><poisondragons:dragonsteel_poison_ingot 0 153 204 0.4>
-<item><poisondragons:transcendence_alloy_decay_blend 0 143 143 0.5625>
-<item><poisondragons:transcendence_alloy_magma_blend 0 171 60 0.625>
-<item><iceandfire:fire_dragon_heart 0 198 60 0.625>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 226 60 0.625>
-The Transcendence Alloy: a metal
-above netherite and dragonsteel,
-with the virtues of both. There is
-one for each form.
+<image><drawings_0.png 189 35 389 1 50 50 1.1>
+<item><minecraft:netherite_ingot 0 264 74 0.4>
+<item><iceandfire:dragonsteel_fire_ingot 0 286 74 0.4>
+<item><poisondragons:transcendence_alloy_magma_blend 0 237 50 0.5625>
+<image><drawings_0.png 268 35 389 1 50 50 1.1>
+<item><minecraft:netherite_ingot 0 373 74 0.4>
+<item><poisondragons:dragonsteel_poison_ingot 0 395 74 0.4>
+<item><poisondragons:transcendence_alloy_decay_blend 0 315 50 0.5625>
+<item><poisondragons:transcendence_alloy_magma_blend 0 171 128 0.625>
+<item><iceandfire:fire_dragon_heart 0 198 128 0.625>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 226 128 0.625>
+I had netherite, and I had
+dragonsteel, and like every smith
+before me I wondered what would
+come of the two together. The
+answer is a metal above both, which
+I named the Transcendence Alloy.
+There is one for each of the ten
+forms.
 
-First, the blend
+One begins at the crafting table,
+joining an ingot of netherite to one
+of the dragonsteel. The element of
+the steel decides which alloy it will
+be. This rough blend is useless as
+it is.
 
-Join a netherite ingot and a
-dragonsteel ingot of the element.
+
+
+
 
 Magma Alloy        Decay Alloy
 Blend                Blend
@@ -28,18 +38,14 @@ Blend                Blend
 
 
 
-
-Then, the forge
-
-In the dragonforge of the element,
-place the blend and, instead of
-blood, the heart of a dragon of
-that element.
+I put it in the dragonforge of the
+same element, with blood, as always.
+It did not melt. I tried for weeks.
+Then I gave the forge the heart of
+a dragon in place of the blood, and
+the metal began to glow.
 
 ‌        +       =
 
-It melts only while a transcended
-dragon of that form, within 32
-blocks, breathes on the forge. A
-common one lights the fire, but the
-blend will not yield.
+It glowed, but would not yield, for
+the breath of a common dragon

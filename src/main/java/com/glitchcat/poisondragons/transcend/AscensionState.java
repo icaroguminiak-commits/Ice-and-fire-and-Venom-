@@ -22,6 +22,11 @@ public final class AscensionState {
     /** {@code tickCount} em que o Dragão do Vazio pode virar sombra de novo, e até quando está sendo uma. */
     int nextShade, shadeUntil;
 
+    /** Acaba o descanso entre duas tentativas. */
+    public void rest() {
+        nextAttempt = Long.MIN_VALUE;
+    }
+
     public static AscensionState of(EntityDragonBase dragon) {
         return ((Holder) dragon).poisondragons$ascension();
     }

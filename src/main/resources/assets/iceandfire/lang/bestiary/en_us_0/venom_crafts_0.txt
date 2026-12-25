@@ -1,20 +1,20 @@
-<image><drawings_0.png 13 86 389 1 50 50 1.1>
-<item><poisondragons:dragonscales_jade 0 23 123 0.4>
-<item><poisondragons:dragonscales_jade 0 45 123 0.4>
-<item><poisondragons:dragonscales_jade 0 67 123 0.4>
-<item><poisondragons:dragonscales_jade 0 23 145 0.4>
-<item><poisondragons:dragonscales_jade 0 67 145 0.4>
-<item><poisondragons:armor_jade_helmet 0 65 101 0.5625>
-<image><drawings_0.png 92 86 389 1 50 50 1.1>
-<item><poisondragons:dragonscales_jade 0 131 123 0.4>
-<item><poisondragons:dragonscales_jade 0 175 123 0.4>
-<item><poisondragons:dragonscales_jade 0 131 145 0.4>
-<item><poisondragons:dragonscales_jade 0 153 145 0.4>
-<item><poisondragons:dragonscales_jade 0 175 145 0.4>
-<item><poisondragons:dragonscales_jade 0 131 167 0.4>
-<item><poisondragons:dragonscales_jade 0 153 167 0.4>
-<item><poisondragons:dragonscales_jade 0 175 167 0.4>
-<item><poisondragons:armor_jade_chestplate 0 143 101 0.5625>
+<image><drawings_0.png 13 112 389 1 50 50 1.1>
+<item><poisondragons:dragonscales_jade 0 23 158 0.4>
+<item><poisondragons:dragonscales_jade 0 45 158 0.4>
+<item><poisondragons:dragonscales_jade 0 67 158 0.4>
+<item><poisondragons:dragonscales_jade 0 23 180 0.4>
+<item><poisondragons:dragonscales_jade 0 67 180 0.4>
+<item><poisondragons:armor_jade_helmet 0 65 126 0.5625>
+<image><drawings_0.png 92 112 389 1 50 50 1.1>
+<item><poisondragons:dragonscales_jade 0 131 158 0.4>
+<item><poisondragons:dragonscales_jade 0 175 158 0.4>
+<item><poisondragons:dragonscales_jade 0 131 180 0.4>
+<item><poisondragons:dragonscales_jade 0 153 180 0.4>
+<item><poisondragons:dragonscales_jade 0 175 180 0.4>
+<item><poisondragons:dragonscales_jade 0 131 202 0.4>
+<item><poisondragons:dragonscales_jade 0 153 202 0.4>
+<item><poisondragons:dragonscales_jade 0 175 202 0.4>
+<item><poisondragons:armor_jade_chestplate 0 143 126 0.5625>
 <image><drawings_0.png 189 35 389 1 50 50 1.1>
 <item><poisondragons:dragonscales_jade 0 264 52 0.4>
 <item><poisondragons:dragonscales_jade 0 286 52 0.4>
@@ -30,16 +30,16 @@
 <item><poisondragons:dragonscales_jade 0 373 74 0.4>
 <item><poisondragons:dragonscales_jade 0 417 74 0.4>
 <item><poisondragons:armor_jade_boots 0 315 50 0.5625>
-Scales are worked like any plate.
-Nine make a block, and the block
-gives them back. Every color of
-every dragon has an armor.
+I close with some smaller matters
+of the workshop. The scales of
+these dragons are worked as any
+others. Nine of them make a block,
+which gives them back when needed,
+and every color of every dragon
+has an armor of its own.
 
 Jade Dragon       Jade Dragon
 Scale Helmet        Scale Chestplate
-
-
-
 
 
 
@@ -59,7 +59,14 @@ Scale Leggings    Scale Boots
 
 
 
-The full set halves the harm of
-that dragon or makes you immune
-to its effect. Armor trims fit on it,
-on dragonsteel and on the alloys.
+Wearing the whole suit, I was either
+immune to what that dragon does or
+suffered only half of it. Armor
+trims can be set on it, as well as on
+dragonsteel and on the alloys.
+Vanity is no sin at my age.
+
+The poison dragon taught me to
+value the emerald. I split one into
+nine nuggets, and saw that two
+nuggets make a layer of treasure.

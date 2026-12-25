@@ -1,36 +1,37 @@
-<item><poisondragons:dragonegg_specter 0 42 44 0.625>
-<item><poisondragons:dragonegg_mirage 0 62 44 0.625>
-<item><poisondragons:dragonegg_phantasm 0 82 44 0.625>
-<item><poisondragons:dragonegg_aurora 0 102 44 0.625>
-<image><drawings_0.png 13 112 389 1 50 50 1.1>
-<item><minecraft:phantom_membrane 0 23 158 0.4>
-<item><minecraft:glow_berries 0 45 158 0.4>
-<item><minecraft:bone_meal 0 23 180 0.4>
-<item><minecraft:bowl 0 45 180 0.4>
-<item><poisondragons:ghost_stew 0 65 126 0.5625>
-<item><poisondragons:ghost_dragon_blood 0 186 37 0.625>
-<item><poisondragons:ghost_dragon_heart 0 206 37 0.625>
-<item><poisondragons:ghost_dragon_flesh 0 226 37 0.625>
-<item><poisondragons:dragonscales_specter 0 246 37 0.625>
-<item><poisondragons:dragon_skull_ghost 0 266 37 0.625>
-<image><drawings_0.png 189 95 389 1 50 50 1.1>
-<item><iceandfire:dragonbone_sword 0 264 157 0.4>
-<item><poisondragons:ghost_dragon_blood 0 286 157 0.4>
-<item><poisondragons:dragonbone_sword_ghost 0 237 109 0.5625>
-<image><drawings_0.png 268 95 389 1 50 50 1.1>
-<item><poisondragons:ghost_dragon_blood 0 373 135 0.4>
-<item><minecraft:ender_pearl 0 395 135 0.4>
-<item><minecraft:diamond 0 373 157 0.4>
-<item><minecraft:phantom_membrane 0 395 157 0.4>
-<item><poisondragons:summoning_crystal_ghost 0 315 109 0.5625>
-The egg hatches on soul sand, soul
-soil, a bone block or a soul
-lantern, in about six minutes.
+<item><poisondragons:dragonegg_specter 0 42 67 0.625>
+<item><poisondragons:dragonegg_mirage 0 62 67 0.625>
+<item><poisondragons:dragonegg_phantasm 0 82 67 0.625>
+<item><poisondragons:dragonegg_aurora 0 102 67 0.625>
+<image><drawings_0.png 189 26 389 1 50 50 1.1>
+<item><minecraft:phantom_membrane 0 264 40 0.4>
+<item><minecraft:glow_berries 0 286 40 0.4>
+<item><minecraft:bone_meal 0 264 62 0.4>
+<item><minecraft:bowl 0 286 62 0.4>
+<item><poisondragons:ghost_stew 0 237 42 0.5625>
+<item><poisondragons:ghost_dragon_blood 0 186 105 0.625>
+<item><poisondragons:ghost_dragon_heart 0 206 105 0.625>
+<item><poisondragons:ghost_dragon_flesh 0 226 105 0.625>
+<item><poisondragons:dragonscales_specter 0 246 105 0.625>
+<item><poisondragons:dragon_skull_ghost 0 266 105 0.625>
+How does one warm an egg that is
+colder than the room? One does
+not. I laid it on soul sand, and
+after six minutes something stirred
+within. Soul soil, bone blocks and
+soul lanterns also call it back.
 
 
 
-A grown pair fed with this stew will
-breed:
+I did not believe the dead could
+breed. I prepared this stew more
+as an offering than as a meal. The
+bowls were empty in the morning,
+and between the pair lay an egg.
+
+
+
+
+
 
 Ghost Stew
 
@@ -40,24 +41,14 @@ Ghost Stew
 
 
 
-
-
-
 How a spirit leaves flesh behind, I
-cannot explain. Eating it haunts
-you, and that I can confirm.
+cannot explain, and yet I carried
+home a sack of it. Eating it brings
+the Haunting. That I can confirm.
 
 
 
-Ghost                Ghost Summoning
-Dragonbone        Crystal
-Sword
-
-
-
-
-
-
-
-The sword haunts its victims and
-pushes them back.
+The sword haunts whoever it
+touches and drives them back. At
+times I find it in another corner of
+the house.

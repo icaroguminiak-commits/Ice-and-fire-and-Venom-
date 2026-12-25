@@ -1,9 +1,28 @@
-<image><venom_poison.png 15 102 0 256 246 122 0.72>
-O sopro é um jato de gás tóxico.
-Grama, terra e pedra ficam
-contaminadas por um tempo, as
-plantas murcham, e às vezes uma
-nuvem fica no chão.
+<item><poisondragons:emerald_pile 0 42 37 0.625>
+<item><poisondragons:emerald_nugget 0 62 37 0.625>
+<item><poisondragons:poison_lily 0 82 37 0.625>
+<item><poisondragons:blighted_grass 0 102 37 0.625>
+<image><venom_poison.png 284 24 0 256 246 122 0.72>
+liga para ouro: dormia sobre
+pepitas de esmeralda.
+
+
+
+Vigiei um deles por uma semana.
+Caçava do anoitecer até a manhã e
+dormia o dia inteiro, menos quando
+chovia. Agora viajo nas manhãs
+secas e procuro lírios venenosos,
+pois só crescem perto de onde ele
+mora.
+
+O sopro é um jato de gás tóxico. Vi
+grama, terra e até pedra ficarem
+contaminadas, e todas as plantas
+murcharem. O chão se recuperou
+depois de um tempo, mas muitas
+vezes uma nuvem ficou para trás.
+
 
 
 
@@ -16,18 +35,11 @@ nuvem fica no chão.
 
 Os mais velhos também cospem uma
 bola de peçonha, que estoura numa
-nuvem grande.
+nuvem bem maior. Perdi um bom
+cavalo para uma delas.
 
-
-Peçonha Dracônica
-
-Não confunda com o veneno comum.
-Esta pode matar, e cada nível
-corrói 2 pontos de armadura.
-
-Um conjunto completo das escamas
-dele deixa quem o veste imune a
-veneno e peçonha. Fogo, água,
-fantasma e vento levam vantagem
-sobre este dragão; leve uma lâmina
-de um deles.
+Achei que fosse veneno comum e
+esperei passar. Quase foi o meu
+último erro. É a Peçonha Dracônica
+e, ao contrário do veneno das
+aranhas, ela mata. Também corrói a

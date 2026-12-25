@@ -1278,7 +1278,7 @@
   "poisondragons.transcend.not_allowed": "Your dragon can't transcend right now.",
   "poisondragons.transcend.resting": "Your dragon is catching its breath.",
   "poisondragons.transcend.success": "%1$s has transcended into a %2$s!",
-  "poisondragons.transcend.tooltip": "A chance of 1 in %2$s to become a %1$s. You can try as many times as you want.",
+  "poisondragons.transcend.tooltip": "A chance of 1 in %2$s to become a %1$s. Every %3$s failed attempts, it grows by %4$s%%. You can try as many times as you want.",
   "poisondragons.transcend.your_dragon": "Your dragon",
   "poisondragons.variant.aurora": "Aurora",
   "poisondragons.variant.chartreuse": "Chartreuse",

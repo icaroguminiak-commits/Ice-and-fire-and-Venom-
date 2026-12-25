@@ -1,32 +1,27 @@
-<item><minecraft:red_bed 0 52 60 0.625>
-<item><minecraft:hay_block 0 72 60 0.625>
-<item><minecraft:feather 0 92 60 0.625>
-And then there is the cuddler. At
-25% friendship it lies down around
-you at night, one wing over you,
-until dawn. Sleep like that and you
-wake with your wounds closing.
+<item><minecraft:red_bed 0 52 97 0.625>
+<item><minecraft:hay_block 0 72 97 0.625>
+<item><minecraft:feather 0 92 97 0.625>
+the enemy, and attacked. I have not
+gone hunting without it since.
+
+I left the cuddler for last, as it is
+asleep around me now. It takes
+only a quarter of its friendship.
+When night falls it lies down in a
+circle about its owner, one wing on
+top, and does not move until dawn. I
+wake with my wounds closing.
 
 
 
+From the third stage on, if it is left
+free, it may come to fetch you at
+night. The first time, I thought I was
+going to be eaten. It took me by the
+collar, as a cat takes a kitten, and
+flew me to its nest. It did not hurt.
 
-
-
-
-
-
-
-
-
-
-
-
-From stage 3 on, if left free, it may
-come for you at night: it lowers its
-head, lifts you by the collar like a
-cat with its kitten, and flies you to
-its nest. It does not hurt.
-
-Sneak to refuse. There is room in
-the middle of the nest for a bed,
-and I admit I placed one.
+One sneaks to refuse. There is
+room for a bed in the middle of the
+nest, and I admit that I have placed
+one.

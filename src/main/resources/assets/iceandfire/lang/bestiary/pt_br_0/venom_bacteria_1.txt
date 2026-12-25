@@ -1,8 +1,4 @@
-<image><venom_bacteria.png 15 89 0 256 246 122 0.72>
-O sopro é um feixe estreito dentro
-de uma espiral dupla rosa. Onde
-bate, terra vira micélio e flores
-viram cogumelos.
+<image><venom_bacteria.png 15 37 0 256 246 122 0.72>
 
 
 
@@ -13,22 +9,23 @@ viram cogumelos.
 
 
 
-A carga voa reta, com a mesma
-espiral, e corrompe o chão em
-volta.
+Também lança um projétil com os
+mesmos fios torcidos. Ele voa bem
+reto e corrompe o chão em volta
+do alvo.
 
+Perdi o rebanho inteiro por causa
+de uma única ovelha ferida. A
+Infecção enjoa, pode matar, deixa
+a cura pela metade e pula para
 
+qualquer criatura a dois ou três
+blocos. Se pegar, fique longe de
+quem você ama.
 
-Infecção
-
-Pode matar. Corta a cura pela
-metade, enjoa e pula para
-qualquer criatura a até 2,5 blocos.
-Fique longe dos amigos, e dos seus
-animais.
-
-Levar outro jato faz durar mais e
-depois piorar. O conjunto completo
-das escamas dele é imune. Gelo,
-veneno, fantasma e End são as
-fraquezas.
+Um segundo jato fez a minha durar
+mais, e os seguintes a pioraram.
+Depois disso, um conjunto completo
+das escamas dele me manteve limpo.
+Contra ele eu usaria gelo, veneno,
+fantasma ou End.

@@ -1,12 +1,14 @@
-<image><venom_end.png 24 66 0 0 150 122 1>
-<item><poisondragons:pearl_pile 0 196 60 0.625>
-<item><minecraft:ender_pearl 0 216 60 0.625>
-<item><minecraft:end_crystal 0 236 60 0.625>
-<item><minecraft:end_rod 0 256 60 0.625>
-Um parente do Ender Dragon que
-ficou no nosso mundo. O céu do
-End brilha nas asas, e os chifres
-seguram um cristal no ar.
+<image><venom_end.png 24 85 0 0 150 122 1>
+<item><poisondragons:pearl_pile 0 196 67 0.625>
+<item><minecraft:ender_pearl 0 216 67 0.625>
+<item><minecraft:end_crystal 0 236 67 0.625>
+<item><minecraft:end_rod 0 256 67 0.625>
+Eu tinha lido que só um dragão veio
+do End. Os livros estão errados.
+Este parente dele ficou para trás
+no nosso mundo. O céu do End
+brilha nas asas, e entre os chifres
+flutua um cristal.
 
 
 
@@ -21,19 +23,23 @@ seguram um cristal no ar.
 
 
 
+Nunca vi um no próprio End. Ele se
+instala no nosso mundo, ao lado de
+lugares abandonados: minas,
+fortalezas, templos, portais em
+ruínas, cidades antigas, vilas
+vazias. Fica ao lado da ruína e
+nunca mexe nela.
 
 
-Vive só no mundo normal e só ao
-lado de lugares abandonados:
-minas, fortalezas, templos, portais
-em ruínas, cidades antigas, vilas
-vazias. O ninho nunca encosta na
-ruína.
 
+Perdi a primeira luta para um
+Cristal do End: qualquer um a até
+32 blocos cura a fera. Quebre-os
+primeiro. Metade das flechas
+também passou por ela, como nos
+endermen, até eu acertá-la com o
+próprio Toque do Vazio.
 
-
-Um Cristal do End a até 32 blocos o
-cura: quebre-o primeiro. E metade
-das flechas o atravessa, como num
-enderman, a não ser que ele sofra
-o Toque do Vazio.
+O sopro é o mesmo do Ender
+Dragon. A armadura não ajuda, e

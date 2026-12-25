@@ -1162,6 +1162,7 @@ public final class Showcase {
             EntityDragonBase d = dragon(p, PDEntities.BACTERIA_DRAGON.get(), 0, 0.5, 7, 700, bred("bacteria", 0, 1, 31));
             d.setCustomName(Component.literal("Rosa"));
             d.tame(p);
+            d.getPersistentData().putInt("PoisonDragonsTranscendTries", 100);
         }, NONE, NONE_C);
         step("transc_botao", null, true, 25, p -> p.serverLevel().getEntitiesOfClass(EntityDragonBase.class, p.getBoundingBox().inflate(60)).stream()
                 .findFirst().ifPresent(d -> d.openInventory(p)), NONE, NONE_C);
@@ -1170,6 +1171,9 @@ public final class Showcase {
                     : Minecraft.getInstance().screen.children()) {
                 if (w instanceof net.minecraft.client.gui.components.Button b && b.active && b.visible) {
                     b.onPress();
+                    // com o foco do teclado, a dica com a chance de agora aparece sem o mouse
+                    Minecraft.getInstance().setLastInputType(net.minecraft.client.InputType.KEYBOARD_TAB);
+                    Minecraft.getInstance().screen.setFocused(b);
                     return;
                 }
             }

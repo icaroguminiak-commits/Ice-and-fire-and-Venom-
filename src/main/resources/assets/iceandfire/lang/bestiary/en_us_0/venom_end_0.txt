@@ -1,13 +1,14 @@
-<image><venom_end.png 24 75 0 0 150 122 1>
-<item><poisondragons:pearl_pile 0 196 60 0.625>
-<item><minecraft:ender_pearl 0 216 60 0.625>
-<item><minecraft:end_crystal 0 236 60 0.625>
-<item><minecraft:end_rod 0 256 60 0.625>
-A relative of the Ender Dragon
-that stayed behind in our world.
-The sky of the End shines in its
-wings, and its horns hold a crystal
-in the air.
+<image><venom_end.png 24 85 0 0 150 122 1>
+<item><poisondragons:pearl_pile 0 196 67 0.625>
+<item><minecraft:ender_pearl 0 216 67 0.625>
+<item><minecraft:end_crystal 0 236 67 0.625>
+<item><minecraft:end_rod 0 256 67 0.625>
+I had read that only one dragon
+came from the End. The books are
+wrong. This relative of hers stayed
+behind in our world. The sky of the
+End shines in its wings, and between
+its horns floats a crystal.
 
 
 
@@ -22,18 +23,23 @@ in the air.
 
 
 
+I never saw one in the End itself. It
+settles in our world, beside places
+people have abandoned: mineshafts,
+strongholds, temples, ruined
+portals, ancient cities, empty
+villages. It keeps beside the ruin
+and never disturbs it.
 
-It lives only in the Overworld and
-only beside abandoned places:
-mineshafts, strongholds, temples,
-ruined portals, ancient cities, empty
-villages. The nest never touches
-the ruin.
 
 
+My first fight was lost to an End
+Crystal: any within 32 blocks heals
+the beast. Break them first. Half of
+my arrows also passed through it,
+as with endermen, until I struck it
+with its own Void Touch.
 
-An End Crystal within 32 blocks
-heals it: break it first. And half of
-all arrows pass through it, as with
-an enderman, unless it suffers
-Void Touch.
+Its breath is the same as that of
+the Ender Dragon. Armor does not
+help, and the purple clouds go on

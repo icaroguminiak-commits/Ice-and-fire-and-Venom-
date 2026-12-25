@@ -1,0 +1,56 @@
+<image><drawings_0.png 13 35 389 1 50 50 1.1>
+<item><minecraft:sculk 0 23 52 0.4>
+<item><poisondragons:echo_splinter 0 45 52 0.4>
+<item><minecraft:glow_lichen 0 23 74 0.4>
+<item><minecraft:bowl 0 45 74 0.4>
+<item><poisondragons:sculk_stew 0 65 50 0.5625>
+<item><poisondragons:sculk_dragon_blood 0 32 135 0.625>
+<item><poisondragons:sculk_dragon_heart 0 52 135 0.625>
+<item><poisondragons:sculk_dragon_flesh 0 72 135 0.625>
+<item><poisondragons:dragonscales_sculk 0 92 135 0.625>
+<item><poisondragons:dragon_skull_sculk 0 112 135 0.625>
+<image><drawings_0.png 189 86 389 1 50 50 1.1>
+<item><iceandfire:dragonbone_sword 0 264 145 0.4>
+<item><poisondragons:sculk_dragon_blood 0 286 145 0.4>
+<item><poisondragons:dragonbone_sword_sculk 0 237 101 0.5625>
+<image><drawings_0.png 268 86 389 1 50 50 1.1>
+<item><poisondragons:sculk_dragon_blood 0 373 123 0.4>
+<item><minecraft:ender_pearl 0 395 123 0.4>
+<item><minecraft:diamond 0 373 145 0.4>
+<item><minecraft:echo_shard 0 395 145 0.4>
+<item><poisondragons:summoning_crystal_sculk 0 315 101 0.5625>
+Sculk Stew
+
+
+
+
+
+
+
+Its remains went on humming long
+after the heart had stopped. I
+learned that an echo shard splits
+into nine splinters, and that nine
+splinters can be joined into a
+shard again. The flesh darkens the
+sight of whoever eats it.
+
+
+
+
+
+The sword I made from it lets out a
+pulse with every blow, and no
+armor stops it. It is a quiet weapon,
+for something so loud.
+
+Echoing              Sculk Summoning
+Dragonbone        Crystal
+Sword
+
+
+
+
+
+
+

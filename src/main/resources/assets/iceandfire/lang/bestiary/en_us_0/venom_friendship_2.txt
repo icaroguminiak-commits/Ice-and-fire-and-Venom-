@@ -1,0 +1,21 @@
+<image><drawings_0.png 13 35 389 1 50 50 1.1>
+<item><minecraft:paper 0 23 52 0.4>
+<item><minecraft:ink_sac 0 45 52 0.4>
+<item><minecraft:gold_nugget 0 23 74 0.4>
+<item><minecraft:string 0 45 74 0.4>
+<item><poisondragons:adoption_papers 0 65 50 0.5625>
+Adoption Papers
+
+
+
+
+
+
+
+It will not work with a hatchling of
+the first stage. Nor with one that is
+too fond of you: past 60 parts in a
+hundred of friendship, mine sat
+down and refused to leave. I tore
+up the papers and did not try
+again.

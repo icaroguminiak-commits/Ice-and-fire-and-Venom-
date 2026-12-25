@@ -1,5 +1,5 @@
-<image><venom_forms_0.png 63 37 340 0 150 122 0.72>
-<image><venom_forms_0.png 332 24 0 128 150 122 0.72>
+<image><venom_forms_0.png 63 37 170 0 150 122 0.72>
+<image><venom_forms_0.png 332 24 340 0 150 122 0.72>
 
 
 
@@ -10,15 +10,13 @@
 
 
 
-‌           Tempestade (raio)
+‌               Permafrost
 
-Um vendaval cujo raio salta entre
-4 vítimas. A carga deixa uma nuvem
-de raios. Cura-se em tempestades.
-
-
-
-
+O gelo vira Permafrost. Congela-se
+aos poucos, até ficar preso num
+bloco de gelo. Ele também rasga
+uma fileira de espinhos no chão. As
+terras de neve o curam.
 
 
 
@@ -30,9 +28,12 @@ de raios. Cura-se em tempestades.
 
 
 
-‌         Decadência (veneno)
 
-Apodrece: cada nível tira 7% da
-sua vida máxima. A carga é um
-esporo. Cura-se perto de quem
-apodrece.
+
+‌               Tempestade
+
+Do raio nasce a Tempestade. No
+vendaval dela, os raios saltam
+entre até quatro vítimas, e ela
+deixa nuvens de trovoada onde
+mira. Cura-se debaixo de trovões.

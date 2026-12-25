@@ -1,40 +1,29 @@
-<image><drawings_0.png 13 69 389 1 50 50 1.1>
-<item><poisondragons:echo_splinter 0 23 121 0.4>
-<item><poisondragons:echo_splinter 0 45 121 0.4>
-<item><poisondragons:echo_pile 0 65 84 0.5625>
-<image><drawings_0.png 92 69 389 1 50 50 1.1>
-<item><minecraft:prismarine_shard 0 131 121 0.4>
-<item><minecraft:prismarine_shard 0 153 121 0.4>
-<item><poisondragons:prismarine_pile 0 143 84 0.5625>
+<image><drawings_0.png 13 43 389 1 50 50 1.1>
+<item><poisondragons:echo_splinter 0 23 86 0.4>
+<item><poisondragons:echo_splinter 0 45 86 0.4>
+<item><poisondragons:echo_pile 0 65 59 0.5625>
+<image><drawings_0.png 92 43 389 1 50 50 1.1>
+<item><minecraft:prismarine_shard 0 131 86 0.4>
+<item><minecraft:prismarine_shard 0 153 86 0.4>
+<item><poisondragons:prismarine_pile 0 143 59 0.5625>
+<image><drawings_0.png 13 120 389 1 50 50 1.1>
+<item><minecraft:coal 0 23 192 0.4>
+<item><minecraft:coal 0 45 192 0.4>
+<item><poisondragons:coal_pile 0 65 134 0.5625>
+<image><drawings_0.png 92 120 389 1 50 50 1.1>
+<item><iceandfire:ectoplasm 0 153 192 0.4>
+<item><poisondragons:ectoplasm_pile 0 143 134 0.5625>
 <image><drawings_0.png 189 35 389 1 50 50 1.1>
-<item><minecraft:coal 0 264 74 0.4>
-<item><minecraft:coal 0 286 74 0.4>
-<item><poisondragons:coal_pile 0 237 50 0.5625>
+<item><minecraft:iron_nugget 0 264 52 0.4>
+<item><minecraft:iron_nugget 0 286 52 0.4>
+<item><minecraft:iron_nugget 0 264 74 0.4>
+<item><minecraft:iron_nugget 0 286 74 0.4>
+<item><poisondragons:iron_pile 0 237 50 0.5625>
 <image><drawings_0.png 268 35 389 1 50 50 1.1>
-<item><iceandfire:ectoplasm 0 395 74 0.4>
-<item><poisondragons:ectoplasm_pile 0 315 50 0.5625>
-<image><drawings_0.png 189 112 389 1 50 50 1.1>
-<item><minecraft:iron_nugget 0 264 158 0.4>
-<item><minecraft:iron_nugget 0 286 158 0.4>
-<item><minecraft:iron_nugget 0 264 180 0.4>
-<item><minecraft:iron_nugget 0 286 180 0.4>
-<item><poisondragons:iron_pile 0 237 126 0.5625>
-<image><drawings_0.png 268 112 389 1 50 50 1.1>
-<item><minecraft:ender_pearl 0 395 180 0.4>
-<item><poisondragons:pearl_pile 0 315 126 0.5625>
-Os tesouros também se fazem à
-mão, camada sobre camada:
-
+<item><minecraft:ender_pearl 0 395 74 0.4>
+<item><poisondragons:pearl_pile 0 315 50 0.5625>
 Pilha de Lascas   Pilha de
 de Eco              Prismarinho
-
-
-
-
-
-
-
-
 
 
 
@@ -51,6 +40,8 @@ Pilha de Carvão   Pilha de
 
 
 
+
+
 Pilha de Pepitas   Pilha de Pérolas
 de Ferro            do End
 
@@ -60,3 +51,8 @@ de Ferro            do End
 
 
 
+Aqui terminam as minhas anotações,
+mas não por falta do que
+descobrir. A vela está no fim, e
+algo muito grande está arranhando
+a porta. Quer o jantar.

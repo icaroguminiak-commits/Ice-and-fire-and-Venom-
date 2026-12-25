@@ -1,8 +1,6 @@
-<image><venom_end.png 15 89 0 256 246 122 0.72>
-Its breath is that of the Ender
-Dragon. It ignores armor and
-leaves clouds that keep hurting.
-Use a glass bottle on them.
+<image><venom_end.png 15 63 0 256 246 122 0.72>
+hurting. I did manage to fill a few
+glass bottles with them.
 
 
 
@@ -13,18 +11,19 @@ Use a glass bottle on them.
 
 
 
-The charge is the very fireball of
-the Ender Dragon.
+The older ones throw the fireball
+of the Ender Dragon as well. I knew
+it at once.
 
+I threw a pearl to escape, and
+stayed where I was. Whoever bears
+the Void Touch cannot be carried
 
+away by pearls nor by chorus
+fruit, and wounds close only half
+as well.
 
-
-Void Touch
-
-Who bears it cannot teleport,
-neither by pearl nor by chorus
-fruit, and heals only half.
-
-A full set of its scales is immune.
-Sculk, water and ghosts are its
-weaknesses.
+In a full suit of its scales the
+Touch slides off. Sculk, water and
+ghosts are the elements I would
+send against it.

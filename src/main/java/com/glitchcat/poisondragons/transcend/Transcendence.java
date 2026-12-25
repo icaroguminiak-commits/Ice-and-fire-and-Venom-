@@ -20,7 +20,8 @@ import org.jetbrains.annotations.Nullable;
 
 /**
  * Transcender: um dragão de estágio 5 com 700 dias ou mais pode tentar virar a {@link Ascension forma} da espécie dele. A
- * chance é mínima (1 em 409.600 por tentativa, configurável), mas falhar não custa nada. Quem consegue passa ao estágio 6,
+ * chance é mínima (1 em 409.600 por tentativa, configurável), mas falhar não custa nada e, a cada 10 falhas do mesmo dragão,
+ * a chance dele cresce 10,5% sobre a que já tinha ({@link #chanceAfter}). Quem consegue passa ao estágio 6,
  * cresce um pouco, e com 1.000 dias chega ao 7: +75% em tudo, e os dragões até o estágio 5 têm medo dele.
  * <p>
  * O estado fica no genoma ({@link DragonGenome#ascendedAt}), que já é salvo com o dragão e sincronizado; nunca passa aos
@@ -62,11 +63,21 @@ public final class Transcendence {
         return stage(dragon) == 7;
     }
 
-    /** Quantas tentativas, em média, até este dragão transcender: a categoria genética dele ajuda. */
+    /** A chance inicial deste dragão, 1 em N, antes de qualquer falha: a categoria genética dele ajuda. */
     public static int oneIn(EntityDragonBase dragon) {
         DragonGenome g = DragonGenetics.genomeOf(dragon);
         int common = PDConfig.TRANSCEND_CHANCE.get();
         return g == null ? common : g.rank().transcendOneIn(common);
+    }
+
+    /** A chance (0 a 1) da próxima tentativa deste dragão, já contadas as falhas dele. Só o servidor sabe quantas foram. */
+    public static double chance(EntityDragonBase dragon) {
+        return chanceAfter(oneIn(dragon), tries(dragon), PDConfig.TRANSCEND_GROWTH_EVERY.get(), PDConfig.TRANSCEND_GROWTH_PERCENT.get());
+    }
+
+    /** Começa em 1 em {@code oneIn} e, a cada {@code every} falhas, cresce {@code percent}% sobre o valor que tinha. */
+    public static double chanceAfter(int oneIn, int failures, int every, double percent) {
+        return Math.min(1.0D, Math.pow(1.0D + percent / 100.0D, failures / every) / oneIn);
     }
 
     /** Multiplicador do tamanho: a categoria genética e o que ele cresce, aos poucos, depois de transcender. */
@@ -98,16 +109,18 @@ public final class Transcendence {
     }
 
     public enum Result {
-        SUCCESS, FAILED, RESTING, NOT_ALLOWED
+        SUCCESS, FAILED, RESTING, NOT_ALLOWED,
+        /** Não houve tentativa: a tela só perguntou a chance. */
+        ASKED
     }
 
     /** Uma tentativa (servidor): confere tudo de novo, sorteia e mostra o resultado no mundo. */
     public static Result attempt(Player player, EntityDragonBase dragon) {
-        return attempt(player, dragon, oneIn(dragon));
+        return attempt(player, dragon, chance(dragon));
     }
 
-    /** Uma tentativa com chance de 1 em {@code chance}. */
-    public static Result attempt(Player player, EntityDragonBase dragon, int chance) {
+    /** Uma tentativa com a chance dada, de 0 a 1. */
+    public static Result attempt(Player player, EntityDragonBase dragon, double chance) {
         if (!(dragon.level() instanceof ServerLevel level) || !canAttempt(player, dragon) || player.level() != level
                 || player.distanceToSqr(dragon) > 64 * 64) {
             return Result.NOT_ALLOWED;
@@ -128,9 +141,9 @@ public final class Transcendence {
         return Result.FAILED;
     }
 
-    /** Uma chance em {@code oneIn}. */
-    public static boolean roll(RandomSource rand, int oneIn) {
-        return oneIn <= 1 || rand.nextInt(oneIn) == 0;
+    /** Sorteia uma chance de 0 a 1. */
+    public static boolean roll(RandomSource rand, double chance) {
+        return rand.nextDouble() < chance;
     }
 
     /** Quantas vezes este dragão já tentou. */
@@ -150,6 +163,7 @@ public final class Transcendence {
         g.expressed = true;
         g.invalidate();
         DragonGenetics.set(dragon, g);
+        dragon.getPersistentData().remove(TRIES);
         TranscendenceEvents.updateStats(dragon);
         dragon.setHealth(dragon.getMaxHealth());
         AscendedLook look = AscendedLook.of(form, g.ascendedVariant);

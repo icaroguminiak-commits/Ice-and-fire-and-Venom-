@@ -1,5 +1,5 @@
-<image><venom_forms_0.png 63 37 340 256 150 122 0.72>
-<image><venom_forms_1.png 332 24 0 0 150 122 0.72>
+<image><venom_forms_0.png 63 37 170 256 150 122 0.72>
+<image><venom_forms_0.png 332 24 340 256 150 122 0.72>
 
 
 
@@ -10,16 +10,14 @@
 
 
 
-‌             Tornado (wind)
+‌                  Hollow
 
-A wider vortex. The charge is a
-tornado 9 blocks tall that walks
-after its prey. Heals in flight, or
-above height 160.
-
-
-
-
+The ghost becomes the Hollow. Its
+breath pierces all who stand in
+line. Another attack, the Cero,
+strikes the instant it is seen. It
+never stops healing and moves in
+the blink of an eye.
 
 
 
@@ -30,9 +28,13 @@ above height 160.
 
 
 
-‌                Void (End)
 
-It hollows you: weaker and slower
-until you forget whom you fought.
-The charge opens a pool of
-tentacles. Heals in the dark.
+
+‌                 Tornado
+
+Wind becomes the Tornado, with a
+wider vortex. It also lets loose a
+tornado nine blocks tall, which
+walked after me for some time. It
+heals in flight, or anywhere above
+a height of 160.

@@ -1,43 +1,36 @@
-<image><drawings_0.png 189 78 389 1 50 50 1.1>
-<item><minecraft:paper 0 264 111 0.4>
-<item><minecraft:ink_sac 0 286 111 0.4>
-<item><minecraft:gold_nugget 0 264 133 0.4>
-<item><minecraft:string 0 286 133 0.4>
-<item><poisondragons:adoption_papers 0 237 92 0.5625>
-Each dragon has a temper,
-inherited from its parents:
-aggressive, calm, curious, timid,
-sleepy, playful, needy, jealous,
-grumpy or excited.
+wind, falls hurt only half. And the
+endermen do not mind being stared
+at when a dragon of the End is
+your friend.
 
-Stay still near a friend and it may
-come to nuzzle or lick you, bring a
-gift, invite you to play, curl up
-beside you or open a wing over
-you in the rain. A watchful one
-guards your bed at night.
+I have had several of these gifts
+at once, from friends of different
+kinds. Two dragons of the same
+kind gave me no more than one.
 
+No two have the same temper, and it
+runs in the family. I have raised
+aggressive ones and calm ones,
+the curious, the timid, the sleepy
+and the playful. I have been
+scolded by a grumpy one, followed
+by a needy one, and pushed off a
+bench by a jealous one. The
+excited ones never let me write.
 
+If you want to know what yours
+thinks of you, stand still beside it.
+Mine has nuzzled me, licked my face,
+brought me gifts and invited me to
+play. It has curled up at my side
+and, in the rain, opened a wing
+above my head. The watchful ones
+guard my bed at night.
 
-
-
-
-
-
-A dragon can also be given away.
-Sign the papers by using them on it,
-hand them over, and let the other
-person use them on the same
+Once I had to part with a dragon,
+for a friend whose farm needed
+one. It must be done properly. I
+signed the papers on the dragon
+itself and gave them to my friend,
+who then used them on the same
 dragon.
-
-Adoption Papers
-
-
-
-
-
-
-
-It must be past stage 1 and have
-at most 60% friendship with you.
-Beyond that, it will not leave.

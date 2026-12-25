@@ -1,37 +1,48 @@
-<block><iceandfire:dragon_bone_block 0 69 48 0.65>
-<block><poisondragons:dragonforge_poison_brick 0 77 52 0.65>
-<block><iceandfire:dragon_bone_block 0 85 56 0.65>
-<block><poisondragons:dragonforge_poison_brick 0 61 52 0.65>
-<block><poisondragons:dragonforge_poison_brick 0 69 56 0.65>
-<block><poisondragons:dragonforge_poison_brick 0 77 60 0.65>
-<block><iceandfire:dragon_bone_block 0 53 56 0.65>
-<block><poisondragons:dragonforge_poison_brick 0 61 60 0.65>
-<block><iceandfire:dragon_bone_block 0 69 64 0.65>
-<block><poisondragons:dragonforge_poison_brick 0 69 84 0.65>
-<block><poisondragons:dragonforge_poison_brick 0 77 88 0.65>
-<block><poisondragons:dragonforge_poison_brick 0 85 92 0.65>
-<block><poisondragons:dragonforge_poison_brick 0 61 88 0.65>
-<block><poisondragons:dragonforge_poison_core_disabled 0 69 92 0.65>
+<block><iceandfire:dragon_bone_block 0 69 19 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 77 23 0.65>
+<block><iceandfire:dragon_bone_block 0 85 27 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 61 23 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 69 27 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 77 31 0.65>
+<block><iceandfire:dragon_bone_block 0 53 27 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 61 31 0.65>
+<block><iceandfire:dragon_bone_block 0 69 35 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 69 55 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 77 59 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 85 63 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 61 59 0.65>
+<block><poisondragons:dragonforge_poison_core_disabled 0 69 63 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 77 67 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 53 63 0.65>
+<block><poisondragons:dragonforge_poison_input 0 61 67 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 69 71 0.65>
+<block><iceandfire:dragon_bone_block 0 69 92 0.65>
 <block><poisondragons:dragonforge_poison_brick 0 77 96 0.65>
-<block><poisondragons:dragonforge_poison_brick 0 53 92 0.65>
-<block><poisondragons:dragonforge_poison_input 0 61 96 0.65>
+<block><iceandfire:dragon_bone_block 0 85 100 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 61 96 0.65>
 <block><poisondragons:dragonforge_poison_brick 0 69 100 0.65>
-<block><iceandfire:dragon_bone_block 0 69 121 0.65>
-<block><poisondragons:dragonforge_poison_brick 0 77 125 0.65>
-<block><iceandfire:dragon_bone_block 0 85 129 0.65>
-<block><poisondragons:dragonforge_poison_brick 0 61 125 0.65>
-<block><poisondragons:dragonforge_poison_brick 0 69 129 0.65>
-<block><poisondragons:dragonforge_poison_brick 0 77 133 0.65>
-<block><iceandfire:dragon_bone_block 0 53 129 0.65>
-<block><poisondragons:dragonforge_poison_brick 0 61 133 0.65>
-<block><iceandfire:dragon_bone_block 0 69 137 0.65>
-<item><minecraft:iron_ingot 0 171 60 0.625>
-<item><poisondragons:poison_dragon_blood 0 198 60 0.625>
-<item><poisondragons:dragonsteel_poison_ingot 0 226 60 0.625>
-Monte em três camadas: blocos de
-osso de dragão nas quinas de cima
-e de baixo, o núcleo no meio e a
-entrada num dos lados.
+<block><poisondragons:dragonforge_poison_brick 0 77 104 0.65>
+<block><iceandfire:dragon_bone_block 0 53 100 0.65>
+<block><poisondragons:dragonforge_poison_brick 0 61 104 0.65>
+<block><iceandfire:dragon_bone_block 0 69 108 0.65>
+<item><minecraft:iron_ingot 0 171 44 0.625>
+<item><poisondragons:poison_dragon_blood 0 198 44 0.625>
+<item><poisondragons:dragonsteel_poison_ingot 0 226 44 0.625>
+<image><drawings_0.png 189 138 389 1 50 50 1.1>
+<item><poisondragons:dragonsteel_poison_ingot 0 286 194 0.4>
+<item><poisondragons:dragonsteel_poison_ingot 0 286 216 0.4>
+<item><iceandfire:witherbone 0 286 238 0.4>
+<item><poisondragons:dragonsteel_poison_sword 0 237 151 0.5625>
+<image><drawings_0.png 268 138 389 1 50 50 1.1>
+<item><poisondragons:dragonsteel_poison_ingot 0 373 194 0.4>
+<item><poisondragons:dragonsteel_poison_ingot 0 417 194 0.4>
+<item><poisondragons:dragonsteel_poison_ingot 0 373 216 0.4>
+<item><poisondragons:dragonsteel_poison_ingot 0 395 216 0.4>
+<item><poisondragons:dragonsteel_poison_ingot 0 417 216 0.4>
+<item><poisondragons:dragonsteel_poison_ingot 0 373 238 0.4>
+<item><poisondragons:dragonsteel_poison_ingot 0 395 238 0.4>
+<item><poisondragons:dragonsteel_poison_ingot 0 417 238 0.4>
+<item><poisondragons:dragonsteel_poison_chestplate 0 315 151 0.5625>
 
 
 
@@ -47,17 +58,29 @@ entrada num dos lados.
 
 
 
+Lá dentro pus ferro e sangue de
+dragão. Depois esperei, e nada
+aconteceu, pois a forja quer
+sopro. O dragão precisa ser do
 
-Ponha ferro e sangue do dragão.
-Depois, um dragão do mesmo
-elemento, domado ou acorrentado
-por perto, tem de soprar na
-entrada. Cada forja só aceita o
-sangue da sua espécie.
+mesmo elemento, domado ou preso
+por correntes perto da entrada. O
+sangue errado ela simplesmente
+recusa.
 
 ‌        +       =
 
-Com lingotes e osso de wither se
-fazem as ferramentas, como em
-qualquer metal. Com blocos, a
-armadura do próprio dragão.
+Com os lingotes, e osso de wither
+para os cabos, fiz ferramentas
+como com qualquer outro metal.
+
+Espada de Aço    Peitoral de Aço
+Dracônico de      Dracônico de
+Veneno              Veneno
+
+
+
+
+
+
+

@@ -1,11 +1,12 @@
-<image><venom_poison.png 85 151 0 0 150 122 0.62>
+<image><venom_poison.png 85 167 0 0 150 122 0.62>
 <image><venom_poison.png 398 30 170 128 150 122 0.62>
-Cores
-
-Dorso, ventre, desenho, olhos e
-chifres têm cada um o seu gene, e
-o filhote mostra a mistura das duas
-cópias. Um verde e um amarelo dão
+As cores foram a primeira coisa
+que entendi. Dorso, ventre,
+desenho, olhos e chifres são
+herdados cada um por si, e as
+duas metades se misturam como
+tinta. Uma mãe verde e um pai
+amarelo me deram um filhote
 verde-limão.
 
 
@@ -28,8 +29,13 @@ verde-limão.
 
 
 
-
-Não há dois couros iguais, pois
-cada um é pintado a partir dos
-genes. Ainda não vi um par de
+Criei centenas, e nunca vi o mesmo
+couro duas vezes. Ainda procuro
 gêmeos.
+
+Então veio o branco. Dois dragões
+meus, verdes e comuns, de pais
+verdes e comuns, tiveram um filhote
+branco como giz, de olhos
+vermelhos. Acusei o meu vizinho.
+Devo desculpas a esse vizinho.

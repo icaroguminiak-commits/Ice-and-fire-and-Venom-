@@ -1,8 +1,27 @@
-<image><venom_poison.png 76 38 0 0 150 122 0.66>
-<image><venom_poison.png 76 181 170 0 150 122 0.66>
-<image><venom_poison.png 369 24 0 128 150 122 0.66>
-<image><venom_poison.png 369 167 170 128 150 122 0.66>
+<image><venom_poison.png 448 65 0 0 150 122 0.56>
+<image><venom_poison.png 448 216 170 0 150 122 0.56>
+armadura: uns 2 pontos a cada
+nível.
 
+Muito depois, vesti um conjunto
+completo feito das escamas dele e
+atravessei a névoa sem sofrer
+nada. Quanto às armas, já vi este
+dragão perder para fogo, água,
+fantasma e vento, e eu levaria uma
+lâmina de um deles.
+
+
+
+
+
+
+
+
+
+
+Desenhei os quatro couros que
+encontrei.
 
 
 
@@ -20,25 +39,4 @@
 
 
 
-
 ‌                 Peridoto
-
-
-
-
-
-
-
-
-
-‌               Chartreuse
-
-
-
-
-
-
-
-
-
-‌                 Enxofre

@@ -1,13 +1,13 @@
-<image><drawings_0.png 13 52 389 1 50 50 1.1>
-<item><poisondragons:collar 0 23 98 0.4>
-<item><minecraft:totem_of_undying 0 45 98 0.4>
-<item><poisondragons:collar_totem 0 65 67 0.5625>
-<image><drawings_0.png 92 52 389 1 50 50 1.1>
-<item><poisondragons:collar 0 131 76 0.4>
-<item><minecraft:shield 0 153 76 0.4>
-<item><minecraft:diamond 0 131 98 0.4>
-<item><minecraft:diamond 0 153 98 0.4>
-<item><poisondragons:collar_bulwark 0 143 67 0.5625>
+<image><drawings_0.png 13 35 389 1 50 50 1.1>
+<item><poisondragons:collar 0 23 74 0.4>
+<item><minecraft:totem_of_undying 0 45 74 0.4>
+<item><poisondragons:collar_totem 0 65 50 0.5625>
+<image><drawings_0.png 92 35 389 1 50 50 1.1>
+<item><poisondragons:collar 0 131 52 0.4>
+<item><minecraft:shield 0 153 52 0.4>
+<item><minecraft:diamond 0 131 74 0.4>
+<item><minecraft:diamond 0 153 74 0.4>
+<item><poisondragons:collar_bulwark 0 143 50 0.5625>
 <image><drawings_0.png 189 26 389 1 50 50 1.1>
 <item><poisondragons:collar 0 264 40 0.4>
 <item><iceandfire:troll_tusk 0 286 40 0.4>
@@ -26,8 +26,6 @@
 <item><iceandfire:amphithere_feather 0 264 157 0.4>
 <item><minecraft:phantom_membrane 0 286 157 0.4>
 <item><poisondragons:collar_wind 0 237 109 0.5625>
-These others do more:
-
 Totem Collar        Bulwark Collar
 
 
@@ -36,16 +34,18 @@ Totem Collar        Bulwark Collar
 
 
 
-Totem: saves it from death once,
-and the pendant breaks. Bulwark: 8
-armor and 4 toughness.
+Should the worst happen, the
+collar is left on the ground. I have
+kept one of those.
 
-
-
-
-
-
-
+Three more came of my
+experiments. With the collar of
+fury, my dragon bites a quarter
+harder. The one of vitality gives it
+a quarter more life. And with
+feathers on its neck it became
+quicker, on foot and in the air, by
+about a seventh.
 Fury Collar        Vitality Collar
 
 
@@ -62,5 +62,3 @@ Wind Collar
 
 
 
-Fury: 25% more attack. Vitality: 25%
-more health. Wind: 15% faster.

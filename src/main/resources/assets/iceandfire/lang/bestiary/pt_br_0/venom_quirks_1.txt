@@ -1,32 +1,30 @@
-<item><minecraft:red_bed 0 52 67 0.625>
-<item><minecraft:hay_block 0 72 67 0.625>
-<item><minecraft:feather 0 92 67 0.625>
-E existe o aninhado. Com 25% de
-amizade, à noite ele se deita em
-volta de você, com uma asa por
-cima, até amanhecer. Durma assim e
-você acorda com as feridas se
-fechando.
+<item><minecraft:red_bed 0 52 112 0.625>
+<item><minecraft:hay_block 0 72 112 0.625>
+<item><minecraft:feather 0 92 112 0.625>
+ele rugiu, se pôs entre mim e o
+inimigo, e atacou. Desde então não
+saio para caçar sem ele.
+
+Deixei o aninhado para o fim, pois
+ele está dormindo em volta de mim
+agora. Basta um quarto da amizade
+dele. Quando a noite cai, ele se
+deita em círculo em torno do dono,
+com uma asa por cima, e não se
+mexe até amanhecer. Acordo com
+as feridas se fechando.
 
 
 
+Do terceiro estágio em diante, se
+estiver solto, ele pode vir buscar
+você à noite. Na primeira vez, achei
+que ia ser devorado. Ele me pegou
 
+pela gola, como uma gata pega o
+filhote, e me levou voando até o
+ninho. Não doeu.
 
-
-
-
-
-
-
-
-
-
-Do estágio 3 em diante, se estiver
-solto, pode vir buscar você à
-noite: abaixa a cabeça, pega pela
-gola como uma gata com o filhote e
-voa até o ninho. Não machuca.
-
-Agache para recusar. No meio do
-ninho cabe uma cama, e confesso
-que pus uma.
+Para recusar, basta se agachar.
+No meio do ninho cabe uma cama, e
+confesso que pus uma.

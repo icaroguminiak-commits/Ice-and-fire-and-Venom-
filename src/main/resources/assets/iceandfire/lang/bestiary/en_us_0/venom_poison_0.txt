@@ -1,14 +1,12 @@
-<image><venom_poison.png 24 85 0 0 150 122 1>
-<item><poisondragons:emerald_pile 0 196 52 0.625>
-<item><poisondragons:emerald_nugget 0 216 52 0.625>
-<item><poisondragons:poison_lily 0 236 52 0.625>
-<item><poisondragons:blighted_grass 0 256 52 0.625>
-The locals warned me about the
-green fog. What breathes it is a
-cousin of the lightning dragon,
-overgrown by its own swamp: moss
-hangs from the wings and
-mushrooms sprout along the spine.
+<image><venom_poison.png 218 19 0 0 150 122 1>
+The villagers at the edge of the
+swamp warned me about a green
+fog that kills cattle. I laughed at
+them. Then I saw what breathes it: a
+beast built like the lightning dragon,
+with moss hanging from its wings
+and mushrooms growing along its
+spine.
 
 
 
@@ -23,16 +21,22 @@ mushrooms sprout along the spine.
 
 
 
-Seek it in swamps, mangroves and
-jungles. Its roosts are clearings
-of blighted ground, and its caves
-are lined with emerald ore. Instead
-of gold, it hoards emerald nuggets.
 
 
 
-It hunts at dusk and by night, and
-rain wakes it too. On dry days it
-sleeps, and that is the time to
-approach. Look for poison lilies:
-they grow where it lives.
+
+
+
+
+
+
+
+
+
+I have since found others in
+swamps, mangroves and jungles,
+always on a clearing of sick,
+blighted ground. One cave I
+entered was lined with emerald ore.
+The beast has no love for gold: it
+was lying on emerald nuggets.

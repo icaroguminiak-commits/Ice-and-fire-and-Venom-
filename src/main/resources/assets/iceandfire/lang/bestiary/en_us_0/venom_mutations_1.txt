@@ -1,39 +1,47 @@
-<item><minecraft:quartz 0 176 90 0.625>
-<item><minecraft:amethyst_shard 0 196 90 0.625>
-<item><minecraft:copper_ingot 0 216 90 0.625>
-<item><minecraft:gold_ingot 0 236 90 0.625>
-<item><minecraft:diamond 0 256 90 0.625>
-<item><minecraft:netherite_scrap 0 276 90 0.625>
-Hide
+<item><minecraft:quartz 0 176 150 0.625>
+<item><minecraft:amethyst_shard 0 196 150 0.625>
+<item><minecraft:copper_ingot 0 216 150 0.625>
+<item><minecraft:gold_ingot 0 236 150 0.625>
+<item><minecraft:diamond 0 256 150 0.625>
+<item><minecraft:netherite_scrap 0 276 150 0.625>
+The underbite, with lower fangs
+that never fit in the mouth, is
+dominant. I found it comical until I
+was bitten by one.
 
-Fur: recessive. 1 armor, and no
-cold freezes it.
+Horns follow fashions of their own.
+Besides the common ones there are
+those of goats, spikes, those of
+deer, antlers, those of a moose,
+and even antennae like the ones of
+the Warden.
 
-Feathers: recessive. 8% faster in
-the air. Fur and feathers together
-make down.
+As for the hide, not all of it is
+scales. Fur keeps out any frost
+and softens blows a little. Feathers
+make them quicker in the air. A
+hatchling that received both was
+covered in down, and nobody in my
+house got any work done that week.
 
-Sculk scales: recessive. 2 armor,
-and they pulse.
+Others grow scales of sculk, which
+pulse and are harder than most.
+The chrome ones look like polished
+mirrors. They are harder still, and
+a little slow. All of these stay
+hidden unless both parents give
+them.
 
-Chrome: recessive. Mirrored metal,
-4 armor, a little slower.
+The luminous do not follow that
+rule: with one half they glow faintly,
+with both they light a room.
 
-Luminous: one copy glows faintly,
-two shine.
-
-
-
-Horns and bones
-
-Horns: classic, goat, spikes, deer,
-antlers, moose, or antennae like
-those of the Warden.
-
-Crystal bones: recessive. Horns,
-spikes and claws grow as ore, from
-quartz and coal to diamond and
-netherite, the best armor of all.
+The strangest is that of the
+crystal bones. Horns, spikes and
+claws grow as ore, as if the
+dragon were a small mine. I have
+seen quartz, coal, amethyst,
+copper, gold and diamond.
 
 
 

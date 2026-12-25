@@ -41,7 +41,7 @@ public final class ClientPacketHandler {
     }
 
     public static void transcendResult(TranscendResultPacket msg) {
-        TranscendButton.onResult(msg.result(), msg.tries());
+        TranscendButton.onResult(msg.result(), msg.tries(), msg.chance());
     }
 
     public static void applyGenome(SyncGenomePacket msg) {

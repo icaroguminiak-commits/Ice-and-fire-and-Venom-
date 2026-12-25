@@ -1,39 +1,44 @@
-<item><poisondragons:transcendence_alloy_magma_ingot 0 32 105 0.625>
-<item><poisondragons:transcendence_alloy_permafrost_ingot 0 52 105 0.625>
-<item><poisondragons:transcendence_alloy_storm_ingot 0 72 105 0.625>
-<item><poisondragons:transcendence_alloy_decay_ingot 0 92 105 0.625>
-<item><poisondragons:transcendence_alloy_ether_ingot 0 112 105 0.625>
-<item><poisondragons:transcendence_alloy_abyssal_ingot 0 32 128 0.625>
-<item><poisondragons:transcendence_alloy_phyrexian_ingot 0 52 128 0.625>
-<item><poisondragons:transcendence_alloy_hollow_ingot 0 72 128 0.625>
-<item><poisondragons:transcendence_alloy_tornado_ingot 0 92 128 0.625>
-<item><poisondragons:transcendence_alloy_void_ingot 0 112 128 0.625>
-<image><drawings_0.png 189 60 389 1 50 50 1.1>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 286 87 0.4>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 286 109 0.4>
-<item><iceandfire:witherbone 0 286 131 0.4>
-<item><poisondragons:transcendence_alloy_magma_sword 0 237 75 0.5625>
-<image><drawings_0.png 268 60 389 1 50 50 1.1>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 373 87 0.4>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 417 87 0.4>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 373 109 0.4>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 395 109 0.4>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 417 109 0.4>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 373 131 0.4>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 395 131 0.4>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 417 131 0.4>
-<item><poisondragons:transcendence_alloy_magma_chestplate 0 315 75 0.5625>
-Which forge for which form
-Magma: fire
-Permafrost: ice
-Storm: lightning
-Decay: poison
-Ether: sculk
-Abyssal: water
-Phyrexian: bacteria
-Hollow: ghost
-Tornado: wind
-Void: End
+<item><poisondragons:transcendence_alloy_magma_ingot 0 32 143 0.625>
+<item><poisondragons:transcendence_alloy_permafrost_ingot 0 52 143 0.625>
+<item><poisondragons:transcendence_alloy_storm_ingot 0 72 143 0.625>
+<item><poisondragons:transcendence_alloy_decay_ingot 0 92 143 0.625>
+<item><poisondragons:transcendence_alloy_ether_ingot 0 112 143 0.625>
+<item><poisondragons:transcendence_alloy_abyssal_ingot 0 186 14 0.625>
+<item><poisondragons:transcendence_alloy_phyrexian_ingot 0 206 14 0.625>
+<item><poisondragons:transcendence_alloy_hollow_ingot 0 226 14 0.625>
+<item><poisondragons:transcendence_alloy_tornado_ingot 0 246 14 0.625>
+<item><poisondragons:transcendence_alloy_void_ingot 0 266 14 0.625>
+<image><drawings_0.png 189 121 389 1 50 50 1.1>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 286 170 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 286 192 0.4>
+<item><iceandfire:witherbone 0 286 214 0.4>
+<item><poisondragons:transcendence_alloy_magma_sword 0 237 134 0.5625>
+<image><drawings_0.png 268 121 389 1 50 50 1.1>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 373 170 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 417 170 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 373 192 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 395 192 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 417 192 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 373 214 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 395 214 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 417 214 0.4>
+<item><poisondragons:transcendence_alloy_magma_chestplate 0 315 134 0.5625>
+lights the forge and does no more.
+Only when my Magma dragon came
+to see what I was doing, and
+breathed, did the blend run like
+water. The dragon must be of that
+very form, and within 32 blocks.
+
+Magma is worked in the forge of
+fire, Permafrost in that of ice, and
+the Storm in that of lightning. Decay
+wants the forge of poison, Ether
+that of sculk, and the Abyssal that
+of water. The Phyrexian wants
+bacteria, the Hollow ghost, the
+Tornado wind, and the Void the
+forge of the End.
 
 
 
@@ -41,10 +46,12 @@ Void: End
 
 
 
+I own six of these. The other four
+I drew in the houses of friends.
 
-
-Tools and armor are made as with
-dragonsteel:
+From there the work is the same as
+with dragonsteel, in the same
+shapes.
 
 Magma Alloy        Magma Alloy
 Sword                Chestplate
@@ -55,7 +62,3 @@ Sword                Chestplate
 
 
 
-The sword deals 30 damage and
-lasts 9,600 blows. The armor
-resists shoves, and neither fire
-nor lava destroys any of it.

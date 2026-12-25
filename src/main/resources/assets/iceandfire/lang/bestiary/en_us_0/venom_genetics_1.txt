@@ -1,13 +1,11 @@
-<image><venom_poison.png 85 151 0 0 150 122 0.62>
+<image><venom_poison.png 85 136 0 0 150 122 0.62>
 <image><venom_poison.png 398 30 170 128 150 122 0.62>
-Colors
-
-Back, belly, markings, eyes and
-horns each have their own gene,
-and the hatchling shows the blend
-of both copies. A green one and a
-yellow one give lime.
-
+Colors were the first thing I
+understood. Back, belly, markings,
+eyes and horns are each inherited
+apart, and the two halves mix like
+paint. A green mother and a yellow
+father gave me a lime hatchling.
 
 
 
@@ -29,6 +27,15 @@ yellow one give lime.
 
 
 
-No two hides are alike, for each is
-painted from the genes. I have yet
-to see a pair of twins.
+
+
+I have raised hundreds, and never
+seen the same hide twice. I still look
+for twins.
+
+Then came the white one. Two plain
+green dragons of mine, whose
+parents were plain and green, had
+a hatchling as white as chalk, with
+red eyes. I accused my neighbor. I
+owe that neighbor an apology.

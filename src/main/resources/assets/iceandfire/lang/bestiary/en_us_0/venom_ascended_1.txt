@@ -1,5 +1,5 @@
-<image><venom_forms_0.png 63 37 340 0 150 122 0.72>
-<image><venom_forms_0.png 332 24 0 128 150 122 0.72>
+<image><venom_forms_0.png 63 37 170 0 150 122 0.72>
+<image><venom_forms_0.png 332 24 340 0 150 122 0.72>
 
 
 
@@ -10,15 +10,13 @@
 
 
 
-‌            Storm (lightning)
+‌               Permafrost
 
-A gale whose lightning leaps
-between 4 victims. The charge
-leaves a thundercloud. Heals
-under storms.
-
-
-
+Ice becomes Permafrost. One
+freezes by degrees, until one
+stands in a block of ice. It also
+tears a row of spikes from the
+ground. Snowy lands heal it.
 
 
 
@@ -30,9 +28,12 @@ under storms.
 
 
 
-‌             Decay (poison)
 
-It rots: each level takes 7% of
-your greatest health. The charge
-is a spore. Heals beside those who
-rot.
+
+‌                  Storm
+
+Of lightning is born the Storm. In its
+gale, the bolts leap among as many
+as four victims, and it leaves
+thunderclouds where it aims. It
+heals under thunder.

@@ -1,0 +1,57 @@
+<image><drawings_0.png 13 35 389 1 50 50 1.1>
+<item><minecraft:fermented_spider_eye 0 23 74 0.4>
+<item><poisondragons:poison_lily 0 45 74 0.4>
+<item><minecraft:bowl 0 67 74 0.4>
+<item><poisondragons:poison_stew 0 65 50 0.5625>
+<item><poisondragons:poison_dragon_blood 0 32 135 0.625>
+<item><poisondragons:poison_dragon_heart 0 52 135 0.625>
+<item><poisondragons:poison_dragon_flesh 0 72 135 0.625>
+<item><poisondragons:dragonscales_jade 0 92 135 0.625>
+<item><poisondragons:dragon_skull_poison 0 112 135 0.625>
+<image><drawings_0.png 189 103 389 1 50 50 1.1>
+<item><iceandfire:dragonbone_sword 0 264 168 0.4>
+<item><poisondragons:poison_dragon_blood 0 286 168 0.4>
+<item><poisondragons:dragonbone_sword_poison 0 237 117 0.5625>
+<image><drawings_0.png 268 103 389 1 50 50 1.1>
+<item><poisondragons:poison_dragon_blood 0 373 146 0.4>
+<item><minecraft:ender_pearl 0 395 146 0.4>
+<item><minecraft:diamond 0 373 168 0.4>
+<item><minecraft:emerald 0 395 168 0.4>
+<item><poisondragons:summoning_crystal_poison 0 315 117 0.5625>
+Poison Stew
+
+
+
+
+
+
+
+From a fallen one I gathered
+scales, bones, blood in glass
+bottles, flesh and its heart, of
+which there is only one. I cooked
+the flesh, out of curiosity. It
+burned my throat for hours and I
+do not recommend it.
+
+
+
+
+
+With the blood I tempered a sword
+of dragon bone. It poisons
+whatever it cuts, and leaves it slow
+and weak. The crystal beside it is
+one I keep to call my own dragon
+from afar.
+
+Venomous           Poison Summoning
+Dragonbone        Crystal
+Sword
+
+
+
+
+
+
+

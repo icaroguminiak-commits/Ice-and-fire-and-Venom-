@@ -1,5 +1,5 @@
-<image><venom_forms_0.png 63 37 340 256 150 122 0.72>
-<image><venom_forms_1.png 332 24 0 0 150 122 0.72>
+<image><venom_forms_0.png 63 37 170 256 150 122 0.72>
+<image><venom_forms_0.png 332 24 340 256 150 122 0.72>
 
 
 
@@ -10,16 +10,14 @@
 
 
 
-‌            Tornado (vento)
+‌                  Hollow
 
-Um vórtice mais largo. A carga é um
-tornado de 9 blocos que anda
-atrás da presa. Cura-se voando,
-ou acima da altura 160.
-
-
-
-
+O fantasma vira o Hollow. O sopro
+dele atravessa todos os que estão
+na linha. Outro ataque, o Cero,
+acerta no instante em que é visto.
+Nunca para de se curar e se move
+num piscar de olhos.
 
 
 
@@ -30,9 +28,14 @@ ou acima da altura 160.
 
 
 
-‌               Vazio (End)
 
-Esvazia: mais fraco e lento, até
-você esquecer com quem lutava. A
-carga abre uma poça de
-tentáculos. Cura-se no escuro.
+
+‌                 Tornado
+
+O vento vira o Tornado, de vórtice
+mais largo. Ele também solta um
+tornado de nove blocos de altura,
+que andou atrás de mim por um bom
+tempo. Cura-se voando, ou em
+qualquer lugar acima da altura
+160.

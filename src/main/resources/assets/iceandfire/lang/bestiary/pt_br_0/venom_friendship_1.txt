@@ -1,43 +1,40 @@
-<image><drawings_0.png 189 69 389 1 50 50 1.1>
-<item><minecraft:paper 0 264 99 0.4>
-<item><minecraft:ink_sac 0 286 99 0.4>
-<item><minecraft:gold_nugget 0 264 121 0.4>
-<item><minecraft:string 0 286 121 0.4>
-<item><poisondragons:adoption_papers 0 237 84 0.5625>
-Cada dragão tem um temperamento,
-herdado dos pais: agressivo, calmo,
-curioso, tímido, sonolento,
-brincalhão, carente, ciumento,
-rabugento ou animado.
+O de bactéria devolve a você um
+pouco da vida que você tira. Ao
+lado de um fantasma, um golpe em
+vinte nunca acerta. Com o de vento,
+a queda dói só metade. E os
+endermen não se importam de ser
+encarados quando um dragão do
+End é seu amigo.
 
-Fique parado perto de um amigo e
-ele pode vir se esfregar, lamber,
-trazer um presente, chamar para
-brincar, deitar ao seu lado ou
-abrir a asa sobre você na chuva.
-O vigilante guarda a sua cama à
-noite.
+Já tive vários desses dons ao
+mesmo tempo, de amigos de espécies
+diferentes. Dois dragões da mesma
+espécie não me deram mais do que
+um.
 
+Não há dois com o mesmo gênio, e
+isso vem de família. Criei
+agressivos e calmos, curiosos,
+tímidos, sonolentos e brincalhões.
 
+Já levei bronca de um rabugento,
+fui seguido por um carente e
+empurrado do banco por um
+ciumento. Os animados nunca me
+deixaram escrever.
 
+Se quer saber o que o seu pensa
+de você, fique parado perto dele. O
+meu já se esfregou em mim, lambeu
+o meu rosto, trouxe presentes e
+me chamou para brincar. Já se
+deitou ao meu lado e, na chuva,
+abriu uma asa sobre a minha
+cabeça. Os vigilantes guardam a
+minha cama à noite.
 
-
-
-
-Um dragão também pode ser dado.
-Assine o termo usando-o nele,
-entregue o papel e deixe a outra
-pessoa usá-lo no mesmo dragão.
-
-Termo de Adoção
-
-
-
-
-
-
-
-Ele precisa ter passado do estágio
-1 e ter no máximo 60% de amizade
-com você. Mais do que isso, ele não
-vai.
+Uma vez precisei me separar de um
+dragão, por causa de um amigo
+cuja fazenda precisava de um. É
+preciso fazer direito. Assinei o

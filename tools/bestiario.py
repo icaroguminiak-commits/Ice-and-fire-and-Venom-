@@ -91,12 +91,14 @@ class Livro:
 
     def texto(self, t):
         if self.coluna() and self.coluna()[-1] != '':
-            if self.livre() < 3:
+            if self.livre() < 4:  # o espaço e pelo menos duas linhas do parágrafo
                 self.proxima()
             else:
                 self.coluna().append('')
         linhas = quebra(t)
         assert '<' not in t and '>' not in t, t
+        if self.livre() == 2 and len(linhas) > 1:
+            self.proxima()
         while linhas:
             if self.livre() == 0:
                 self.proxima()

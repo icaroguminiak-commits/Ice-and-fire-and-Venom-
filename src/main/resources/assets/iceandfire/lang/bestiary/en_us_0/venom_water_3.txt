@@ -1,38 +1,9 @@
-<item><poisondragons:dragonegg_mist 0 42 44 0.625>
-<item><poisondragons:dragonegg_shoal 0 62 44 0.625>
-<item><poisondragons:dragonegg_lagoon 0 82 44 0.625>
-<item><poisondragons:dragonegg_tide 0 102 44 0.625>
-<image><drawings_0.png 13 112 389 1 50 50 1.1>
-<item><minecraft:prismarine_crystals 0 23 158 0.4>
-<item><minecraft:tropical_fish 0 45 158 0.4>
-<item><minecraft:kelp 0 23 180 0.4>
-<item><minecraft:bowl 0 45 180 0.4>
-<item><poisondragons:water_stew 0 65 126 0.5625>
-<item><poisondragons:water_dragon_blood 0 186 44 0.625>
-<item><poisondragons:water_dragon_heart 0 206 44 0.625>
-<item><poisondragons:water_dragon_flesh 0 226 44 0.625>
-<item><poisondragons:dragonscales_mist 0 246 44 0.625>
-<item><poisondragons:dragon_skull_water 0 266 44 0.625>
-<image><drawings_0.png 189 103 389 1 50 50 1.1>
-<item><iceandfire:dragonbone_sword 0 264 168 0.4>
-<item><poisondragons:water_dragon_blood 0 286 168 0.4>
-<item><poisondragons:dragonbone_sword_water 0 237 117 0.5625>
-<image><drawings_0.png 268 103 389 1 50 50 1.1>
-<item><poisondragons:water_dragon_blood 0 373 146 0.4>
-<item><minecraft:ender_pearl 0 395 146 0.4>
-<item><minecraft:diamond 0 373 168 0.4>
-<item><minecraft:nautilus_shell 0 395 168 0.4>
-<item><poisondragons:summoning_crystal_water 0 315 117 0.5625>
-The egg hatches on prismarine of
-any kind, a sea lantern or a wet
-sponge, in about six minutes.
-
-
-
-A grown pair fed with this stew will
-breed:
-
-Sea Stew
+<image><venom_water.png 103 48 0 128 150 122 0.56>
+<image><venom_water.png 103 199 170 128 150 122 0.56>
+<item><poisondragons:dragonegg_mist 0 196 60 0.625>
+<item><poisondragons:dragonegg_shoal 0 216 60 0.625>
+<item><poisondragons:dragonegg_lagoon 0 236 60 0.625>
+<item><poisondragons:dragonegg_tide 0 256 60 0.625>
 
 
 
@@ -41,18 +12,7 @@ Sea Stew
 
 
 
-
-
-The scales never quite dry. Eating
-the flesh leaves you soaked, which
-is less harmful than it is
-embarrassing.
-
-
-
-Water                Water Summoning
-Dragonbone        Crystal
-Sword
+‌                 Lagoon
 
 
 
@@ -60,5 +20,22 @@ Sword
 
 
 
-The sword strikes like a wave:
-extra damage, soaking and a shove.
+
+‌                   Tide
+
+
+Water alone was not enough. I set
+the egg on a block of prismarine I
+had taken from the cave, and in
+about six minutes I held a wet and
+very cross hatchling. Sea lanterns
+and wet sponges do as well.
+
+
+
+Fishermen told me these dragons
+follow the smell of a certain broth.
+They were not far from the truth. I
+had to change the recipe a little,
+and then a grown pair of mine
+shared it.

@@ -1,47 +1,39 @@
-<item><iceandfire:dragonbone_sword_fire 0 186 97 0.625>
-<item><iceandfire:dragonbone_sword_ice 0 206 97 0.625>
-<item><iceandfire:dragonbone_sword_lightning 0 226 97 0.625>
-<item><poisondragons:dragonbone_sword_poison 0 246 97 0.625>
-<item><poisondragons:dragonbone_sword_sculk 0 266 97 0.625>
-<item><poisondragons:dragonbone_sword_water 0 186 120 0.625>
-<item><poisondragons:dragonbone_sword_bacteria 0 206 120 0.625>
-<item><poisondragons:dragonbone_sword_ghost 0 226 120 0.625>
-<item><poisondragons:dragonbone_sword_wind 0 246 120 0.625>
-<item><poisondragons:dragonbone_sword_end 0 266 120 0.625>
-I spent a winter setting dragons
-against each other. No element
-rules the rest: each one beats at
-least two and falls to at least two.
+I spent a whole winter watching
+dragons of different kinds quarrel
+over the same valley. I expected to
+learn which of them was the
+strongest. There is none. Each
+element beats at least two others,
+and falls before at least two.
 
-Between dragons, breath and
-charge deal half again as much
-damage to the element they beat,
-and a third less to the one that
-beats them.
+When a dragon breathes on one it
+has power over, the wounds are
+half again as deep. When it is the
+other way round, about a third of
+the harm is lost.
 
-Dragonbone swords follow the
-same rule: 8 more damage against
-the dragons their element beats.
-The lightning one adds 4.
+I copy here the page of my
+journal from that winter, stains
+and all:
+Fire beats ice, poison, sculk.
+Ice beats fire, water, bacteria,
+wind.
+Lightning beats fire, ice, water,
+ghost.
+Poison beats lightning, sculk,
+bacteria.
+Sculk beats lightning, ice, ghost,
+End.
+Water beats fire, poison, wind, End.
+Bacteria beats water, sculk, wind.
+Ghost beats poison, bacteria, End.
+Wind beats lightning, poison, ghost.
+End beats fire, bacteria, wind.
 
-
-
-
-
-Each one beats:
-Fire: ice, poison, sculk
-Ice: fire, water, bacteria, wind
-Lightning: fire, ice, water, ghost
-Poison: lightning, sculk, bacteria
-Sculk: lightning, ice, ghost, End
-Water: fire, poison, wind, End
-Bacteria: water, sculk, wind
-Ghost: poison, bacteria, End
-Wind: lightning, poison, ghost
-End: fire, bacteria, wind
-
-
-
-
-
-
+Swords made from their bones
+remember these quarrels. Each
+cuts much deeper, by 8 points, into
+the dragons its element beats. The
+lightning one adds only 4, but it
+strikes with lightning, so I cannot
+complain.

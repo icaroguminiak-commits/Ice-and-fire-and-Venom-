@@ -26,6 +26,7 @@ import com.glitchcat.poisondragons.transcend.AscendedBreath;
 import com.glitchcat.poisondragons.transcend.AscendedBreath;
 import com.glitchcat.poisondragons.transcend.AscendedLook;
 import com.glitchcat.poisondragons.transcend.Ascension;
+import com.glitchcat.poisondragons.transcend.AscensionState;
 import com.glitchcat.poisondragons.transcend.EntityVoidShade;
 import com.glitchcat.poisondragons.transcend.EntityAscendedShot;
 import com.glitchcat.poisondragons.transcend.Fear;
@@ -37,6 +38,7 @@ import net.minecraft.gametest.framework.AfterBatch;
 import net.minecraft.gametest.framework.BeforeBatch;
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;
+import net.minecraft.nbt.CompoundTag;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.util.RandomSource;
@@ -171,11 +173,12 @@ public class TranscendenceGameTests {
         h.assertTrue(Transcendence.canAttempt(owner, d) && !Transcendence.canAttempt(stranger, d), "com 700 dias, só o dono pode");
         h.assertTrue(Transcendence.attempt(stranger, d) == Transcendence.Result.NOT_ALLOWED, "o servidor aceitou o pedido de um estranho");
         // a chance vai por parâmetro: mudar a configuração aqui a deixaria gravada no disco
-        h.assertTrue(Transcendence.attempt(owner, d, Integer.MAX_VALUE) == Transcendence.Result.FAILED && Transcendence.tries(d) == 1,
+        h.assertTrue(Transcendence.attempt(owner, d, 0.0D) == Transcendence.Result.FAILED && Transcendence.tries(d) == 1,
                 "a tentativa deveria falhar e contar");
-        h.assertTrue(Transcendence.attempt(owner, d, 1) == Transcendence.Result.RESTING, "duas tentativas no mesmo instante");
+        h.assertTrue(Transcendence.attempt(owner, d, 1.0D) == Transcendence.Result.RESTING, "duas tentativas no mesmo instante");
         h.runAfterDelay(PDConfig.TRANSCEND_COOLDOWN.get() + 2, () -> {
-            h.assertTrue(Transcendence.attempt(owner, d, 1) == Transcendence.Result.SUCCESS, "com chance de 1 em 1 deveria dar certo");
+            h.assertTrue(Transcendence.attempt(owner, d, 1.0D) == Transcendence.Result.SUCCESS, "com chance de 1 em 1 deveria dar certo");
+            h.assertTrue(Transcendence.tries(d) == 0, "as falhas antigas deveriam ser esquecidas");
             h.assertTrue(Transcendence.form(d) == Ascension.PHYREXIAN && Transcendence.stage(d) == 6, "não virou Phyrexian de estágio 6");
             h.assertTrue(!Transcendence.canAttempt(owner, d), "não se transcende duas vezes");
             h.succeed();
@@ -187,14 +190,45 @@ public class TranscendenceGameTests {
         RandomSource r = RandomSource.create(4096);
         int wins = 0;
         for (int i = 0; i < 40000; i++) {
-            wins += Transcendence.roll(r, 100) ? 1 : 0;
+            wins += Transcendence.roll(r, 1.0D / 100) ? 1 : 0;
         }
         h.assertTrue(wins > 330 && wins < 470, "1 em 100 deu " + wins + " em 40000");
         int rare = 0;
         for (int i = 0; i < 4096000; i++) {
-            rare += Transcendence.roll(r, 409600) ? 1 : 0;
+            rare += Transcendence.roll(r, 1.0D / 409600) ? 1 : 0;
         }
         h.assertTrue(rare >= 1 && rare <= 25, "1 em 409.600 deu " + rare + " em 4.096.000 (o esperado é 10)");
+        h.succeed();
+    }
+
+    /** A cada 10 falhas, a chance daquele dragão cresce 10,5% sobre a que já tinha, até virar certeza; o save guarda a conta. */
+    @GameTest(template = "arena", timeoutTicks = 60)
+    public static void transcendChanceGrowsEveryTenFailures(GameTestHelper h) {
+        h.assertTrue(PDConfig.TRANSCEND_GROWTH_PERCENT.getDefault() == 10.5D && PDConfig.TRANSCEND_GROWTH_EVERY.getDefault() == 10,
+                "crescimento padrão diferente do pedido");
+        double base = 1.0D / 409600;
+        double[][] want = {{0, 1}, {9, 1}, {10, 1.105}, {19, 1.105}, {20, 1.105 * 1.105}, {100, Math.pow(1.105, 10)}};
+        for (double[] w : want) {
+            double got = Transcendence.chanceAfter(409600, (int) w[0], 10, 10.5D);
+            h.assertTrue(Math.abs(got / base - w[1]) < 1.0E-9, (int) w[0] + " falhas: " + got / base + " vezes a chance inicial");
+        }
+        h.assertTrue(Transcendence.chanceAfter(409600, 1290, 10, 10.5D) < 1.0D && Transcendence.chanceAfter(409600, 1300, 10, 10.5D) == 1.0D
+                && Transcendence.chanceAfter(409600, Integer.MAX_VALUE, 10, 10.5D) == 1.0D, "deveria virar certeza na falha 1.300");
+        h.assertTrue(Transcendence.chanceAfter(409600, 5000, 10, 0.0D) == base, "com 0% a chance não deveria mudar");
+
+        EntityDragonBase d = dragon(h, Ascension.MAGMA, 8.5, 8.5, 700);
+        ServerPlayer owner = player(h, 8.5, 3.5);
+        d.tame(owner);
+        double before = Transcendence.chance(d);
+        for (int i = 1; i <= 10; i++) {
+            h.assertTrue(Math.abs(Transcendence.chance(d) - before) < 1.0E-15, "a chance mudou antes da décima falha");
+            AscensionState.of(d).rest();
+            h.assertTrue(Transcendence.attempt(owner, d, 0.0D) == Transcendence.Result.FAILED && Transcendence.tries(d) == i, "falha " + i + " não contou");
+        }
+        h.assertTrue(Math.abs(Transcendence.chance(d) / before - 1.105D) < 1.0E-9, "depois de 10 falhas: " + Transcendence.chance(d) / before);
+        CompoundTag tag = new CompoundTag();
+        d.save(tag);
+        h.assertTrue(tag.getCompound("ForgeData").getInt("PoisonDragonsTranscendTries") == 10, "as falhas não foram para o save");
         h.succeed();
     }
 

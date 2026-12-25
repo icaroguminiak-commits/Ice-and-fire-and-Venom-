@@ -1,40 +1,9 @@
-<item><poisondragons:dragonegg_jade 0 42 60 0.625>
-<item><poisondragons:dragonegg_peridot 0 62 60 0.625>
-<item><poisondragons:dragonegg_chartreuse 0 82 60 0.625>
-<item><poisondragons:dragonegg_sulfur 0 102 60 0.625>
-<image><drawings_0.png 13 138 389 1 50 50 1.1>
-<item><minecraft:fermented_spider_eye 0 23 216 0.4>
-<item><poisondragons:poison_lily 0 45 216 0.4>
-<item><minecraft:bowl 0 67 216 0.4>
-<item><poisondragons:poison_stew 0 65 151 0.5625>
-<item><poisondragons:poison_dragon_blood 0 186 44 0.625>
-<item><poisondragons:poison_dragon_heart 0 206 44 0.625>
-<item><poisondragons:poison_dragon_flesh 0 226 44 0.625>
-<item><poisondragons:dragonscales_jade 0 246 44 0.625>
-<item><poisondragons:dragon_skull_poison 0 266 44 0.625>
-<image><drawings_0.png 189 103 389 1 50 50 1.1>
-<item><iceandfire:dragonbone_sword 0 264 168 0.4>
-<item><poisondragons:poison_dragon_blood 0 286 168 0.4>
-<item><poisondragons:dragonbone_sword_poison 0 237 117 0.5625>
-<image><drawings_0.png 268 103 389 1 50 50 1.1>
-<item><poisondragons:poison_dragon_blood 0 373 146 0.4>
-<item><minecraft:ender_pearl 0 395 146 0.4>
-<item><minecraft:diamond 0 373 168 0.4>
-<item><minecraft:emerald 0 395 168 0.4>
-<item><poisondragons:summoning_crystal_poison 0 315 117 0.5625>
-O ovo choca sobre lama, raízes de
-mangue com lama, musgo ou bloco
-contaminado, em uns seis minutos.
-Dentro de uma nuvem de veneno,
-vai três vezes mais rápido.
-
-
-
-Um casal adulto que come este
-ensopado cruza:
-
-Ensopado
-Venenoso
+<image><venom_poison.png 103 48 0 128 150 122 0.56>
+<image><venom_poison.png 103 199 170 128 150 122 0.56>
+<item><poisondragons:dragonegg_jade 0 196 82 0.625>
+<item><poisondragons:dragonegg_peridot 0 216 82 0.625>
+<item><poisondragons:dragonegg_chartreuse 0 236 82 0.625>
+<item><poisondragons:dragonegg_sulfur 0 256 82 0.625>
 
 
 
@@ -42,16 +11,8 @@ Venenoso
 
 
 
-Um dragão abatido rende escamas,
-ossos, sangue, carne e, uma única
-vez, o coração. A carne queima a
-garganta. Não recomendo.
 
-
-
-Espada de Osso   Cristal de
-de Dragão          Invocação de
-Venenosa           Veneno
+‌               Chartreuse
 
 
 
@@ -59,5 +20,25 @@ Venenosa           Veneno
 
 
 
-A espada envenena, atrasa e
-enfraquece.
+
+‌                 Enxofre
+
+
+Levei um ovo para casa e tentei o
+fogo, como se faz com os dragões
+de fogo. Nada. Já tinha desistido e
+deixado o ovo na lama da porta
+quando, uns seis minutos depois,
+ele rachou. Musgo, raízes com lama
+e chão contaminado também servem.
+Numa nuvem de veneno, levou um
+terço do tempo.
+
+
+
+Para ter outros, precisei de um
+casal adulto e de algo que os dois
+quisessem comer. Depois de muitas
+refeições recusadas, esta mistura
+de lírios venenosos foi aceita, e
+logo havia um ovo no chão.

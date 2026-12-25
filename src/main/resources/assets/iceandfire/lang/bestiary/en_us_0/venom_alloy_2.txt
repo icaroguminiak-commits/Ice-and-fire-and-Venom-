@@ -1,17 +1,26 @@
-<item><poisondragons:transcendence_alloy_magma_sword 0 32 52 0.625>
-<item><poisondragons:transcendence_alloy_permafrost_sword 0 52 52 0.625>
-<item><poisondragons:transcendence_alloy_storm_sword 0 72 52 0.625>
-<item><poisondragons:transcendence_alloy_decay_sword 0 92 52 0.625>
-<item><poisondragons:transcendence_alloy_ether_sword 0 112 52 0.625>
-<item><poisondragons:transcendence_alloy_abyssal_sword 0 32 75 0.625>
-<item><poisondragons:transcendence_alloy_phyrexian_sword 0 52 75 0.625>
-<item><poisondragons:transcendence_alloy_hollow_sword 0 72 75 0.625>
-<item><poisondragons:transcendence_alloy_tornado_sword 0 92 75 0.625>
-<item><poisondragons:transcendence_alloy_void_sword 0 112 75 0.625>
-Each blow brings the effect of the
-dragonsteel of that element, and
-one more level of the effect of the
-form.
+<item><poisondragons:transcendence_alloy_magma_sword 0 32 120 0.625>
+<item><poisondragons:transcendence_alloy_permafrost_sword 0 52 120 0.625>
+<item><poisondragons:transcendence_alloy_storm_sword 0 72 120 0.625>
+<item><poisondragons:transcendence_alloy_decay_sword 0 92 120 0.625>
+<item><poisondragons:transcendence_alloy_ether_sword 0 112 120 0.625>
+<item><poisondragons:transcendence_alloy_abyssal_sword 0 32 143 0.625>
+<item><poisondragons:transcendence_alloy_phyrexian_sword 0 52 143 0.625>
+<item><poisondragons:transcendence_alloy_hollow_sword 0 72 143 0.625>
+<item><poisondragons:transcendence_alloy_tornado_sword 0 92 143 0.625>
+<item><poisondragons:transcendence_alloy_void_sword 0 112 143 0.625>
+I measured the sword against
+everything I had: 30 points of
+damage, and by my reckoning it
+should last 9,600 blows. In the
+armor one is hard to push over. I
+dropped a piece in lava by
+accident, and fished it out
+unharmed.
+
+Every blow does what the
+dragonsteel of that element would
+do, and adds to it one more degree
+of the power of the form.
 
 
 
@@ -19,16 +28,9 @@ form.
 
 
 
-
-
-
-
-
-
-
-
-
-The marks on the armor light up
-and beat to the rhythm of the
-dragon that forged it. At night, mine
-keeps me company.
+There are marks on the armor that
+light up and fade, light up and fade.
+It took me some time to understand
+that they keep the rhythm of a
+heart. At night, mine keeps me
+company.

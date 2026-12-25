@@ -1,0 +1,56 @@
+<image><drawings_0.png 13 43 389 1 50 50 1.1>
+<item><minecraft:sculk 0 23 64 0.4>
+<item><poisondragons:echo_splinter 0 45 64 0.4>
+<item><minecraft:glow_lichen 0 23 86 0.4>
+<item><minecraft:bowl 0 45 86 0.4>
+<item><poisondragons:sculk_stew 0 65 59 0.5625>
+<item><poisondragons:sculk_dragon_blood 0 32 143 0.625>
+<item><poisondragons:sculk_dragon_heart 0 52 143 0.625>
+<item><poisondragons:sculk_dragon_flesh 0 72 143 0.625>
+<item><poisondragons:dragonscales_sculk 0 92 143 0.625>
+<item><poisondragons:dragon_skull_sculk 0 112 143 0.625>
+<image><drawings_0.png 189 86 389 1 50 50 1.1>
+<item><iceandfire:dragonbone_sword 0 264 145 0.4>
+<item><poisondragons:sculk_dragon_blood 0 286 145 0.4>
+<item><poisondragons:dragonbone_sword_sculk 0 237 101 0.5625>
+<image><drawings_0.png 268 86 389 1 50 50 1.1>
+<item><poisondragons:sculk_dragon_blood 0 373 123 0.4>
+<item><minecraft:ender_pearl 0 395 123 0.4>
+<item><minecraft:diamond 0 373 145 0.4>
+<item><minecraft:echo_shard 0 395 145 0.4>
+<item><poisondragons:summoning_crystal_sculk 0 315 101 0.5625>
+Ensopado de
+Sculk
+
+
+
+
+
+
+
+Os restos continuaram zumbindo
+muito depois de o coração parar.
+Aprendi que um fragmento de eco
+se parte em nove lascas, e que
+nove lascas voltam a formar o
+fragmento. A carne escurece a
+visão de quem a come.
+
+
+
+
+A espada que fiz dele solta um
+pulso a cada golpe, e nenhuma
+armadura o segura. É uma arma
+discreta, para algo tão barulhento.
+
+Espada de Osso   Cristal de
+de Dragão          Invocação de
+Ecoante             Sculk
+
+
+
+
+
+
+

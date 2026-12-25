@@ -1,5 +1,5 @@
-<image><venom_forms_0.png 63 37 0 256 150 122 0.72>
-<image><venom_forms_0.png 332 24 170 256 150 122 0.72>
+<image><venom_forms_0.png 63 37 340 128 150 122 0.72>
+<image><venom_forms_0.png 332 24 0 256 150 122 0.72>
 
 
 
@@ -10,15 +10,13 @@
 
 
 
-‌         Phyrexian (bacteria)
+‌                 Abyssal
 
-Black oil: each hit is a mark, and
-with ten, the victim loses half its
-life and the dragon heals. The
-charge leaves pools of oil.
-
-
-
+Water becomes the Abyssal, which
+carries the deep sea with it. On dry
+land I was slow, blind and drowning.
+Its whirlpools drag you in. Water
+and rain heal it.
 
 
 
@@ -30,9 +28,13 @@ charge leaves pools of oil.
 
 
 
-‌             Hollow (ghost)
 
-A breath that pierces everyone in
-line. The charge, the Cero, strikes
-at once. It never stops healing,
-and steps aside in a blink.
+
+‌                Phyrexian
+
+Bacteria becomes the Phyrexian.
+Its oil leaves a mark at each touch.
+At the tenth, the victim loses half
+its life and the dragon is healed. It
+spits pools of oil. I counted my
+marks: nine.

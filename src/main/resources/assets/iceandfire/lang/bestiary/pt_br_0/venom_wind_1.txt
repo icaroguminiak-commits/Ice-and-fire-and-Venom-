@@ -1,8 +1,22 @@
-<image><venom_wind.png 15 89 0 256 246 122 0.72>
-O sopro é um vórtice: fere, puxa
-para o centro, faz girar e
-carrega você, junto com os itens
-soltos.
+<item><poisondragons:iron_pile 0 42 22 0.625>
+<item><minecraft:iron_nugget 0 62 22 0.625>
+<item><minecraft:raw_iron 0 82 22 0.625>
+<item><minecraft:lightning_rod 0 102 22 0.625>
+<image><venom_wind.png 284 24 0 256 246 122 0.72>
+
+
+
+De cada camada daquele tesouro
+tirei duas pepitas e, nos dias de
+sorte, ferro bruto. Com quatro
+pepitas consigo refazer duas
+camadas. Fiz isso em casa, só para
+ouvir o tilintar.
+
+Ele sopra um vórtice. Fui ferido,
+arrastado para o meio, girado e
+carregado, junto com tudo o que
+eu tinha deixado cair.
 
 
 
@@ -13,20 +27,20 @@ soltos.
 
 
 
-A carga abre um redemoinho que
-suga tudo e joga para cima.
-Cuidado com a queda.
 
 
 
-Vendaval
 
-Você fica leve para o vento e cai
-pior: a queda fere 50% mais. As
-flechas que entram no vórtice são
-desviadas.
 
-Lute debaixo de um teto, se puder.
-O conjunto completo das escamas
-dele é imune. Gelo, água, bactéria e
-End são as fraquezas.
+
+O outro ataque abre um redemoinho
+no lugar. Suga tudo o que está
+solto e joga para o céu. A queda é
+pior que o vento.
+
+Quem ele toca fica no Vendaval.
+Não se pesa quase nada para o
+vento, mas se cai mal, e a queda dói
+metade a mais. Também não conte
+com o arco: o vórtice desviou as
+minhas flechas.

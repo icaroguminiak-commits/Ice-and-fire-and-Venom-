@@ -1,28 +1,31 @@
-Sombras
+<image><venom_forms_1.png 63 37 0 0 150 122 0.72>
 
-Quem morre esvaziado pelo Vazio
+
+
+
+
+
+
+
+
+
+‌                   Vazio
+
+O dragão do End vira o Vazio. Ele
+esvazia você. Fiquei mais fraco e
+mais lento, até esquecer contra o
+que lutava. Tentáculos sobem das
+poças que ele abre. O escuro o
+cura.
+
+
+Quem morre esvaziado por ele
 deixa uma sombra de olhos
-brancos. Ela atravessa paredes,
-luta pelo dragão por meio minuto e
-volta para ele.
+brancos. A sombra atravessa
+paredes, luta pelo dragão por meio
+minuto e depois volta para ele.
 
 Quando é uma pessoa que morre
 assim, a sombra tem a forma dela.
-Não viajo mais sozinho para
-aquelas terras.
-
-
-
-
-
-
-
-
-Colorações
-
-Cada forma tem quatro colorações,
-uma para cada cor da espécie.
-Decide a que ele tinha antes de
-transcender. O couro, os chifres e
-até o sopro acompanham; os
-poderes não mudam.
+Reconheci uma. Não viajo mais
+sozinho para aquelas terras.

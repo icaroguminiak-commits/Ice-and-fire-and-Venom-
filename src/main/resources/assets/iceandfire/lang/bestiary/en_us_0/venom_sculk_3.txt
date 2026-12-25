@@ -1,39 +1,9 @@
-<item><poisondragons:dragonegg_sculk 0 42 52 0.625>
-<item><poisondragons:dragonegg_warden 0 62 52 0.625>
-<item><poisondragons:dragonegg_echo 0 82 52 0.625>
-<item><poisondragons:dragonegg_deepslate 0 102 52 0.625>
-<image><drawings_0.png 13 120 389 1 50 50 1.1>
-<item><minecraft:sculk 0 23 170 0.4>
-<item><poisondragons:echo_splinter 0 45 170 0.4>
-<item><minecraft:glow_lichen 0 23 192 0.4>
-<item><minecraft:bowl 0 45 192 0.4>
-<item><poisondragons:sculk_stew 0 65 134 0.5625>
-<item><poisondragons:sculk_dragon_blood 0 186 52 0.625>
-<item><poisondragons:sculk_dragon_heart 0 206 52 0.625>
-<item><poisondragons:sculk_dragon_flesh 0 226 52 0.625>
-<item><poisondragons:dragonscales_sculk 0 246 52 0.625>
-<item><poisondragons:dragon_skull_sculk 0 266 52 0.625>
-<image><drawings_0.png 189 112 389 1 50 50 1.1>
-<item><iceandfire:dragonbone_sword 0 264 180 0.4>
-<item><poisondragons:sculk_dragon_blood 0 286 180 0.4>
-<item><poisondragons:dragonbone_sword_sculk 0 237 126 0.5625>
-<image><drawings_0.png 268 112 389 1 50 50 1.1>
-<item><poisondragons:sculk_dragon_blood 0 373 158 0.4>
-<item><minecraft:ender_pearl 0 395 158 0.4>
-<item><minecraft:diamond 0 373 180 0.4>
-<item><minecraft:echo_shard 0 395 180 0.4>
-<item><poisondragons:summoning_crystal_sculk 0 315 126 0.5625>
-The egg hatches on sculk, in the
-dark (light 7 or less), in about six
-minutes. On a sculk catalyst it goes
-three times faster.
-
-
-
-A grown pair fed with this stew will
-breed:
-
-Sculk Stew
+<image><venom_sculk.png 103 48 0 128 150 122 0.56>
+<image><venom_sculk.png 103 199 170 128 150 122 0.56>
+<item><poisondragons:dragonegg_sculk 0 196 60 0.625>
+<item><poisondragons:dragonegg_warden 0 216 60 0.625>
+<item><poisondragons:dragonegg_echo 0 236 60 0.625>
+<item><poisondragons:dragonegg_deepslate 0 256 60 0.625>
 
 
 
@@ -42,18 +12,7 @@ Sculk Stew
 
 
 
-
-Its remains still hum. One echo
-shard splits into nine splinters, and
-nine splinters make a shard again.
-Eating the flesh darkens your
-sight.
-
-
-
-Echoing              Sculk Summoning
-Dragonbone        Crystal
-Sword
+‌                   Echo
 
 
 
@@ -61,5 +20,22 @@ Sword
 
 
 
-Each blow of the sword lets out a
-pulse that ignores armor.
+
+‌                Deepslate
+
+
+The egg did nothing in my well-lit
+house. It wanted sculk beneath it
+and darkness around, no brighter
+than a light of 7. In six minutes or
+so it hatched. A second one, set on
+a sculk catalyst, needed only two.
+
+
+
+Two adults of mine ignored each
+other for months. I tried cooking
+with what grows down there, and
+the smell of this stew changed
+their minds. I would not taste it
+myself.

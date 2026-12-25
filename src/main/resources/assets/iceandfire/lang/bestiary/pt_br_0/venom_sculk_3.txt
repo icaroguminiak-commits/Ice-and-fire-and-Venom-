@@ -1,41 +1,9 @@
-<item><poisondragons:dragonegg_sculk 0 42 60 0.625>
-<item><poisondragons:dragonegg_warden 0 62 60 0.625>
-<item><poisondragons:dragonegg_echo 0 82 60 0.625>
-<item><poisondragons:dragonegg_deepslate 0 102 60 0.625>
-<image><drawings_0.png 13 138 389 1 50 50 1.1>
-<item><minecraft:sculk 0 23 194 0.4>
-<item><poisondragons:echo_splinter 0 45 194 0.4>
-<item><minecraft:glow_lichen 0 23 216 0.4>
-<item><minecraft:bowl 0 45 216 0.4>
-<item><poisondragons:sculk_stew 0 65 151 0.5625>
-<item><poisondragons:sculk_dragon_blood 0 186 52 0.625>
-<item><poisondragons:sculk_dragon_heart 0 206 52 0.625>
-<item><poisondragons:sculk_dragon_flesh 0 226 52 0.625>
-<item><poisondragons:dragonscales_sculk 0 246 52 0.625>
-<item><poisondragons:dragon_skull_sculk 0 266 52 0.625>
-<image><drawings_0.png 189 112 389 1 50 50 1.1>
-<item><iceandfire:dragonbone_sword 0 264 180 0.4>
-<item><poisondragons:sculk_dragon_blood 0 286 180 0.4>
-<item><poisondragons:dragonbone_sword_sculk 0 237 126 0.5625>
-<image><drawings_0.png 268 112 389 1 50 50 1.1>
-<item><poisondragons:sculk_dragon_blood 0 373 158 0.4>
-<item><minecraft:ender_pearl 0 395 158 0.4>
-<item><minecraft:diamond 0 373 180 0.4>
-<item><minecraft:echo_shard 0 395 180 0.4>
-<item><poisondragons:summoning_crystal_sculk 0 315 126 0.5625>
-O ovo choca sobre sculk, no
-escuro (luz 7 ou menos), em uns
-seis minutos. Sobre um catalisador
-de sculk, vai três vezes mais
-rápido.
-
-
-
-Um casal adulto que come este
-ensopado cruza:
-
-Ensopado de
-Sculk
+<image><venom_sculk.png 103 48 0 128 150 122 0.56>
+<image><venom_sculk.png 103 199 170 128 150 122 0.56>
+<item><poisondragons:dragonegg_sculk 0 196 67 0.625>
+<item><poisondragons:dragonegg_warden 0 216 67 0.625>
+<item><poisondragons:dragonegg_echo 0 236 67 0.625>
+<item><poisondragons:dragonegg_deepslate 0 256 67 0.625>
 
 
 
@@ -43,17 +11,8 @@ Sculk
 
 
 
-Os restos ainda zumbem. Um
-fragmento de eco se parte em
-nove lascas, e nove lascas
-refazem o fragmento. Comer a
-carne escurece a visão.
 
-
-
-Espada de Osso   Cristal de
-de Dragão          Invocação de
-Ecoante             Sculk
+‌                    Eco
 
 
 
@@ -61,5 +20,22 @@ Ecoante             Sculk
 
 
 
-Cada golpe da espada solta um
-pulso que ignora armadura.
+
+‌           Ardósia Profunda
+
+
+Na minha casa bem iluminada, o ovo
+não fez nada. Ele queria sculk
+embaixo e escuridão em volta, com
+luz de no máximo 7. Em uns seis
+minutos chocou. Um segundo, posto
+sobre um catalisador de sculk,
+precisou de só dois.
+
+
+
+Dois adultos meus se ignoraram
+por meses. Tentei cozinhar com o
+que cresce lá embaixo, e o cheiro
+deste ensopado os fez mudar de
+ideia. Eu mesmo não provaria.

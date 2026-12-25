@@ -1,5 +1,5 @@
-<image><venom_forms_0.png 63 37 170 128 150 122 0.72>
-<image><venom_forms_0.png 332 24 340 128 150 122 0.72>
+<image><venom_forms_0.png 63 37 0 128 150 122 0.72>
+<image><venom_forms_0.png 332 24 170 128 150 122 0.72>
 
 
 
@@ -10,16 +10,14 @@
 
 
 
-‌              Ether (sculk)
+‌               Decadência
 
-Corrupção Etérea, em 5 níveis;
-ninguém é imune. A carga é uma
-esfera negra que engole tudo. Ele
-some e reaparece.
-
-
-
-
+O veneno vira Decadência. O que
+ela sopra apodrece, e a maior vida
+que se pode ter encolhe 7 partes
+em cem, de novo e de novo. Lança
+um esporo, e se cura perto de
+quem apodrece.
 
 
 
@@ -30,9 +28,13 @@ some e reaparece.
 
 
 
-‌             Abissal (água)
 
-A pressão do fundo: lento, cego e
-sem ar, mesmo em terra. A carga é
-um redemoinho. Cura-se na água e
-na chuva.
+
+‌                  Ether
+
+O sculk vira Ether. A corrupção
+dele piora cinco vezes, e não
+conheço ninguém imune. Atira uma
+esfera negra que engole tudo, e
+some, só para aparecer atrás de
+você. Os corrompidos o alimentam.

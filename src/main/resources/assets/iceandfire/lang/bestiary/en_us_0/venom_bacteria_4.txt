@@ -1,0 +1,51 @@
+<image><drawings_0.png 13 35 389 1 50 50 1.1>
+<item><minecraft:rotten_flesh 0 23 52 0.4>
+<item><minecraft:red_mushroom 0 45 52 0.4>
+<item><minecraft:brown_mushroom 0 23 74 0.4>
+<item><minecraft:bowl 0 45 74 0.4>
+<item><poisondragons:bacteria_stew 0 65 50 0.5625>
+<item><poisondragons:bacteria_dragon_blood 0 32 120 0.625>
+<item><poisondragons:bacteria_dragon_heart 0 52 120 0.625>
+<item><poisondragons:bacteria_dragon_flesh 0 72 120 0.625>
+<item><poisondragons:dragonscales_crimson 0 92 120 0.625>
+<item><poisondragons:dragon_skull_bacteria 0 112 120 0.625>
+<image><drawings_0.png 189 43 389 1 50 50 1.1>
+<item><iceandfire:dragonbone_sword 0 264 86 0.4>
+<item><poisondragons:bacteria_dragon_blood 0 286 86 0.4>
+<item><poisondragons:dragonbone_sword_bacteria 0 237 59 0.5625>
+<image><drawings_0.png 268 43 389 1 50 50 1.1>
+<item><poisondragons:bacteria_dragon_blood 0 373 64 0.4>
+<item><minecraft:ender_pearl 0 395 64 0.4>
+<item><minecraft:diamond 0 373 86 0.4>
+<item><minecraft:fermented_spider_eye 0 395 86 0.4>
+<item><poisondragons:summoning_crystal_bacteria 0 315 59 0.5625>
+Bacteria Stew
+
+
+
+
+
+
+
+I handled everything with gloves.
+Then I forgot what was in the pot
+and ate the flesh, which infected
+me, as anyone could have told me it
+would.
+
+
+
+Each blow of the sword infects,
+and the sickness then spreads by
+itself among the enemies. I do not
+like to use it. I do keep it sharp.
+Bacteria            Bacteria
+Dragonbone        Summoning
+Sword                Crystal
+
+
+
+
+
+
+

@@ -1,7 +1,24 @@
-<image><venom_water.png 15 76 0 256 246 122 0.72>
-O sopro é um jato fino de água
-pressurizada. Empurra a vítima,
-apaga o fogo e endurece a lava.
+<item><poisondragons:prismarine_pile 0 42 22 0.625>
+<item><minecraft:prismarine_shard 0 62 22 0.625>
+<item><minecraft:prismarine_crystals 0 82 22 0.625>
+<item><minecraft:sea_lantern 0 102 22 0.625>
+<image><venom_water.png 284 24 0 256 246 122 0.72>
+
+
+
+Respira debaixo da água, e
+nenhuma corrente o arrasta.
+Quando montei um pela primeira vez,
+deixou um dragão de gelo muito
+para trás. Em terra parece
+deslocado, e só o vi sair da água
+para perseguir uma presa.
+
+O sopro é um jato de água, fino
+como um braço e forte como um rio.
+Ele me derrubou, apagou todas as
+minhas tochas, e o vi endurecer um
+poço de lava.
 
 
 
@@ -12,23 +29,17 @@ apaga o fogo e endurece a lava.
 
 
 
-A carga é um disparo que estoura
-no alvo e joga tudo para longe.
 
 
 
 
+Também consegue juntar a água
+num único disparo. Ele estoura
+onde cai e joga tudo para longe.
 
-Encharcado
-
-Você anda e ataca 10% mais
-devagar e não pega fogo, mas o
-raio fere 50% mais. Endermen,
-blazes e todos os que temem a
-água perdem vida.
-
-Um conjunto completo das escamas
-dele deixa você respirar embaixo
-da água e nunca ficar encharcado.
-Gelo, raio e bactéria são as
-fraquezas.
+Quem é atingido fica Encharcado.
+Andei e lutei cerca de um décimo
+mais devagar. Nenhum fogo pegava
+em mim, o que foi um consolo até a
+tempestade chegar: o raio dói
+metade a mais. Endermen, blazes e

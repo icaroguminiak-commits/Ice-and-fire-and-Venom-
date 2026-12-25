@@ -1,37 +1,37 @@
-<item><poisondragons:dragonegg_specter 0 42 52 0.625>
-<item><poisondragons:dragonegg_mirage 0 62 52 0.625>
-<item><poisondragons:dragonegg_phantasm 0 82 52 0.625>
-<item><poisondragons:dragonegg_aurora 0 102 52 0.625>
-<image><drawings_0.png 13 129 389 1 50 50 1.1>
-<item><minecraft:phantom_membrane 0 23 182 0.4>
-<item><minecraft:glow_berries 0 45 182 0.4>
-<item><minecraft:bone_meal 0 23 204 0.4>
-<item><minecraft:bowl 0 45 204 0.4>
-<item><poisondragons:ghost_stew 0 65 143 0.5625>
-<item><poisondragons:ghost_dragon_blood 0 186 37 0.625>
-<item><poisondragons:ghost_dragon_heart 0 206 37 0.625>
-<item><poisondragons:ghost_dragon_flesh 0 226 37 0.625>
-<item><poisondragons:dragonscales_specter 0 246 37 0.625>
-<item><poisondragons:dragon_skull_ghost 0 266 37 0.625>
-<image><drawings_0.png 189 95 389 1 50 50 1.1>
-<item><iceandfire:dragonbone_sword 0 264 157 0.4>
-<item><poisondragons:ghost_dragon_blood 0 286 157 0.4>
-<item><poisondragons:dragonbone_sword_ghost 0 237 109 0.5625>
-<image><drawings_0.png 268 95 389 1 50 50 1.1>
-<item><poisondragons:ghost_dragon_blood 0 373 135 0.4>
-<item><minecraft:ender_pearl 0 395 135 0.4>
-<item><minecraft:diamond 0 373 157 0.4>
-<item><minecraft:phantom_membrane 0 395 157 0.4>
-<item><poisondragons:summoning_crystal_ghost 0 315 109 0.5625>
-O ovo choca sobre areia ou solo
-das almas, bloco de osso ou
-lanterna das almas, em uns seis
-minutos.
+<item><poisondragons:dragonegg_specter 0 42 75 0.625>
+<item><poisondragons:dragonegg_mirage 0 62 75 0.625>
+<item><poisondragons:dragonegg_phantasm 0 82 75 0.625>
+<item><poisondragons:dragonegg_aurora 0 102 75 0.625>
+<image><drawings_0.png 189 35 389 1 50 50 1.1>
+<item><minecraft:phantom_membrane 0 264 52 0.4>
+<item><minecraft:glow_berries 0 286 52 0.4>
+<item><minecraft:bone_meal 0 264 74 0.4>
+<item><minecraft:bowl 0 286 74 0.4>
+<item><poisondragons:ghost_stew 0 237 50 0.5625>
+<item><poisondragons:ghost_dragon_blood 0 186 120 0.625>
+<item><poisondragons:ghost_dragon_heart 0 206 120 0.625>
+<item><poisondragons:ghost_dragon_flesh 0 226 120 0.625>
+<item><poisondragons:dragonscales_specter 0 246 120 0.625>
+<item><poisondragons:dragon_skull_ghost 0 266 120 0.625>
+Como se aquece um ovo mais frio
+que o quarto? Não se aquece. Eu o
+pus sobre areia das almas e,
+depois de seis minutos, algo se
+mexeu lá dentro. Solo das almas,
+blocos de osso e lanternas das
+almas também o chamam de volta.
 
 
 
-Um casal adulto que come este
-ensopado cruza:
+Eu não acreditava que os mortos
+pudessem cruzar. Preparei este
+ensopado mais como oferenda do
+que como refeição. De manhã as
+tigelas estavam vazias, e entre os
+dois havia um ovo.
+
+
+
 
 Ensopado de
 Fantasma
@@ -42,22 +42,14 @@ Fantasma
 
 
 
-
 Como um espírito deixa carne para
-trás, não sei explicar. Comê-la
-assombra você, e isso eu confirmo.
+trás, não sei explicar, e mesmo
+assim levei um saco dela para casa.
+Comê-la traz a Assombração. Isso
+eu confirmo.
 
 
 
-Espada de Osso   Cristal de
-de Dragão          Invocação de
-Fantasma            Fantasma
-
-
-
-
-
-
-
-A espada assombra a vítima e a
-empurra.
+A espada assombra quem toca e
+empurra para longe. Às vezes eu a
+encontro em outro canto da casa.

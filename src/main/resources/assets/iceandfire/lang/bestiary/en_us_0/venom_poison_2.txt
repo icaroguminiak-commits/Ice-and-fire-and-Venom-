@@ -1,8 +1,27 @@
-<image><venom_poison.png 76 38 0 0 150 122 0.66>
-<image><venom_poison.png 76 181 170 0 150 122 0.66>
-<image><venom_poison.png 369 24 0 128 150 122 0.66>
-<image><venom_poison.png 369 167 170 128 150 122 0.66>
+<image><venom_poison.png 448 65 0 0 150 122 0.56>
+<image><venom_poison.png 448 216 170 0 150 122 0.56>
+also eats through armor: about 2
+points for each level.
 
+Much later I wore a full suit made
+of its scales and walked through
+the fog unharmed. As for weapons,
+I have seen this dragon lose to
+fire, water, ghosts and wind, and I
+would bring a blade of one of
+those.
+
+
+
+
+
+
+
+
+
+
+I have drawn the four hides I came
+across.
 
 
 
@@ -20,25 +39,4 @@
 
 
 
-
 ‌                 Peridot
-
-
-
-
-
-
-
-
-
-‌               Chartreuse
-
-
-
-
-
-
-
-
-
-‌                  Sulfur

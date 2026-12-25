@@ -1,8 +1,4 @@
-<image><venom_ghost.png 15 89 0 256 246 122 0.72>
-It spits shots of ectoplasm. Each
-one first implodes, pulling in all who
-are near, and half a second later
-explodes.
+<image><venom_ghost.png 15 37 0 256 246 122 0.72>
 
 
 
@@ -13,21 +9,18 @@ explodes.
 
 
 
-The charge is a heavier shot, with
-a stronger pull, and opens a
-crater.
+When it holds its breath a little
+longer, a heavier shot follows. It
+pulls harder and leaves a crater.
 
-
-
-Haunting
-
-The haunted walk 15% slower, strike
-20% weaker, and hear whispers
-nobody else hears. I still hear
-them.
-
-When the shot lands, run at once:
-the pull comes before the blast. A
-full set of its scales is immune.
-Lightning, sculk and wind are its
-weaknesses.
+The Haunting stays after the
+wounds are closed. My legs were
+heavier, by a sixth or so, and my
+arm a fifth weaker. Worst are the
+whispers, which nobody else hears.
+I still hear them.
+If a shot lands beside you, run at
+once, before the pull takes hold. A
+full suit of its scales keeps the
+spirits out. Lightning, sculk and wind
+have power over it.

@@ -1,39 +1,31 @@
-<item><poisondragons:transcendence_alloy_magma_ingot 0 32 105 0.625>
-<item><poisondragons:transcendence_alloy_permafrost_ingot 0 52 105 0.625>
-<item><poisondragons:transcendence_alloy_storm_ingot 0 72 105 0.625>
-<item><poisondragons:transcendence_alloy_decay_ingot 0 92 105 0.625>
-<item><poisondragons:transcendence_alloy_ether_ingot 0 112 105 0.625>
-<item><poisondragons:transcendence_alloy_abyssal_ingot 0 32 128 0.625>
-<item><poisondragons:transcendence_alloy_phyrexian_ingot 0 52 128 0.625>
-<item><poisondragons:transcendence_alloy_hollow_ingot 0 72 128 0.625>
-<item><poisondragons:transcendence_alloy_tornado_ingot 0 92 128 0.625>
-<item><poisondragons:transcendence_alloy_void_ingot 0 112 128 0.625>
-<image><drawings_0.png 189 60 389 1 50 50 1.1>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 286 87 0.4>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 286 109 0.4>
-<item><iceandfire:witherbone 0 286 131 0.4>
-<item><poisondragons:transcendence_alloy_magma_sword 0 237 75 0.5625>
-<image><drawings_0.png 268 60 389 1 50 50 1.1>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 373 87 0.4>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 417 87 0.4>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 373 109 0.4>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 395 109 0.4>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 417 109 0.4>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 373 131 0.4>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 395 131 0.4>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 417 131 0.4>
-<item><poisondragons:transcendence_alloy_magma_chestplate 0 315 75 0.5625>
-Que forja para cada forma
-Magma: fogo
-Permafrost: gelo
-Tempestade: raio
-Decadência: veneno
-Ether: sculk
-Abissal: água
-Phyrexian: bactéria
-Hollow: fantasma
-Tornado: vento
-Vazio: End
+<item><poisondragons:transcendence_alloy_magma_ingot 0 186 14 0.625>
+<item><poisondragons:transcendence_alloy_permafrost_ingot 0 206 14 0.625>
+<item><poisondragons:transcendence_alloy_storm_ingot 0 226 14 0.625>
+<item><poisondragons:transcendence_alloy_decay_ingot 0 246 14 0.625>
+<item><poisondragons:transcendence_alloy_ether_ingot 0 266 14 0.625>
+<item><poisondragons:transcendence_alloy_abyssal_ingot 0 186 37 0.625>
+<item><poisondragons:transcendence_alloy_phyrexian_ingot 0 206 37 0.625>
+<item><poisondragons:transcendence_alloy_hollow_ingot 0 226 37 0.625>
+<item><poisondragons:transcendence_alloy_tornado_ingot 0 246 37 0.625>
+<item><poisondragons:transcendence_alloy_void_ingot 0 266 37 0.625>
+Brilhou, mas não cedeu, pois o
+sopro de um dragão comum acende
+a forja e nada mais. Só quando o
+meu dragão Magma veio ver o que
+eu fazia, e soprou, a mescla
+correu como água. O dragão
+precisa ser daquela mesma forma,
+e estar a até 32 blocos.
+
+Magma se trabalha na forja de
+fogo, Permafrost na de gelo, e a
+Tempestade na de raio. A
+Decadência quer a forja de
+veneno, o Ether a de sculk, e o
+Abissal a de água. O Phyrexian
+quer a de bactéria, o Hollow a de
+fantasma, o Tornado a de vento, e
+o Vazio a forja do End.
 
 
 
@@ -42,20 +34,9 @@ Vazio: End
 
 
 
+Tenho seis destes. Os outros
+quatro desenhei na casa de amigos.
 
-Ferramentas e armadura se fazem
-como as de aço dracônico:
-
-Espada da Liga    Peitoral da Liga
-(Magma)              (Magma)
-
-
-
-
-
-
-
-A espada causa 30 de dano e dura
-9.600 golpes. A armadura resiste a
-empurrões, e nem fogo nem lava
-destroem nada disso.
+Daí em diante o trabalho é o mesmo
+do aço dracônico, nos mesmos
+formatos.

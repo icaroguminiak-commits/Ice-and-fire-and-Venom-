@@ -1,8 +1,23 @@
-<image><venom_bacteria.png 15 89 0 256 246 122 0.72>
-Its breath is a narrow beam
-wrapped in a pink double helix.
-Where it lands, dirt turns to
-mycelium and flowers to mushrooms.
+<item><poisondragons:coal_pile 0 42 22 0.625>
+<item><minecraft:coal 0 62 22 0.625>
+<item><minecraft:mycelium 0 82 22 0.625>
+<item><minecraft:fermented_spider_eye 0 102 22 0.625>
+<image><venom_bacteria.png 284 24 0 256 246 122 0.72>
+
+
+
+It is slender, with a collar of
+petals and long lashes, and it
+moves with more grace than any
+other. I took the holes in its wings
+for wounds. They are not: the
+wings are still growing.
+
+Its breath is a narrow beam,
+wrapped in two pink threads that
+twist around each other. Where it
+passed, the dirt became mycelium
+and the flowers, mushrooms.
 
 
 
@@ -13,21 +28,18 @@ mycelium and flowers to mushrooms.
 
 
 
-The charge flies straight, with the
-same helix, and corrupts the
-ground around.
 
 
 
-Infection
 
-It can kill. It halves all healing,
-sickens you and jumps to any
-creature within 2.5 blocks. Stay
-away from your friends, and from
-your animals.
 
-Being hit again makes it last longer,
-then worse. A full set of its scales
-is immune. Ice, poison, ghosts and
-the End are its weaknesses.
+It also throws a bolt with the same
+twisted threads. This flies very
+straight and corrupts the ground
+around its target.
+
+I lost my whole flock to a single
+wounded sheep. The Infection
+sickens, can kill, lets one heal only
+half as well, and leaps to any
+creature within two or three

@@ -1,8 +1,27 @@
-<image><venom_sculk.png 76 38 0 0 150 122 0.66>
-<image><venom_sculk.png 76 181 170 0 150 122 0.66>
-<image><venom_sculk.png 369 24 0 128 150 122 0.66>
-<image><venom_sculk.png 369 167 170 128 150 122 0.66>
+<image><venom_sculk.png 448 65 0 0 150 122 0.56>
+<image><venom_sculk.png 448 216 170 0 150 122 0.56>
+itself seems to suffer neither from
+the dark nor from sound.
 
+I returned dressed in its scales,
+the full suit. My steps made no
+noise. Sensors, the Warden and the
+sleeping beast all ignored me.
+Should it come to a fight, fire,
+poison and bacteria are what it
+fears.
+
+
+
+
+
+
+
+
+
+
+These I drew from memory, once
+back in the light.
 
 
 
@@ -20,25 +39,4 @@
 
 
 
-
 ‌                 Warden
-
-
-
-
-
-
-
-
-
-‌                   Echo
-
-
-
-
-
-
-
-
-
-‌                Deepslate

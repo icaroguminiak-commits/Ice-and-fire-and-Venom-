@@ -1,8 +1,27 @@
-<image><venom_water.png 76 38 0 0 150 122 0.66>
-<image><venom_water.png 76 181 170 0 150 122 0.66>
-<image><venom_water.png 369 24 0 128 150 122 0.66>
-<image><venom_water.png 369 167 170 128 150 122 0.66>
+<image><venom_water.png 448 65 0 0 150 122 0.56>
+<image><venom_water.png 448 216 170 0 150 122 0.56>
+todos os que temem a água se
+ferem com ela.
 
+Com o conjunto completo das
+escamas dele passei um dia inteiro
+no fundo do mar, respirando como
+agora, e nunca me senti
+encharcado. Gelo, raio e bactéria
+são as fraquezas dele.
+
+
+
+
+
+
+
+
+
+
+
+O sal estragou um pouco estes
+desenhos.
 
 
 
@@ -20,25 +39,4 @@
 
 
 
-
 ‌                 Cardume
-
-
-
-
-
-
-
-
-
-‌                 Laguna
-
-
-
-
-
-
-
-
-
-‌                   Maré

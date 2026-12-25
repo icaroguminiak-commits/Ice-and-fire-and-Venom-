@@ -64,7 +64,7 @@
   "poisondragons.ascension.void.desc": ["Its breath empties mind and will, those who die hollowed leave a shade that fights for it, and its charge opens a pool of tendrils.", "O sopro esvazia a mente e a vontade, quem morre esvaziado deixa uma sombra que luta por ele, e o ataque carregado abre uma poça de tentáculos."],
 
   "poisondragons.transcend.button": ["Transcend", "Transcender"],
-  "poisondragons.transcend.tooltip": ["A chance of 1 in %2$s to become a %1$s. You can try as many times as you want.", "Uma chance em %2$s de virar um %1$s. Você pode tentar quantas vezes quiser."],
+  "poisondragons.transcend.tooltip": ["A chance of 1 in %2$s to become a %1$s. Every %3$s failed attempts, it grows by %4$s%%. You can try as many times as you want.", "Uma chance em %2$s de virar um %1$s. A cada %3$s tentativas que falham, ela cresce %4$s%%. Você pode tentar quantas vezes quiser."],
   "poisondragons.transcend.failed": ["Not this time. Attempts so far: %s", "Não foi dessa vez. Tentativas até agora: %s"],
   "poisondragons.transcend.resting": ["Your dragon is catching its breath.", "Seu dragão está recuperando o fôlego."],
   "poisondragons.transcend.not_allowed": ["Your dragon can't transcend right now.", "Seu dragão não pode transcender agora."],

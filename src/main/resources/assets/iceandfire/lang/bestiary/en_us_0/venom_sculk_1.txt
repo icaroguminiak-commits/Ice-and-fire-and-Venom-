@@ -1,7 +1,23 @@
-<image><venom_sculk.png 15 76 0 256 246 122 0.72>
-It breathes rings of sound. They
-ignore armor, darken your sight
-and leave sculk on the ground.
+<item><poisondragons:echo_pile 0 42 22 0.625>
+<item><poisondragons:echo_splinter 0 62 22 0.625>
+<item><minecraft:sculk_catalyst 0 82 22 0.625>
+<item><minecraft:sculk_sensor 0 102 22 0.625>
+<image><venom_sculk.png 284 24 0 256 246 122 0.72>
+
+
+
+Day and night mean nothing to it. It
+sleeps until it hears something, and
+it hears up to 18 blocks away. At
+my first careless step only the
+antennae clicked. At the second it
+was awake, and looking at me. Sneak!
+
+It does not breathe flame but rings
+of sound. My armor was of no use
+at all against them. They darkened
+my sight, and patches of sculk
+were left where they struck.
 
 
 
@@ -12,22 +28,18 @@ and leave sculk on the ground.
 
 
 
-Its charge is the sonic boom of the
-Warden, straight through walls, for
-22 to 46 blocks.
 
 
 
 
-Darkness
 
-Breath, bite and blade all bring the
-same Darkness the Warden does.
-The dragon itself suffers neither
-darkness nor sound.
+I hid behind a wall, which was
+foolish. Its scream is that of the
+Warden and goes straight through
+stone, for 22 blocks in a young
+one and 46 in the eldest.
 
-A full set of its scales silences
-your steps: sensors, the Warden
-and the sleeping dragon will not
-hear you. Fire, poison and bacteria
-are its weaknesses.
+Whether from its breath, its bite or
+a blade made of its bones, the same
+Darkness falls upon the victim as
+before the Warden. The dragon

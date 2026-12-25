@@ -1,8 +1,27 @@
-<image><venom_wind.png 76 38 0 0 150 122 0.66>
-<image><venom_wind.png 76 181 170 0 150 122 0.66>
-<image><venom_wind.png 369 24 0 128 150 122 0.66>
-<image><venom_wind.png 369 167 170 128 150 122 0.66>
+<image><venom_wind.png 448 65 0 0 150 122 0.56>
+<image><venom_wind.png 448 216 170 0 150 122 0.56>
+A minha única vitória foi debaixo do
+teto de um celeiro velho. Um
+conjunto completo das escamas
+dele teria me poupado o trabalho.
+Gelo, água, bactéria e End levam a
+melhor sobre ele.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Desenhados às pressas, pois
+nunca ficam parados.
 
 
 
@@ -20,25 +39,4 @@
 
 
 
-
 ‌                   Inox
-
-
-
-
-
-
-
-
-
-‌                   Cirro
-
-
-
-
-
-
-
-
-
-‌                 Ventania

@@ -1,40 +1,9 @@
-<item><poisondragons:dragonegg_mist 0 42 52 0.625>
-<item><poisondragons:dragonegg_shoal 0 62 52 0.625>
-<item><poisondragons:dragonegg_lagoon 0 82 52 0.625>
-<item><poisondragons:dragonegg_tide 0 102 52 0.625>
-<image><drawings_0.png 13 129 389 1 50 50 1.1>
-<item><minecraft:prismarine_crystals 0 23 182 0.4>
-<item><minecraft:tropical_fish 0 45 182 0.4>
-<item><minecraft:kelp 0 23 204 0.4>
-<item><minecraft:bowl 0 45 204 0.4>
-<item><poisondragons:water_stew 0 65 143 0.5625>
-<item><poisondragons:water_dragon_blood 0 186 44 0.625>
-<item><poisondragons:water_dragon_heart 0 206 44 0.625>
-<item><poisondragons:water_dragon_flesh 0 226 44 0.625>
-<item><poisondragons:dragonscales_mist 0 246 44 0.625>
-<item><poisondragons:dragon_skull_water 0 266 44 0.625>
-<image><drawings_0.png 189 103 389 1 50 50 1.1>
-<item><iceandfire:dragonbone_sword 0 264 168 0.4>
-<item><poisondragons:water_dragon_blood 0 286 168 0.4>
-<item><poisondragons:dragonbone_sword_water 0 237 117 0.5625>
-<image><drawings_0.png 268 103 389 1 50 50 1.1>
-<item><poisondragons:water_dragon_blood 0 373 146 0.4>
-<item><minecraft:ender_pearl 0 395 146 0.4>
-<item><minecraft:diamond 0 373 168 0.4>
-<item><minecraft:nautilus_shell 0 395 168 0.4>
-<item><poisondragons:summoning_crystal_water 0 315 117 0.5625>
-O ovo choca sobre qualquer
-prismarinho, lanterna do mar ou
-esponja molhada, em uns seis
-minutos.
-
-
-
-Um casal adulto que come este
-ensopado cruza:
-
-Ensopado
-Marinho
+<image><venom_water.png 103 48 0 128 150 122 0.56>
+<image><venom_water.png 103 199 170 128 150 122 0.56>
+<item><poisondragons:dragonegg_mist 0 196 67 0.625>
+<item><poisondragons:dragonegg_shoal 0 216 67 0.625>
+<item><poisondragons:dragonegg_lagoon 0 236 67 0.625>
+<item><poisondragons:dragonegg_tide 0 256 67 0.625>
 
 
 
@@ -43,16 +12,7 @@ Marinho
 
 
 
-As escamas nunca secam de todo.
-Comer a carne deixa você
-encharcado, o que é menos
-perigoso do que vergonhoso.
-
-
-
-Espada de Osso   Cristal de
-de Dragão de      Invocação de
-Água                 Água
+‌                 Laguna
 
 
 
@@ -60,5 +20,23 @@ de Dragão de      Invocação de
 
 
 
-A espada bate como uma onda: dano
-extra, encharca e empurra.
+
+‌                   Maré
+
+
+Só água não bastou. Pus o ovo
+sobre um bloco de prismarinho
+trazido da caverna e, em uns seis
+minutos, tinha nas mãos um filhote
+molhado e muito bravo. Lanternas
+do mar e esponjas molhadas
+também servem.
+
+
+
+Pescadores me contaram que estes
+dragões seguem o cheiro de um
+certo caldo. Não estavam longe da
+verdade. Precisei mudar um pouco
+a receita, e então um casal adulto
+meu o dividiu.

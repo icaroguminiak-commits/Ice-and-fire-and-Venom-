@@ -1,23 +1,33 @@
-<image><drawings_0.png 13 129 389 1 50 50 1.1>
-<item><minecraft:netherite_ingot 0 23 204 0.4>
-<item><iceandfire:dragonsteel_fire_ingot 0 45 204 0.4>
-<item><poisondragons:transcendence_alloy_magma_blend 0 65 143 0.5625>
-<image><drawings_0.png 92 129 389 1 50 50 1.1>
-<item><minecraft:netherite_ingot 0 131 204 0.4>
-<item><poisondragons:dragonsteel_poison_ingot 0 153 204 0.4>
-<item><poisondragons:transcendence_alloy_decay_blend 0 143 143 0.5625>
-<item><poisondragons:transcendence_alloy_magma_blend 0 171 60 0.625>
-<item><iceandfire:fire_dragon_heart 0 198 60 0.625>
-<item><poisondragons:transcendence_alloy_magma_ingot 0 226 60 0.625>
-A Liga da Transcendência: um metal
-acima da netherita e do aço
-dracônico, com as virtudes dos
-dois. Há uma para cada forma.
+<image><drawings_0.png 189 35 389 1 50 50 1.1>
+<item><minecraft:netherite_ingot 0 264 74 0.4>
+<item><iceandfire:dragonsteel_fire_ingot 0 286 74 0.4>
+<item><poisondragons:transcendence_alloy_magma_blend 0 237 50 0.5625>
+<image><drawings_0.png 268 35 389 1 50 50 1.1>
+<item><minecraft:netherite_ingot 0 373 74 0.4>
+<item><poisondragons:dragonsteel_poison_ingot 0 395 74 0.4>
+<item><poisondragons:transcendence_alloy_decay_blend 0 315 50 0.5625>
+<item><poisondragons:transcendence_alloy_magma_blend 0 171 135 0.625>
+<item><iceandfire:fire_dragon_heart 0 198 135 0.625>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 226 135 0.625>
+Eu tinha netherita, e tinha aço
+dracônico, e como todo ferreiro
+antes de mim me perguntei o que
+sairia dos dois juntos. A resposta
+é um metal acima de ambos, que
+chamei de Liga da Transcendência.
+Existe uma para cada uma das dez
+formas.
 
-Primeiro, a mescla
+Começa-se na bancada, juntando
+um lingote de netherita a um do aço
+dracônico. O elemento do aço
+decide qual liga vai ser. Esta
+mescla bruta não serve para nada
+como está.
 
-Junte um lingote de netherita e um
-de aço dracônico do elemento.
+
+
+
 
 Mescla da Liga     Mescla da Liga
 (Magma)              (Decadência)
@@ -28,18 +38,13 @@ Mescla da Liga     Mescla da Liga
 
 
 
-
-Depois, a forja
-
-Na forja dracônica do elemento,
-ponha a mescla e, no lugar do
-sangue, o coração de um dragão
-desse elemento.
+Eu a pus na forja dracônica do
+mesmo elemento, com sangue, como
+sempre. Não derreteu. Tentei por
+semanas. Então dei à forja o
+coração de um dragão no lugar do
+sangue, e o metal começou a
+brilhar.
 
 ‌        +       =
 
-Só derrete enquanto um dragão
-transcendido dessa forma, a até
-32 blocos, sopra na forja. Um
-dragão comum acende o fogo, mas
-a mescla não cede.

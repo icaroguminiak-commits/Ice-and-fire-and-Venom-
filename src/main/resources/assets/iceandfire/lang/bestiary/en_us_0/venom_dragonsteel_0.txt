@@ -30,11 +30,11 @@
 <item><minecraft:iron_ingot 0 286 96 0.4>
 <item><poisondragons:dragonforge_poison_brick 0 308 96 0.4>
 <item><poisondragons:dragonforge_poison_input 0 237 50 0.5625>
-Each new dragon has a forge and
-a steel of its own. I draw the
-poison one; for the others, only
-the scales, the heart and the blood
-change.
+I already knew the forges of fire,
+ice and lightning. It was only
+natural to try the scales of these
+other dragons, and every one of
+them gave me bricks of its own.
 
 Poison Dragon     Poison Dragon
 Forge Brick        Forge Core
@@ -45,10 +45,10 @@ Forge Brick        Forge Core
 
 
 
-
-
-
-
+I draw here the one of poison, the
+first I built. For the others, it is
+enough to change the scales, the
+heart and the blood.
 
 Poison Dragon
 Forge Input
@@ -59,3 +59,8 @@ Forge Input
 
 
 
+It is raised in three layers, from
+the ground up. The corners above
+and below are dragon bone, the
+core sits in the middle, and the
+opening goes on one side.

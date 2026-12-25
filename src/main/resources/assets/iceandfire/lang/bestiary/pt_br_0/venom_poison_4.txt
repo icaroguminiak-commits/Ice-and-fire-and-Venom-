@@ -1,0 +1,57 @@
+<image><drawings_0.png 13 43 389 1 50 50 1.1>
+<item><minecraft:fermented_spider_eye 0 23 86 0.4>
+<item><poisondragons:poison_lily 0 45 86 0.4>
+<item><minecraft:bowl 0 67 86 0.4>
+<item><poisondragons:poison_stew 0 65 59 0.5625>
+<item><poisondragons:poison_dragon_blood 0 32 135 0.625>
+<item><poisondragons:poison_dragon_heart 0 52 135 0.625>
+<item><poisondragons:poison_dragon_flesh 0 72 135 0.625>
+<item><poisondragons:dragonscales_jade 0 92 135 0.625>
+<item><poisondragons:dragon_skull_poison 0 112 135 0.625>
+<image><drawings_0.png 189 103 389 1 50 50 1.1>
+<item><iceandfire:dragonbone_sword 0 264 168 0.4>
+<item><poisondragons:poison_dragon_blood 0 286 168 0.4>
+<item><poisondragons:dragonbone_sword_poison 0 237 117 0.5625>
+<image><drawings_0.png 268 103 389 1 50 50 1.1>
+<item><poisondragons:poison_dragon_blood 0 373 146 0.4>
+<item><minecraft:ender_pearl 0 395 146 0.4>
+<item><minecraft:diamond 0 373 168 0.4>
+<item><minecraft:emerald 0 395 168 0.4>
+<item><poisondragons:summoning_crystal_poison 0 315 117 0.5625>
+Ensopado
+Venenoso
+
+
+
+
+
+
+
+De um que caiu recolhi escamas,
+ossos, sangue em frascos, carne e
+o coração, que é um só. Cozinhei a
+carne, por curiosidade. Queimou a
+minha garganta por horas, e não
+recomendo.
+
+
+
+
+
+Com o sangue temperei uma espada
+de osso de dragão. Ela envenena o
+que corta e deixa a vítima lenta e
+fraca. O cristal ao lado eu guardo
+para chamar o meu dragão de
+longe.
+
+Espada de Osso   Cristal de
+de Dragão          Invocação de
+Venenosa           Veneno
+
+
+
+
+
+
+

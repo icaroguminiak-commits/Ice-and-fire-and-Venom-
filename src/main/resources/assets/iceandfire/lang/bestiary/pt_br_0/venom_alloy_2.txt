@@ -1,16 +1,30 @@
-<item><poisondragons:transcendence_alloy_magma_sword 0 32 44 0.625>
-<item><poisondragons:transcendence_alloy_permafrost_sword 0 52 44 0.625>
-<item><poisondragons:transcendence_alloy_storm_sword 0 72 44 0.625>
-<item><poisondragons:transcendence_alloy_decay_sword 0 92 44 0.625>
-<item><poisondragons:transcendence_alloy_ether_sword 0 112 44 0.625>
-<item><poisondragons:transcendence_alloy_abyssal_sword 0 32 67 0.625>
-<item><poisondragons:transcendence_alloy_phyrexian_sword 0 52 67 0.625>
-<item><poisondragons:transcendence_alloy_hollow_sword 0 72 67 0.625>
-<item><poisondragons:transcendence_alloy_tornado_sword 0 92 67 0.625>
-<item><poisondragons:transcendence_alloy_void_sword 0 112 67 0.625>
-Cada golpe traz o efeito do aço
-dracônico do elemento e mais um
-nível do efeito da forma.
+<image><drawings_0.png 13 43 389 1 50 50 1.1>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 45 64 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 45 86 0.4>
+<item><iceandfire:witherbone 0 45 108 0.4>
+<item><poisondragons:transcendence_alloy_magma_sword 0 65 59 0.5625>
+<image><drawings_0.png 92 43 389 1 50 50 1.1>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 131 64 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 175 64 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 131 86 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 153 86 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 175 86 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 131 108 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 153 108 0.4>
+<item><poisondragons:transcendence_alloy_magma_ingot 0 175 108 0.4>
+<item><poisondragons:transcendence_alloy_magma_chestplate 0 143 59 0.5625>
+<item><poisondragons:transcendence_alloy_magma_sword 0 186 29 0.625>
+<item><poisondragons:transcendence_alloy_permafrost_sword 0 206 29 0.625>
+<item><poisondragons:transcendence_alloy_storm_sword 0 226 29 0.625>
+<item><poisondragons:transcendence_alloy_decay_sword 0 246 29 0.625>
+<item><poisondragons:transcendence_alloy_ether_sword 0 266 29 0.625>
+<item><poisondragons:transcendence_alloy_abyssal_sword 0 186 52 0.625>
+<item><poisondragons:transcendence_alloy_phyrexian_sword 0 206 52 0.625>
+<item><poisondragons:transcendence_alloy_hollow_sword 0 226 52 0.625>
+<item><poisondragons:transcendence_alloy_tornado_sword 0 246 52 0.625>
+<item><poisondragons:transcendence_alloy_void_sword 0 266 52 0.625>
+Espada da Liga    Peitoral da Liga
+(Magma)              (Magma)
 
 
 
@@ -18,17 +32,27 @@ nível do efeito da forma.
 
 
 
+Medi a espada contra tudo o que
+eu tinha: 30 pontos de dano, e
+pelas minhas contas deve durar
+9.600 golpes. Com a armadura, é
+difícil ser empurrado. Deixei cair
+uma peça na lava por acidente, e a
+pesquei intacta.
+
+Cada golpe faz o que o aço
+dracônico daquele elemento faria,
+
+e soma a isso mais um grau do
+poder da forma.
 
 
 
 
 
 
-
-
-
-
-As marcas da armadura acendem e
-batem no ritmo do dragão que a
-forjou. À noite, a minha me faz
-companhia.
+Há marcas na armadura que
+acendem e apagam, acendem e
+apagam. Demorei a entender que
+elas seguem o ritmo de um coração.
+À noite, a minha me faz companhia.

@@ -1,8 +1,23 @@
-<image><venom_water.png 15 89 0 256 246 122 0.72>
-Its breath is a thin jet of
-pressurized water. It shoves the
-victim, puts out fires and hardens
-lava.
+<item><poisondragons:prismarine_pile 0 42 22 0.625>
+<item><minecraft:prismarine_shard 0 62 22 0.625>
+<item><minecraft:prismarine_crystals 0 82 22 0.625>
+<item><minecraft:sea_lantern 0 102 22 0.625>
+<image><venom_water.png 284 24 0 256 246 122 0.72>
+
+
+
+It breathes under water and no
+current moves it. When I first rode
+one, it left an ice dragon far
+behind. On land it seems out of
+place, and I have only seen it
+leave the water to chase its prey.
+
+The breath is a jet of water, thin
+as an arm and strong as a river. It
+threw me off my feet, put out
+every torch I had, and I watched it
+harden a pool of lava.
 
 
 
@@ -13,20 +28,18 @@ lava.
 
 
 
-The charge is a shot that bursts
-on impact and hurls everything
-away.
 
 
 
-Soaked
 
-You move and strike 10% slower
-and cannot catch fire, but lightning
-hurts 50% more. Endermen, blazes
-and all that fear water lose health.
 
-A full set of its scales lets you
-breathe underwater and never be
-soaked. Ice, lightning and bacteria
-are its weaknesses.
+It can also gather the water into a
+single shot. This bursts where it
+lands and hurls everything away
+from it.
+
+Those it hits are left Soaked. I
+walked and fought about a tenth
+slower. No fire could catch on me,
+which was a comfort until the storm
+came: lightning hurts half as much

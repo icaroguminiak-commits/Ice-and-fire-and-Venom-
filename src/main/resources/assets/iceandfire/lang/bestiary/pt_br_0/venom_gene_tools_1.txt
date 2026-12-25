@@ -1,26 +1,57 @@
-Um aviso
+<image><drawings_0.png 13 43 389 1 50 50 1.1>
+<item><minecraft:iron_nugget 0 67 64 0.4>
+<item><minecraft:glass_bottle 0 45 86 0.4>
+<item><minecraft:iron_ingot 0 23 108 0.4>
+<item><poisondragons:gene_syringe 0 65 59 0.5625>
+<image><drawings_0.png 92 43 389 1 50 50 1.1>
+<item><minecraft:glass 0 131 64 0.4>
+<item><poisondragons:gene_syringe 0 153 64 0.4>
+<item><minecraft:glass 0 175 64 0.4>
+<item><minecraft:gold_ingot 0 131 86 0.4>
+<item><minecraft:emerald 0 153 86 0.4>
+<item><minecraft:gold_ingot 0 175 86 0.4>
+<item><minecraft:oak_planks 0 131 108 0.4>
+<item><minecraft:oak_planks 0 153 108 0.4>
+<item><minecraft:oak_planks 0 175 108 0.4>
+<item><poisondragons:gene_bench 0 143 59 0.5625>
+Seringa Genética  Bancada
+‌                       Genética
 
-Um dragão aguenta 3 coletas na
-vida. A quarta quebra o DNA e o
-mata. A agulha avisa, e só obedece
-se você se agachar. O selvagem
-responde à primeira com os dentes.
-
-Para pôr um gene num ovo, use a
-bancada: o ovo em cima, a seringa
-cheia embaixo.
 
 
 
 
 
 
+Preste atenção, pois aprendi da
+pior maneira. Um dragão aguenta
+três coletas na vida inteira. Na
+quarta, o sangue se desfaz e ele
+morre. Mudei a agulha: agora ela me
+avisa, e só continua se eu me
+agachar.
 
+Os selvagens não esperam a
+quarta. Respondem à primeira com
+os dentes.
+Mais tarde construí uma bancada,
+na qual se pode pôr um gene num
+ovo que ainda não chocou. O ovo
+fica em cima e a seringa cheia
+embaixo. As minhas mãos tremiam.
 
+Um ovo aguenta de dois a seis
+cortes sem dano. Os de pais sem
+parentesco aguentam mais.
+Passando desse ponto perdi um
+terço deles, depois mais da metade,
+e além disso quase todos. A
+bancada mostra o perigo antes do
+corte. Leia.
 
-Um ovo aguenta de 2 a 6 incisões
-sem risco, mais se os pais não eram
-parentes. Depois disso, o risco de
-perdê-lo é de 35%, 60%, 85% e 95%.
-A bancada mostra tudo antes do
-corte.
+Existe um caminho mais gentil, e ele
+passa pela cozinha. Estas comidas,
+dadas a um dragão adulto seu,
+deixam a próxima ninhada mais
+propensa a mudar. Se os dois pais
+comerem, só vale a mais forte.

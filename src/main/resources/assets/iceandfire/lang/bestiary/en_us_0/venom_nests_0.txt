@@ -1,40 +1,47 @@
-<item><poisondragons:emerald_pile 0 168 67 0.625>
-<item><poisondragons:echo_pile 0 188 67 0.625>
-<item><poisondragons:prismarine_pile 0 207 67 0.625>
-<item><poisondragons:coal_pile 0 226 67 0.625>
-<item><poisondragons:ectoplasm_pile 0 246 67 0.625>
-<item><poisondragons:iron_pile 0 265 67 0.625>
-<item><poisondragons:pearl_pile 0 285 67 0.625>
-Every dragon of these new kinds
-keeps two sorts of nest, as fire
-and ice dragons do.
+<item><poisondragons:emerald_pile 0 168 90 0.625>
+<item><poisondragons:echo_pile 0 188 90 0.625>
+<item><poisondragons:prismarine_pile 0 207 90 0.625>
+<item><poisondragons:coal_pile 0 226 90 0.625>
+<item><poisondragons:ectoplasm_pile 0 246 90 0.625>
+<item><poisondragons:iron_pile 0 265 90 0.625>
+<item><poisondragons:pearl_pile 0 285 90 0.625>
+After so many journeys I began to
+see an order in the homes of
+these dragons. Each kind keeps two
+sorts of nest, just as fire and ice
+dragons do.
 
-On the surface, a roost: an open
-clearing with a stage 3 dragon,
-heaps of treasure, chests and
-towers built of its element.
+The first lies in the open: a
+clearing with a young dragon of
+the third stage, some treasure,
+chests, and towers made of
+whatever its element favors.
 
-Below ground, a cave: a sleeping
-dragon of stage 4 or 5 and far
-more treasure. Only there have I
-found blood in the chests.
-
-
-
-
-
-
-
-Poison: swamps, jungles
-Sculk: over the Deep Dark
-Water: seas, beaches, rivers
-Bacteria: mushrooms, dark woods
-Ghost: old taigas, windy hills
-Wind: peaks, highlands
-End: beside ruins
+The second is a cave, and there
+sleeps one of the fourth or fifth
+stage upon far more treasure.
+Only in those chests have I found
+dragon blood.
 
 
 
-Nests appear only in lands nobody
-has walked yet. Where I have
-already been, nothing new will grow.
+For whoever follows me: poison
+dragons keep to swamps and
+jungles, water dragons to seas,
+beaches and rivers, wind dragons
+to peaks and highlands. Bacteria
+prefers mushroom fields and dark
+woods. Ghosts haunt old taigas and
+windy hills. Sculk nests stand above
+the Deep Dark, and those of the
+End beside ruins.
+
+
+
+I returned to old valleys hoping
+for new nests and found none.
+They only exist in lands where
+nobody has walked yet.
+
+I grew tired of wandering, and
+made an amulet that feels the

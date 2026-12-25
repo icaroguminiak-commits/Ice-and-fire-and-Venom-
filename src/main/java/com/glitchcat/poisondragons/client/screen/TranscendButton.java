@@ -23,6 +23,7 @@ import net.minecraftforge.fml.common.Mod;
 import org.jetbrains.annotations.Nullable;
 
 import java.text.NumberFormat;
+import java.util.Locale;
 
 /**
  * O botão "Transcender" na tela do dragão (a do inventário dele), logo acima do painel. Só existe quando o dragão está
@@ -63,14 +64,26 @@ public final class TranscendButton {
         if (form == null) {
             return;
         }
-        String chance = NumberFormat.getIntegerInstance(java.util.Locale.ROOT.equals(java.util.Locale.getDefault()) ? java.util.Locale.US : java.util.Locale.getDefault())
-                .format(Transcendence.oneIn(dragon));
         button = Button.builder(Component.translatable("poisondragons.transcend.button"),
-                        b -> PDNetwork.CHANNEL.sendToServer(new TranscendPacket(dragon.getId())))
+                        b -> PDNetwork.CHANNEL.sendToServer(new TranscendPacket(dragon.getId(), true)))
                 .bounds((screen.width - WIDTH) / 2, top(screen) - 24, WIDTH, 20)
-                .tooltip(Tooltip.create(Component.translatable("poisondragons.transcend.tooltip", form.displayName(), chance)))
+                .tooltip(tooltip(form, 1.0D / Transcendence.oneIn(dragon)))
                 .build();
         event.addListener(button);
+        // quantas vezes ele já falhou só o servidor sabe: a resposta acerta a chance da dica
+        PDNetwork.CHANNEL.sendToServer(new TranscendPacket(dragon.getId(), false));
+    }
+
+    private static Tooltip tooltip(Ascension form, double chance) {
+        // os números seguem o idioma do jogo, não o do Windows
+        Locale locale = Locale.forLanguageTag(Minecraft.getInstance().getLanguageManager().getSelected().replace('_', '-'));
+        double oneIn = 1.0D / Math.max(chance, 1.0E-12D);
+        NumberFormat f = NumberFormat.getNumberInstance(locale);
+        f.setMaximumFractionDigits(oneIn < 10.0D ? 1 : 0);
+        NumberFormat percent = NumberFormat.getNumberInstance(locale);
+        percent.setMaximumFractionDigits(1);
+        return Tooltip.create(Component.translatable("poisondragons.transcend.tooltip", form.displayName(), f.format(oneIn),
+                PDConfig.TRANSCEND_GROWTH_EVERY.get(), percent.format(PDConfig.TRANSCEND_GROWTH_PERCENT.get())));
     }
 
     private static int top(GuiDragon screen) {
@@ -98,12 +111,17 @@ public final class TranscendButton {
     }
 
     /** Resposta do servidor. */
-    public static void onResult(Transcendence.Result result, int tries) {
+    public static void onResult(Transcendence.Result result, int tries, double chance) {
+        EntityDragonBase dragon = dragon();
+        Ascension form = dragon == null ? null : Ascension.ofType(dragon.dragonType.getName());
+        if (button != null && form != null) {
+            button.setTooltip(tooltip(form, chance));
+        }
         answer = switch (result) {
             case FAILED -> Component.translatable("poisondragons.transcend.failed", tries);
             case RESTING -> Component.translatable("poisondragons.transcend.resting");
             case NOT_ALLOWED -> Component.translatable("poisondragons.transcend.not_allowed");
-            case SUCCESS -> null;
+            case SUCCESS, ASKED -> null;
         };
     }
 }

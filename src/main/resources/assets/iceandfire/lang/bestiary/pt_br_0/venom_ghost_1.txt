@@ -1,8 +1,7 @@
-<image><venom_ghost.png 15 89 0 256 246 122 0.72>
-Ele cospe tiros de ectoplasma.
-Cada um primeiro implode, puxando
-quem está perto, e meio segundo
-depois explode.
+<image><venom_ghost.png 15 76 0 256 246 122 0.72>
+mesmo, arrastando quem está
+perto. Meio segundo depois,
+explode.
 
 
 
@@ -13,21 +12,23 @@ depois explode.
 
 
 
-A carga é um tiro mais pesado,
-puxa mais forte e abre uma
+Quando ele segura o fôlego por
+mais tempo, vem um tiro mais pesado.
+Puxa com mais força e deixa uma
 cratera.
 
 
 
-Assombração
+A Assombração fica depois que as
+feridas fecham. As minhas pernas
+pesavam um sexto a mais, e o braço
+estava um quinto mais fraco. O pior
+são os sussurros, que ninguém
+mais ouve. Eu ainda os ouço.
 
-O assombrado anda 15% mais
-devagar, bate 20% mais fraco e
-ouve sussurros que ninguém mais
-ouve. Eu ainda os ouço.
-
-Quando o tiro bater, corra na
-hora: o puxão vem antes da
-explosão. O conjunto completo das
-escamas dele é imune. Raio, sculk e
-vento são as fraquezas.
+Se um tiro cair ao seu lado, corra
+na hora, antes que o puxão pegue.
+O conjunto completo das escamas
+dele mantém os espíritos do lado
+de fora. Raio, sculk e vento têm
+poder sobre ele.

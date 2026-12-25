@@ -1,5 +1,5 @@
-<image><venom_forms_0.png 63 37 0 256 150 122 0.72>
-<image><venom_forms_0.png 332 24 170 256 150 122 0.72>
+<image><venom_forms_0.png 63 37 340 128 150 122 0.72>
+<image><venom_forms_0.png 332 24 0 256 150 122 0.72>
 
 
 
@@ -10,16 +10,14 @@
 
 
 
-‌         Phyrexian (bactéria)
+‌                  Abissal
 
-Óleo preto: cada acerto é uma
-marca e, com dez, a vítima perde
-metade da vida e o dragão se cura.
-A carga deixa poças de óleo.
-
-
-
-
+A água vira o Abissal, que leva
+consigo o fundo do mar. Em terra
+seca, fiquei lento, cego e me
+afogando. Os redemoinhos dele
+arrastam. A água e a chuva o
+curam.
 
 
 
@@ -30,9 +28,13 @@ A carga deixa poças de óleo.
 
 
 
-‌           Hollow (fantasma)
 
-Um sopro que atravessa todos na
-linha. A carga, o Cero, acerta na
-hora. Nunca para de se curar e se
-desvia num piscar.
+
+‌                Phyrexian
+
+A bactéria vira o Phyrexian. O óleo
+dele deixa uma marca a cada toque.
+Na décima, a vítima perde metade da
+vida e o dragão se cura. Ele cospe
+poças de óleo. Contei as minhas
+marcas: nove.

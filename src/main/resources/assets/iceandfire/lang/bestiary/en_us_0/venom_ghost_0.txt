@@ -1,13 +1,14 @@
-<image><venom_ghost.png 24 75 0 0 150 122 1>
-<item><poisondragons:ectoplasm_pile 0 196 52 0.625>
-<item><iceandfire:ectoplasm 0 216 52 0.625>
-<item><minecraft:soul_lantern 0 236 52 0.625>
-<item><minecraft:bone_block 0 256 52 0.625>
-Some dragons do not accept that
-they have died. Through the pale
-skin one sees the bones, and
-among them a heart of light. It
-casts no shadow.
+<image><venom_ghost.png 24 85 0 0 150 122 1>
+<item><poisondragons:ectoplasm_pile 0 196 67 0.625>
+<item><iceandfire:ectoplasm 0 216 67 0.625>
+<item><minecraft:soul_lantern 0 236 67 0.625>
+<item><minecraft:bone_block 0 256 67 0.625>
+It seems that some dragons do not
+accept that they have died. I could
+see the bones through the pale
+skin of this one and, among them, a
+heart made of light. I had my torch
+raised. It cast no shadow.
 
 
 
@@ -22,15 +23,24 @@ casts no shadow.
 
 
 
-
-It haunts the ground beneath old
+They haunt the ground beneath old
 growth taigas and windswept hills.
-In the roost there is soul sand,
-bone and lanterns, and in place of
-silver, heaps of ectoplasm.
+In the nest I found soul sand,
+bones and lit lanterns, though
+nobody was there to light them.
+Ectoplasm lay in heaps where
+silver should be.
 
 
 
-One arrow in four passes right
-through it. Every two layers of its
-hoard yield one ectoplasm.
+I counted my arrows: about one in
+four went through it as through
+mist. When I later cleared its hoard,
+every two layers gave me one
+ectoplasm.
+
+It spits shots of ectoplasm, and
+these are treacherous. Each one
+first falls in on itself, dragging in
+all who stand near. Half a second
+later it explodes.

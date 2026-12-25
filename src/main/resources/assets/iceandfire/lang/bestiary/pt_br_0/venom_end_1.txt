@@ -1,8 +1,7 @@
-<image><venom_end.png 15 89 0 256 246 122 0.72>
-O sopro é o do Ender Dragon.
-Ignora a armadura e deixa nuvens
-que continuam ferindo. Use um
-frasco vazio nelas.
+<image><venom_end.png 15 76 0 256 246 122 0.72>
+as nuvens roxas continuam
+ferindo. Consegui encher alguns
+frascos com elas.
 
 
 
@@ -13,19 +12,20 @@ frasco vazio nelas.
 
 
 
-A carga é a própria bola do Ender
-Dragon.
+Os mais velhos também atiram a bola
+do Ender Dragon. Eu a reconheci
+na hora.
 
+Joguei uma pérola para fugir, e
+continuei no mesmo lugar. Quem tem
 
-
-
-Toque do Vazio
-
-Quem o carrega não se
-teletransporta, nem com pérola nem
-com fruta do coro, e se cura pela
+o Toque do Vazio não é levado nem
+por pérola nem por fruta do coro,
+e as feridas só se curam pela
 metade.
 
-O conjunto completo das escamas
-dele é imune. Sculk, água e
-fantasma são as fraquezas.
+Com o conjunto completo das
+escamas dele, o Toque escorrega.
+Sculk, água e fantasma são os
+elementos que eu mandaria contra
+ele.

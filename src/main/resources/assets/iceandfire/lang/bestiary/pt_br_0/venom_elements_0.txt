@@ -1,47 +1,40 @@
-<item><iceandfire:dragonbone_sword_fire 0 186 97 0.625>
-<item><iceandfire:dragonbone_sword_ice 0 206 97 0.625>
-<item><iceandfire:dragonbone_sword_lightning 0 226 97 0.625>
-<item><poisondragons:dragonbone_sword_poison 0 246 97 0.625>
-<item><poisondragons:dragonbone_sword_sculk 0 266 97 0.625>
-<item><poisondragons:dragonbone_sword_water 0 186 120 0.625>
-<item><poisondragons:dragonbone_sword_bacteria 0 206 120 0.625>
-<item><poisondragons:dragonbone_sword_ghost 0 226 120 0.625>
-<item><poisondragons:dragonbone_sword_wind 0 246 120 0.625>
-<item><poisondragons:dragonbone_sword_end 0 266 120 0.625>
-Passei um inverno pondo dragões
-uns contra os outros. Nenhum
-elemento manda nos demais: cada
-um vence pelo menos dois e perde
-para pelo menos dois.
+Passei um inverno inteiro vendo
+dragões de espécies diferentes
+brigarem pelo mesmo vale. Eu
+esperava descobrir qual era o
+mais forte. Não existe. Cada
+elemento vence pelo menos outros
+dois, e cai diante de pelo menos
+dois.
 
-Entre dragões, o sopro e a carga
-causam metade a mais de dano no
-elemento que vencem, e um terço a
-menos no que os vence.
+Quando um dragão sopra em outro
+sobre o qual tem poder, as feridas
+são metade mais fundas. Quando é
+o contrário, cerca de um terço do
+dano se perde.
 
-As espadas de osso de dragão
-seguem a regra: 8 a mais de dano
-nos dragões que o elemento delas
-vence. A de raio soma 4.
+Copio aqui a página do meu diário
+daquele inverno, com manchas e
+tudo:
+Fogo vence gelo, veneno, sculk.
 
+Gelo vence fogo, água, bactéria,
+vento.
+Raio vence fogo, gelo, água,
+fantasma.
+Veneno vence raio, sculk, bactéria.
+Sculk vence raio, gelo, fantasma,
+End.
+Água vence fogo, veneno, vento,
+End.
+Bactéria vence água, sculk, vento.
+Fantasma vence veneno, bactéria,
+End.
+Vento vence raio, veneno,
+fantasma.
+End vence fogo, bactéria, vento.
 
-
-
-
-Cada um vence:
-Fogo: gelo, veneno, sculk
-Gelo: fogo, água, bactéria, vento
-Raio: fogo, gelo, água, fantasma
-Veneno: raio, sculk, bactéria
-Sculk: raio, gelo, fantasma, End
-Água: fogo, veneno, vento, End
-Bactéria: água, sculk, vento
-Fantasma: veneno, bactéria, End
-Vento: raio, veneno, fantasma
-End: fogo, bactéria, vento
-
-
-
-
-
-
+As espadas feitas dos ossos deles
+se lembram dessas brigas. Cada
+uma corta bem mais fundo, 8 pontos
+a mais, nos dragões que o elemento

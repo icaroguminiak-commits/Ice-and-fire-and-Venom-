@@ -1,46 +1,45 @@
-<image><drawings_0.png 13 86 389 1 50 50 1.1>
-<item><minecraft:emerald 0 45 123 0.4>
-<item><minecraft:emerald 0 45 145 0.4>
-<item><minecraft:stick 0 45 167 0.4>
-<item><poisondragons:emerald_sword 0 65 101 0.5625>
-<image><drawings_0.png 92 86 389 1 50 50 1.1>
-<item><minecraft:emerald 0 153 123 0.4>
-<item><minecraft:string 0 175 123 0.4>
-<item><minecraft:emerald 0 131 145 0.4>
-<item><minecraft:string 0 175 145 0.4>
-<item><minecraft:emerald 0 153 167 0.4>
-<item><minecraft:string 0 175 167 0.4>
-<item><poisondragons:emerald_bow 0 143 101 0.5625>
-<image><drawings_0.png 189 35 389 1 50 50 1.1>
-<item><minecraft:emerald 0 264 52 0.4>
-<item><minecraft:emerald 0 286 52 0.4>
-<item><minecraft:emerald 0 308 52 0.4>
-<item><minecraft:stick 0 286 74 0.4>
-<item><minecraft:stick 0 286 96 0.4>
-<item><poisondragons:emerald_pickaxe 0 237 50 0.5625>
-<image><drawings_0.png 268 35 389 1 50 50 1.1>
-<item><minecraft:emerald 0 373 52 0.4>
-<item><minecraft:emerald 0 417 52 0.4>
-<item><minecraft:emerald 0 373 74 0.4>
-<item><minecraft:emerald 0 395 74 0.4>
-<item><minecraft:emerald 0 417 74 0.4>
-<item><minecraft:emerald 0 373 96 0.4>
-<item><minecraft:emerald 0 395 96 0.4>
-<item><minecraft:emerald 0 417 96 0.4>
-<item><poisondragons:emerald_chestplate 0 315 50 0.5625>
-From the hoards of the poison
-dragon I learned to work emerald.
-An emerald gives nine nuggets, and
-two nuggets make a layer of
-treasure.
+<image><drawings_0.png 13 60 389 1 50 50 1.1>
+<item><minecraft:emerald 0 45 87 0.4>
+<item><minecraft:emerald 0 45 109 0.4>
+<item><minecraft:stick 0 45 131 0.4>
+<item><poisondragons:emerald_sword 0 65 75 0.5625>
+<image><drawings_0.png 92 60 389 1 50 50 1.1>
+<item><minecraft:emerald 0 153 87 0.4>
+<item><minecraft:string 0 175 87 0.4>
+<item><minecraft:emerald 0 131 109 0.4>
+<item><minecraft:string 0 175 109 0.4>
+<item><minecraft:emerald 0 153 131 0.4>
+<item><minecraft:string 0 175 131 0.4>
+<item><poisondragons:emerald_bow 0 143 75 0.5625>
+<image><drawings_0.png 13 138 389 1 50 50 1.1>
+<item><minecraft:emerald 0 23 194 0.4>
+<item><minecraft:emerald 0 45 194 0.4>
+<item><minecraft:emerald 0 67 194 0.4>
+<item><minecraft:stick 0 45 216 0.4>
+<item><minecraft:stick 0 45 238 0.4>
+<item><poisondragons:emerald_pickaxe 0 65 151 0.5625>
+<image><drawings_0.png 92 138 389 1 50 50 1.1>
+<item><minecraft:emerald 0 131 194 0.4>
+<item><minecraft:emerald 0 175 194 0.4>
+<item><minecraft:emerald 0 131 216 0.4>
+<item><minecraft:emerald 0 153 216 0.4>
+<item><minecraft:emerald 0 175 216 0.4>
+<item><minecraft:emerald 0 131 238 0.4>
+<item><minecraft:emerald 0 153 238 0.4>
+<item><minecraft:emerald 0 175 238 0.4>
+<item><poisondragons:emerald_chestplate 0 143 151 0.5625>
+<image><drawings_0.png 189 138 389 1 50 50 1.1>
+<item><poisondragons:echo_splinter 0 264 216 0.4>
+<item><poisondragons:echo_splinter 0 286 216 0.4>
+<item><poisondragons:echo_pile 0 237 151 0.5625>
+<image><drawings_0.png 268 138 389 1 50 50 1.1>
+<item><minecraft:prismarine_shard 0 373 216 0.4>
+<item><minecraft:prismarine_shard 0 395 216 0.4>
+<item><poisondragons:prismarine_pile 0 315 151 0.5625>
+It seemed a waste to leave the
+rest lying there.
 
 Emerald Sword     Emerald Bow
-
-
-
-
-
-
 
 
 
@@ -57,7 +56,24 @@ Emerald Pickaxe   Emerald
 
 
 
-The tools match diamond and dig
-faster. The bow draws quicker.
-Whoever wears the full armor is
-greeted as a Hero of the Village.
+The tools equal those of diamond
+and dig faster, and the bow is
+quicker to draw. When I entered a
+village in the full armor, they
+greeted me as a Hero and lowered
+their prices. I did not correct them.
+
+To please my dragons I also
+learned to heap up the treasures
+each of them likes, layer upon
+layer.
+
+Pile of Echo        Prismarine Pile
+Splinters
+
+
+
+
+
+
+

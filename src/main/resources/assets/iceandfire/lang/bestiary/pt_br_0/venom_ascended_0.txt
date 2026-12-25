@@ -1,5 +1,9 @@
-<image><venom_forms_0.png 63 37 0 0 150 122 0.72>
-<image><venom_forms_0.png 332 24 170 0 150 122 0.72>
+<image><venom_forms_0.png 63 102 0 0 150 122 0.72>
+Dez espécies de dragão, dez
+formas. Já vi cada uma delas, e as
+desenho aqui para que ninguém
+precise chegar tão perto quanto
+eu cheguei.
 
 
 
@@ -10,29 +14,14 @@
 
 
 
-‌              Magma (fogo)
-
-O sopro queima e derrete a
-armadura. A carga é uma bomba de
-lava. Cura-se no fogo e na lava.
+‌                  Magma
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-‌           Permafrost (gelo)
-
-Congela aos poucos, até prender
-você num bloco de gelo. A carga
-rasga uma fileira de espinhos no
-chão. Cura-se na neve.
+Magma era o velho dragão de fogo
+de quem falei. O sopro queima e
+derrete a armadura no corpo, e
+ele cospe bombas de lava.
+Banhava-se em lava e fogo, e saía
+curado.

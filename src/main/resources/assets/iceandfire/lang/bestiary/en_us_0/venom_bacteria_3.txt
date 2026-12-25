@@ -1,39 +1,9 @@
-<item><poisondragons:dragonegg_crimson 0 42 52 0.625>
-<item><poisondragons:dragonegg_pallid 0 62 52 0.625>
-<item><poisondragons:dragonegg_necrotic 0 82 52 0.625>
-<item><poisondragons:dragonegg_septic 0 102 52 0.625>
-<image><drawings_0.png 13 120 389 1 50 50 1.1>
-<item><minecraft:rotten_flesh 0 23 170 0.4>
-<item><minecraft:red_mushroom 0 45 170 0.4>
-<item><minecraft:brown_mushroom 0 23 192 0.4>
-<item><minecraft:bowl 0 45 192 0.4>
-<item><poisondragons:bacteria_stew 0 65 134 0.5625>
-<item><poisondragons:bacteria_dragon_blood 0 186 37 0.625>
-<item><poisondragons:bacteria_dragon_heart 0 206 37 0.625>
-<item><poisondragons:bacteria_dragon_flesh 0 226 37 0.625>
-<item><poisondragons:dragonscales_crimson 0 246 37 0.625>
-<item><poisondragons:dragon_skull_bacteria 0 266 37 0.625>
-<image><drawings_0.png 189 95 389 1 50 50 1.1>
-<item><iceandfire:dragonbone_sword 0 264 157 0.4>
-<item><poisondragons:bacteria_dragon_blood 0 286 157 0.4>
-<item><poisondragons:dragonbone_sword_bacteria 0 237 109 0.5625>
-<image><drawings_0.png 268 95 389 1 50 50 1.1>
-<item><poisondragons:bacteria_dragon_blood 0 373 135 0.4>
-<item><minecraft:ender_pearl 0 395 135 0.4>
-<item><minecraft:diamond 0 373 157 0.4>
-<item><minecraft:fermented_spider_eye 0 395 157 0.4>
-<item><poisondragons:summoning_crystal_bacteria 0 315 109 0.5625>
-The egg hatches on mycelium,
-nether wart block, mud, rooted dirt
-or red mushroom block, in about six
-minutes.
-
-
-
-A grown pair fed with this stew will
-breed:
-
-Bacteria Stew
+<image><venom_bacteria.png 103 48 0 128 150 122 0.56>
+<image><venom_bacteria.png 103 199 170 128 150 122 0.56>
+<item><poisondragons:dragonegg_crimson 0 196 52 0.625>
+<item><poisondragons:dragonegg_pallid 0 216 52 0.625>
+<item><poisondragons:dragonegg_necrotic 0 236 52 0.625>
+<item><poisondragons:dragonegg_septic 0 256 52 0.625>
 
 
 
@@ -42,16 +12,7 @@ Bacteria Stew
 
 
 
-
-Handle everything with gloves.
-Eating the flesh infects you, as
-anyone could have told me.
-
-
-
-Bacteria            Bacteria
-Dragonbone        Summoning
-Sword                Crystal
+‌                  Orchid
 
 
 
@@ -59,5 +20,20 @@ Sword                Crystal
 
 
 
-The sword infects with every blow,
-and the infection spreads.
+
+‌                   Rose
+
+
+The egg must lie where things grow
+in the damp: on mycelium, mud,
+rooted dirt, nether wart blocks or
+red mushroom blocks. Mine took
+some six minutes. I waited outside.
+
+
+
+I have no wish to know why they
+like this stew. I found the recipe
+among the papers of an old
+laboratory, tried it on a grown
+pair, and it worked.

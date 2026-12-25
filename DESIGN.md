@@ -277,3 +277,13 @@ Chaves do Ice and Fire reaproveitadas (ex.: `dragon.armor_head`) não precisam s
 - `GuiBestiaryMixin` põe o número da página no pé da folha (o original soma a margem da janela duas vezes e o escreve sobre o texto).
 - `tools/bestiario.py` pagina os textos de `tools/bestiario_textos.py` e reescreve o enum; ilustrações em `tools/bestiario_arte.py`.
   Confira com `POISONDRAGONS_VITRINE=bestiario_en_us` (ou `bestiario_pt_br`).
+
+## Chance crescente e voz do bestiário (25/12/2026)
+
+- `Transcendence.chanceAfter`: a chance inicial vezes 1,105 elevado a (falhas ÷ 10, inteiro), limitada a 1. O crescimento é **relativo**, sobre a chance
+  que o dragão já tem: somar 10,5 pontos de porcentagem faria qualquer dragão transcender em segundos e anularia o 1 em 409.600.
+- As falhas ficam no `ForgeData` do dragão (`PoisonDragonsTranscendTries`) e somem quando ele transcende. O cliente não as conhece: ao abrir a tela, manda
+  `TranscendPacket` com `attempt = false`, e o servidor devolve a chance atual em `TranscendResultPacket`.
+- **O bestiário é o caderno de um explorador antigo**, como no Ice and Fire: primeira pessoa, no passado, contando como descobriu cada coisa. Nada de títulos no
+  meio da página, listas de atributos ou frases de manual; números aparecem como contas dele ("pelos meus registros, um em vinte"). O texto corre de uma folha
+  para a outra; use `PAG` e `COL` só para não separar desenhos.

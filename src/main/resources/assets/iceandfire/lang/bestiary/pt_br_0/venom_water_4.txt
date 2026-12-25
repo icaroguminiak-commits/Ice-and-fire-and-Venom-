@@ -1,0 +1,56 @@
+<image><drawings_0.png 13 43 389 1 50 50 1.1>
+<item><minecraft:prismarine_crystals 0 23 64 0.4>
+<item><minecraft:tropical_fish 0 45 64 0.4>
+<item><minecraft:kelp 0 23 86 0.4>
+<item><minecraft:bowl 0 45 86 0.4>
+<item><poisondragons:water_stew 0 65 59 0.5625>
+<item><poisondragons:water_dragon_blood 0 32 135 0.625>
+<item><poisondragons:water_dragon_heart 0 52 135 0.625>
+<item><poisondragons:water_dragon_flesh 0 72 135 0.625>
+<item><poisondragons:dragonscales_mist 0 92 135 0.625>
+<item><poisondragons:dragon_skull_water 0 112 135 0.625>
+<image><drawings_0.png 189 86 389 1 50 50 1.1>
+<item><iceandfire:dragonbone_sword 0 264 145 0.4>
+<item><poisondragons:water_dragon_blood 0 286 145 0.4>
+<item><poisondragons:dragonbone_sword_water 0 237 101 0.5625>
+<image><drawings_0.png 268 86 389 1 50 50 1.1>
+<item><poisondragons:water_dragon_blood 0 373 123 0.4>
+<item><minecraft:ender_pearl 0 395 123 0.4>
+<item><minecraft:diamond 0 373 145 0.4>
+<item><minecraft:nautilus_shell 0 395 145 0.4>
+<item><poisondragons:summoning_crystal_water 0 315 101 0.5625>
+Ensopado
+Marinho
+
+
+
+
+
+
+
+As escamas nunca secaram de
+todo, nem ao lado da fornalha. Comi
+um pedaço da carne e passei o
+resto da noite pingando, para
+grande alegria dos meus
+companheiros.
+
+
+
+
+
+A espada cai como uma onda. Fere
+mais do que o fio deveria,
+encharca o inimigo e o empurra
+para trás.
+
+Espada de Osso   Cristal de
+de Dragão de      Invocação de
+Água                 Água
+
+
+
+
+
+
+
